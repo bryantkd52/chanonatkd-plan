@@ -81,11 +81,11 @@ function inferDays(item, fallback){
   return safeText(item.dia || item.dias || item.days || fallback || "Según indicación del plan");
 }
 
-function itemRow(item, badgeText, index, fallbackDays){
+function itemRow(item, badgeText, index, fallbackDays, simple = false, showNote = false){
   const titulo = safeText(item.titulo || item.title || "Ejercicio");
-  const enfoque = item.enfoque || item.focus ? `<div class="meta"><b>Enfoque:</b> ${safeHtml(item.enfoque || item.focus)}</div>` : "";
+  const enfoque = (!simple || showNote) && (item.enfoque || item.focus) ? `<div class="meta"><b>${simple ? 'Nota' : 'Enfoque'}:</b> ${safeHtml(item.enfoque || item.focus)}</div>` : "";
   const reps = item.reps ? `<div class="meta"><b>Reps:</b> ${safeHtml(item.reps)}</div>` : "";
-  const dias = `<div class="meta daysMeta"><b>Días:</b> ${safeHtml(inferDays(item, fallbackDays))}</div>`;
+  const dias = simple ? "" : `<div class="meta daysMeta"><b>Días:</b> ${safeHtml(inferDays(item, fallbackDays))}</div>`;
   const tags = Array.isArray(item.tags) ? item.tags.map(t=>`<span class="badge red">${safeHtml(t)}</span>`).join("") : "";
   const tipoBadge = getTipoBadge(item);
   const groupBadge = badgeText ? `<span class="badge red">${safeHtml(badgeText)}</span>` : "";
@@ -108,10 +108,10 @@ function itemRow(item, badgeText, index, fallbackDays){
     </article>`;
 }
 
-function renderList(items, badge, fallbackDays){
+function renderList(items, badge, fallbackDays, simple = false, showNote = false){
   const arr = Array.isArray(items) ? items : [];
   if(!arr.length) return `<div class="empty">Aún no hay contenido en esta sección.</div>`;
-  return `<div class="cardsGrid">${arr.map((x,i)=>itemRow(x,badge,i+1,fallbackDays)).join("")}</div>`;
+  return `<div class="cardsGrid">${arr.map((x,i)=>itemRow(x,badge,i+1,fallbackDays,simple,showNote)).join("")}</div>`;
 }
 
 function isRecordedClass(item){
@@ -285,10 +285,10 @@ function renderRafaDailyPlan(plan, alumno){
       return match && Number(match[1]) === selected.getDate();
     });
     panel.innerHTML = [
-      flex.length && section('rafa-flex','ChanonaFlex','Flexibilidad',renderList(flex,'',plan.chanonaflexDias)),
-      iso.length && section('rafa-iso','Isométrico activo','Fuerza y control',renderList(iso,'',plan.isometricoDias)),
-      kicks.length && section('rafa-pateo','Pateo técnico','Control y precisión',renderList(kicks,'',plan.pateoDias)),
-      poomsae.length && section('rafa-poomsae','Poomsae','Trabajo del día',renderList(poomsae,'',plan.poomsaeDias))
+      flex.length && section('rafa-flex','ChanonaFlex','Flexibilidad',renderList(flex,'',plan.chanonaflexDias,true)),
+      iso.length && section('rafa-iso','Isométrico activo','Fuerza y control',renderList(iso,'',plan.isometricoDias,true)),
+      kicks.length && section('rafa-pateo','Pateo técnico','Control y precisión',renderList(kicks,'',plan.pateoDias,true,true)),
+      poomsae.length && section('rafa-poomsae','Poomsae','Trabajo del día',renderList(poomsae,'',plan.poomsaeDias,true,true))
     ].filter(Boolean).join('') || '<div class="section"><div class="sectionBody">No hay trabajo asignado para este día.</div></div>';
   }
   document.getElementById('rafaPrev').addEventListener('click',()=>{if(selected>last)selected=new Date(last);else if(selected>first) selected.setDate(selected.getDate()-1);draw()});
