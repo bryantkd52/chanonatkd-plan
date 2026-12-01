@@ -225,6 +225,7 @@ function renderTodayCheck(){
 }
 
 function renderPage(plan, alumno){
+  if(alumnoId === "rafa_hernandez") return renderRafaDailyPlan(plan, alumno);
   const split = splitPoomsae(plan);
   const extras = getIndicacionesExtras(plan);
   const notas = Array.isArray(plan.notasFinales) ? plan.notasFinales : [];
@@ -246,6 +247,53 @@ function renderPage(plan, alumno){
   setupTimer();
   setupBot();
   setupTodayCheck();
+}
+
+function renderRafaDailyPlan(plan, alumno){
+  const first = new Date(2026, 11, 1), last = new Date(2026, 11, 15);
+  let selected = new Date(); selected.setHours(0,0,0,0);
+  const format = d => new Intl.DateTimeFormat('es-MX',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(d);
+  const names = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+  const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const isScheduled = (item, day) => {
+    const label = norm(item.dia || item.dias), target = norm(day);
+    if(label.includes('lunes a sabado')) return target !== 'domingo';
+    return label.includes(target);
+  };
+  content.innerHTML = [
+    section('rafa-resumen','Tu entrenamiento','Ciclo actual',`<p>${safeHtml(plan.enfoque)}</p><div class="rafaDayNav"><button class="action" id="rafaPrev" type="button">← Anterior</button><strong id="rafaDate" aria-live="polite"></strong><button class="action" id="rafaNext" type="button">Siguiente →</button></div>`),
+    '<div id="rafaDaily" aria-live="polite"></div>',
+    section('rafa-indicaciones','Indicaciones del profesor','Correcciones del ciclo',`<ul>${(plan.indicacionesExtras || []).map(s=>`<li>${safeHtml(s)}</li>`).join('')}</ul>`),
+    section('rafa-apuntes','Apuntes','Tus notas', (plan.apuntes||[]).length ? `<ul>${plan.apuntes.map(s=>`<li>${safeHtml(s)}</li>`).join('')}</ul>` : '<div class="empty">Aún no hay apuntes.</div>'),
+    `<div class="layoutGrid">${renderStreakSection()}${renderTimerSection()}</div>`,
+    renderBotSection(), renderTodayCheck()
+  ].join('');
+  const dateEl = document.getElementById('rafaDate'), panel = document.getElementById('rafaDaily');
+  function draw(){
+    dateEl.textContent = capitalize(format(selected));
+    const prev = document.getElementById('rafaPrev'), next = document.getElementById('rafaNext');
+    prev.disabled = selected.getTime() === first.getTime(); next.disabled = selected.getTime() === last.getTime();
+    if(selected < first || selected > last){
+      panel.innerHTML = '<div class="section"><div class="sectionBody">Esta fecha está fuera del ciclo. Usa las flechas para consultar el plan del 1 al 15 de diciembre.</div></div>'; return;
+    }
+    if(selected.getDay() === 0){ panel.innerHTML = '<div class="section"><div class="sectionBody">Hoy es día de descanso. ¡Recupérate y disfruta tu día!</div></div>'; return; }
+    const day = names[selected.getDay()];
+    const daily = (items, fallback) => (items || []).filter(item => isScheduled(item.dia ? item : {...item, dia:fallback},day));
+    const flex = daily(plan.chanonaflex,plan.chanonaflexDias), iso = daily(plan.isometrico,plan.isometricoDias), kicks = daily(plan.pateoTecnico,plan.pateoDias);
+    const poomsae = (plan.poomsae||[]).filter(item => {
+      const match = norm(item.dia).match(/\b(\d{1,2}) de diciembre\b/);
+      return match && Number(match[1]) === selected.getDate();
+    });
+    panel.innerHTML = [
+      flex.length && section('rafa-flex','ChanonaFlex','Flexibilidad',renderList(flex,'',plan.chanonaflexDias)),
+      iso.length && section('rafa-iso','Isométrico activo','Fuerza y control',renderList(iso,'',plan.isometricoDias)),
+      kicks.length && section('rafa-pateo','Pateo técnico','Control y precisión',renderList(kicks,'',plan.pateoDias)),
+      poomsae.length && section('rafa-poomsae','Poomsae','Trabajo del día',renderList(poomsae,'',plan.poomsaeDias))
+    ].filter(Boolean).join('') || '<div class="section"><div class="sectionBody">No hay trabajo asignado para este día.</div></div>';
+  }
+  document.getElementById('rafaPrev').addEventListener('click',()=>{if(selected>last)selected=new Date(last);else if(selected>first) selected.setDate(selected.getDate()-1);draw()});
+  document.getElementById('rafaNext').addEventListener('click',()=>{if(selected<first)selected=new Date(first);else if(selected<last) selected.setDate(selected.getDate()+1);draw()});
+  draw(); setupStreak(); setupTimer(); setupBot(); setupTodayCheck();
 }
 
 function applyTheme(){
