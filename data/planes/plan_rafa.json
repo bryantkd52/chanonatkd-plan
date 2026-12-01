@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-13",
+  "updated_at": "2026-12-01",
   "nivel": "Nivel Dragones",
-  "ciclo": "Viernes 13 al miércoles 25 de noviembre de 2026",
-  "enfoque_corto": "Una corrección a la vez",
-  "enfoque": "Isométrico activo: lunes a sábado. Pateo técnico: lunes, martes, miércoles y jueves. Poomsae: 13, 14, 16, 17, 18, 23, 24 y 25 de noviembre. Competencia del jueves 19 al domingo 22 de noviembre: pausa todo el plan y retómalo el lunes 23.",
+  "ciclo": "Martes 1 al martes 15 de diciembre de 2026",
+  "enfoque_corto": "Control, precisión y fluidez",
+  "enfoque": "Ciclo del 1 al 15 de diciembre: control de apoyos y transiciones, torsión del torso, claridad de movimientos y consistencia del timing.",
   "chanonaflexDias": "Lunes a sábado",
   "chanonaflex": [
     {
@@ -117,103 +117,114 @@
       "reps": "4 secuencias por lado / 1 serie"
     }
   ],
-  "poomsaeDias": "13, 14, 16, 17, 18, 23, 24 y 25 de noviembre",
+  "poomsaeDias": "Lunes a sábado",
   "poomsae": [
     {
-      "titulo": "Viernes 13 de noviembre",
-      "dia": "Viernes 13 de noviembre",
+      "titulo": "Martes 1 de diciembre",
+      "dia": "Martes 1 de diciembre",
       "tipo": "info",
-      "enfoque": "Taeguk 5, Taeguk 6 y Koryo (2 reps por forma)."
+      "enfoque": "Taeguk 5, línea 2: 8 min. Línea 3: 8 min."
     },
     {
-      "titulo": "Sábado 14 de noviembre",
-      "dia": "Sábado 14 de noviembre",
+      "titulo": "Miércoles 2 de diciembre",
+      "dia": "Miércoles 2 de diciembre",
       "tipo": "info",
-      "enfoque": "Taeguk 7, Taeguk 8 y Keumgang (2 reps por forma)."
+      "enfoque": "Taeguk 6, línea 3: 8 min. Transiciones y Beom Sogi: 8 min."
     },
     {
-      "titulo": "Lunes 16 de noviembre",
-      "dia": "Lunes 16 de noviembre",
+      "titulo": "Jueves 3 de diciembre",
+      "dia": "Jueves 3 de diciembre",
       "tipo": "info",
-      "enfoque": "Taebaek, Pyeonwon y Taeguk 5 (2 reps por forma)."
+      "enfoque": "Taeguk 7, línea 5: 8 min. Golpes hacia ambos lados: 8 min."
     },
     {
-      "titulo": "Martes 17 de noviembre",
-      "dia": "Martes 17 de noviembre",
+      "titulo": "Viernes 4 de diciembre",
+      "dia": "Viernes 4 de diciembre",
       "tipo": "info",
-      "enfoque": "Taeguk 6, Taeguk 7 y Koryo (2 reps por forma)."
+      "enfoque": "Pyeongwon, Ap Chagui + Yop Chagui: 8 min por lado."
     },
     {
-      "titulo": "Miércoles 18 de noviembre",
-      "dia": "Miércoles 18 de noviembre",
+      "titulo": "Sábado 5 de diciembre",
+      "dia": "Sábado 5 de diciembre",
       "tipo": "info",
-      "enfoque": "Taeguk 8, Keumgang, Taebaek y Pyeonwon (1 rep por forma)."
+      "enfoque": "Koryo, línea 3: 8 min entre ambos lados. Taebaek, línea 3: 8 min."
     },
     {
-      "titulo": "Jueves 19 de noviembre",
-      "dia": "Jueves 19 de noviembre",
+      "titulo": "Lunes 7 de diciembre",
+      "dia": "Lunes 7 de diciembre",
       "tipo": "info",
-      "enfoque": "Competencia. Durante estas fechas se pausa el plan de entrenamiento."
+      "enfoque": "Keumgang, líneas 3 y 5: 8 min por línea."
     },
     {
-      "titulo": "Viernes 20 de noviembre",
-      "dia": "Viernes 20 de noviembre",
+      "titulo": "Martes 8 de diciembre",
+      "dia": "Martes 8 de diciembre",
       "tipo": "info",
-      "enfoque": "Competencia. Durante estas fechas se pausa el plan de entrenamiento."
+      "enfoque": "Taeguk 8, última línea: 8 min. Taeguk 5, línea 2: 8 min."
     },
     {
-      "titulo": "Sábado 21 de noviembre",
-      "dia": "Sábado 21 de noviembre",
+      "titulo": "Miércoles 9 de diciembre",
+      "dia": "Miércoles 9 de diciembre",
       "tipo": "info",
-      "enfoque": "Competencia. Durante estas fechas se pausa el plan de entrenamiento."
+      "enfoque": "Taebaek, línea 2: 8 min. Transición de línea 3 a línea 4: 8 min."
     },
     {
-      "titulo": "Domingo 22 de noviembre",
-      "dia": "Domingo 22 de noviembre",
+      "titulo": "Jueves 10 de diciembre",
+      "dia": "Jueves 10 de diciembre",
       "tipo": "info",
-      "enfoque": "Competencia. Durante estas fechas se pausa el plan de entrenamiento."
+      "enfoque": "Pyeongwon, línea 4: 8 min. Ap Chagui + Yop Chagui: 4 min por lado."
     },
     {
-      "titulo": "Lunes 23 de noviembre",
-      "dia": "Lunes 23 de noviembre",
+      "titulo": "Viernes 11 de diciembre",
+      "dia": "Viernes 11 de diciembre",
       "tipo": "info",
-      "enfoque": "Pyeonwon (Pyonwong), línea de Ap Chagui + Yop Chagui: 8 min del lado izquierdo y 8 min del derecho."
+      "enfoque": "Koryo, línea 3: 8 min. Transición de línea 2 a la sección 2.2: 8 min."
     },
     {
-      "titulo": "Martes 24 de noviembre",
-      "dia": "Martes 24 de noviembre",
+      "titulo": "Sábado 12 de diciembre",
+      "dia": "Sábado 12 de diciembre",
       "tipo": "info",
-      "enfoque": "Koryo (línea 3): 8 min entre ambos lados. | Taebaek (línea 3): 8 min."
+      "enfoque": "Una ejecución completa de Taeguk 5, 6, 7 y 8, Koryo, Keumgang, Taebaek y Pyeongwon."
+    },
+    {
+      "titulo": "Lunes 14 de diciembre",
+      "dia": "Lunes 14 de diciembre",
+      "tipo": "info",
+      "enfoque": "Taeguk 6: Beom Sogi y transiciones, 8 min. Taeguk 7: torsión y golpes, 8 min."
+    },
+    {
+      "titulo": "Martes 15 de diciembre",
+      "dia": "Martes 15 de diciembre",
+      "tipo": "info",
+      "enfoque": "Elige las dos secciones que necesiten más ajuste: 8 min cada una. Termina con una ejecución completa de cada forma correspondiente."
     },
     {
       "titulo": "Koryo (línea 3) — lado izquierdo",
-      "dia": "Martes 24 de noviembre",
+      "dia": "Sábado 5 de diciembre",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1d39Oz_ASS6Yb-BIUclGe9QrT-WP9BgwS/view"
     },
     {
       "titulo": "Koryo (línea 3) — lado derecho",
-      "dia": "Martes 24 de noviembre",
+      "dia": "Sábado 5 de diciembre",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/116eSAk3WUKVvXneFxAAyuyrG0mu7pwIi/view"
     },
     {
       "titulo": "Taebaek (línea 3) — video de apoyo",
-      "dia": "Martes 24 de noviembre",
+      "dia": "Sábado 5 de diciembre",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK/view"
-    },
-    {
-      "titulo": "Miércoles 25 de noviembre",
-      "dia": "Miércoles 25 de noviembre",
-      "tipo": "info",
-      "enfoque": "Taebaek (línea 2): 8 min. | Pyeonwon, línea de Ap Chagui + Yop Chagui: 4 min por lado."
     }
   ],
   "indicacionesExtras": [
-    "Competencia del jueves 19 al domingo 22 de noviembre: pausa todo el plan y retómalo el lunes 23.",
-    "Tu esfuerzo sigue dando frutos. En cada sesión, elige una de las correcciones que vimos por Meet y aplícala desde la primera repetición.",
-    "Mantén el puño asistente en la cintura cuando corresponda. Después de patear, prepara los brazos desde que regresas a cámara y termina el movimiento al aterrizar. Busca que todo se vea fluido."
+    "Taeguk 5 — líneas 2 y 3: culmina las transiciones, controla la postura y evita pasos demasiado largos.",
+    "Taeguk 6 — línea 3: culmina cada movimiento; en Beom Sogi controla la flexión, el peso y el empuje de la pierna trasera.",
+    "Taeguk 7 — línea 5: busca torsión y giros fluidos; equilibra la precisión y la fuerza visual de ambos lados.",
+    "Taeguk 8 — última línea: marca la preparación y controla los hombros durante la Yop Chagui.",
+    "Koryo — línea 3: cuida la amplitud de la postura y controla el desplazamiento. Marca la transición entre línea 2 y sección 2.2.",
+    "Keumgang — líneas 3 y 5: coordina la cadera, el torso y el empuje; marca los movimientos de Santul Makki.",
+    "Taebaek: mantén el timing, coordina brazos y giro, y controla los pies en la transición de la línea 3 a la 4.",
+    "Pyeongwon — línea 4: prepara y torsiona el torso. En las patadas, controla los hombros, la elevación y el regreso. Ajusta la postura a la comodidad de la rodilla."
   ],
   "apuntes": [],
   "notasFinales": [
