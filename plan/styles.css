@@ -286,3 +286,8 @@ body.light .action.primary,body.light .bigCheckBtn{background:linear-gradient(18
   .dayCard{min-height:70px}
   .timerDisplay{font-size:48px}
 }
+.rafaDayNav { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:18px; padding:12px; border:1px solid rgba(255,255,255,.16); border-radius:18px; background:rgba(145,20,30,.16); backdrop-filter:blur(12px); }
+.rafaDayNav strong { text-align:center; }
+.rafaDayNav button:disabled { opacity:.4; cursor:not-allowed; }
+body.light .rafaDayNav { background:rgba(183,18,35,.10); border-color:rgba(150,10,20,.25); }
+@media(max-width:480px) { .rafaDayNav { gap:6px; padding:8px; } .rafaDayNav .action { padding:9px; font-size:.85rem; } .rafaDayNav strong { font-size:.87rem; } }
