@@ -132,6 +132,7 @@ Ejemplo de cambio permitido:
 - El nombre visible y archivo asignado del alumno deben tomarse de `data/alumnos.json` o de una instrucción explícita de Bryan.
 - No corregir, completar o cambiar nombres por inferencia.
 - Si hay ambigüedad entre el alumno indicado y el archivo asociado, detenerse y reportar la discrepancia antes de editar.
+- Para Rafa Hernández, conservar siempre los tres videos de isométrico activo de nivel 2: Yop Chagui, Ap Chagui y Dollyo Chagui. No quitarlos ni sustituirlos en ciclos posteriores, salvo indicación expresa posterior de Bryan.
 
 ## 8. Redacción técnica y deducciones
 
