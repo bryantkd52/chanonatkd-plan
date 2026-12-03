@@ -1,0 +1,10 @@
+const assert=require('assert/strict'),fs=require('fs'),vm=require('vm');
+const students=require(process.cwd()+'/data/alumnos.json');
+const ids=['rafa_hernandez','sr_jeremias','evan_mael','alma_patricia','patricio_leigh','daniele_biasetti','rodrigo_gonzalez','mtro_mariano_agustina','karen_sanchez','ximena_palacios','omar_azi','scarlet_arianna','maria_ponce','luis_holanda','rodrigo_jalisco','benyoced_calzadilla','leonardo_gonzalez','leticia_erguera','diego_pineda'];
+const storage=new Map();let fields=[{name:'inicio0',value:''},{name:'final0',value:''},{name:'nota',value:''}],handler;
+const form={querySelectorAll:()=>fields,addEventListener:(_,f)=>handler=f}, status={textContent:''};
+const ctx={alumnoId:'',planActual:null,alumnoActual:{},slugText:x=>x,section:(id,title,sub,inner)=>`<section id="${id}">${inner}</section>`,safeHtml:x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;'),localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},document:{getElementById:id=>id==='experienciaForm'?form:status}};
+vm.createContext(ctx);vm.runInContext(fs.readFileSync('plan/experiencia-alumno.js','utf8'),ctx);
+for(const id of ids){ctx.alumnoId=id;ctx.planActual=require(process.cwd()+'/data/planes/'+students[id].plan);assert.match(ctx.renderObjetivoExperiencia(ctx.planActual),/objetivo-experiencia/);assert.match(ctx.renderHerramientasExperiencia(ctx.planActual,false),/experienciaForm/)}
+ctx.alumnoId='rafa_hernandez';ctx.planActual={ciclo:'ciclo1'};ctx.setupExperiencia();fields[0].value='Voy mejorando';fields[2].value='Mejor control';handler({preventDefault(){}});assert.match(status.textContent,/Guardado/);fields.forEach(x=>x.value='');ctx.setupExperiencia();assert.equal(fields[0].value,'Voy mejorando');assert.equal(fields[2].value,'Mejor control');ctx.alumnoId='otro';fields.forEach(x=>x.value='');ctx.setupExperiencia();assert.equal(fields[0].value,'');ctx.alumnoId='chanonatkd_system';assert.match(ctx.renderRutaSystem(),/sin fechas obligatorias/);assert.equal(ctx.experienciaKey(),'chanonatkd-autoevaluacion-chanonatkd_system-system');
+console.log('OK: 19 planes, ruta System, persistencia y separación por alumno/ciclo.');

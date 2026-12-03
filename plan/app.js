@@ -219,8 +219,9 @@ function renderTodayCheck(){
     <section class="todayCheckPanel" id="todayCheckPanel">
       <p class="eyebrow">Entrenamiento de hoy</p>
       <h3 id="todayTitle">¿Ya completaste tu entrenamiento?</h3>
-      <p class="motivation">Marca este botón cuando termines. Al tocarlo, se guarda tu avance y la página vuelve al inicio.</p>
+      <p class="motivation">Marca este botón cuando termines para guardar tu avance en este dispositivo.</p>
       <button id="markTodayBtn" class="bigCheckBtn" type="button">✅ Marcar hoy como LISTO</button>
+      <p id="entrenamientoCompletado" class="motivation" role="status" aria-live="polite"></p>
     </section>`;
 }
 
@@ -231,6 +232,8 @@ function renderPage(plan, alumno){
   const notas = Array.isArray(plan.notasFinales) ? plan.notasFinales : [];
   content.innerHTML = [
     renderResumen(plan, alumno),
+    renderObjetivoExperiencia(plan),
+    renderHerramientasExperiencia(plan, false),
     `<div class="layoutGrid">${renderStreakSection()}${renderTimerSection()}</div>`,
     renderBotSection(),
     section("chanonaflex", "ChanonaFlex", "Flexibilidad", renderList(plan.chanonaflex, "ChanonaFlex", plan.chanonaflexDias)),
@@ -246,6 +249,7 @@ function renderPage(plan, alumno){
   setupStreak();
   setupTimer();
   setupBot();
+  setupExperiencia();
   setupTodayCheck();
 }
 
@@ -262,9 +266,11 @@ function renderRafaDailyPlan(plan, alumno){
   };
   content.innerHTML = [
     section('rafa-resumen','Tu entrenamiento','Ciclo actual',`<p>${safeHtml(plan.enfoque)}</p><div class="rafaDayNav"><button class="action" id="rafaPrev" type="button">← Anterior</button><strong id="rafaDate" aria-live="polite"></strong><button class="action" id="rafaNext" type="button">Siguiente →</button></div>`),
+    renderObjetivoExperiencia(plan),
     '<div id="rafaDaily" aria-live="polite"></div>',
     section('rafa-indicaciones','Indicaciones del profesor','Correcciones del ciclo',`<ul>${(plan.indicacionesExtras || []).map(s=>`<li>${safeHtml(s)}</li>`).join('')}</ul>`),
     section('rafa-apuntes','Apuntes','Tus notas', (plan.apuntes||[]).length ? `<ul>${plan.apuntes.map(s=>`<li>${safeHtml(s)}</li>`).join('')}</ul>` : '<div class="empty">Aún no hay apuntes.</div>'),
+    renderHerramientasExperiencia(plan, false),
     `<div class="layoutGrid">${renderStreakSection()}${renderTimerSection()}</div>`,
     renderBotSection(), renderTodayCheck()
   ].join('');
@@ -293,7 +299,7 @@ function renderRafaDailyPlan(plan, alumno){
   }
   document.getElementById('rafaPrev').addEventListener('click',()=>{if(selected>last)selected=new Date(last);else if(selected>first) selected.setDate(selected.getDate()-1);draw()});
   document.getElementById('rafaNext').addEventListener('click',()=>{if(selected<first)selected=new Date(first);else if(selected<last) selected.setDate(selected.getDate()+1);draw()});
-  draw(); setupStreak(); setupTimer(); setupBot(); setupTodayCheck();
+  draw(); setupStreak(); setupTimer(); setupBot(); setupTodayCheck(); setupExperiencia();
 }
 
 function applyTheme(){
@@ -366,7 +372,8 @@ function setupTodayCheck(){
     saveProgress(current);
     renderWeek();
     setupTodayCheck();
-    window.scrollTo({ top:0, behavior:"smooth" });
+    const message = document.getElementById("entrenamientoCompletado");
+    if(message) message.textContent = current[todayKey] ? "¡Entrenamiento completado! Cada repetición con intención suma a tu progreso. Descansa y prepárate para tu próxima sesión." : "Registro del entrenamiento desmarcado.";
   };
   const scrollBtn = document.getElementById("scrollTodayBtn");
   if(scrollBtn){
@@ -592,7 +599,7 @@ function capitalize(text){ return text.charAt(0).toUpperCase()+text.slice(1); }
     chipUpdated.textContent = plan.updated_at ? `🕒 ${safeText(plan.updated_at)}` : "🕒 Actualizado";
     chipSubscription.textContent = `💳 ${safeText(alumno.suscripcion_activa || "—")}`;
     brandSub.textContent = `Modo alumno • ${para}`;
-    goalText.textContent = alumnoId === "chanonatkd_system" ? "Cada práctica cuenta." : safeText(alumno.objetivo_proximo || plan.enfoque_corto || "");
+    goalText.textContent = alumnoId === "chanonatkd_system" ? "Tu avance comienza hoy." : safeText(alumno.objetivo_proximo || plan.enfoque_corto || "");
     if(alumno.link_entrenamiento){
       trainingLink.href = alumno.link_entrenamiento;
     }else{
