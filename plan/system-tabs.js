@@ -1,5 +1,18 @@
 (function(){
   let activeTabKey = "principiantes";
+  let selectedWeekday = new Date().getDay();
+  const weekdayNames = ["Domingo", "Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado"];
+  function plainDay(value){return String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();}
+  function assignedToday(item, weekday){
+    const d = plainDay(item?.dia || item?.dias || "");
+    if(weekday === 0) return false;
+    if(!d || /antes de|cada entrenamiento|todos los dias|lunes a sabado/.test(d)) return true;
+    return d.includes(plainDay(weekdayNames[weekday]));
+  }
+  function dailyItems(items){return (Array.isArray(items) ? items : []).filter(item=>assignedToday(item, selectedWeekday));}
+  function renderWeekdays(){
+    return `<div class="system-weekdays" aria-label="Día de entrenamiento">${[1,2,3,4,5,6,0].map(day=>`<button class="system-weekday ${selectedWeekday===day?'active':''}" type="button" data-weekday="${day}" aria-pressed="${selectedWeekday===day}">${weekdayNames[day]}</button>`).join("")}</div>`;
+  }
   let poomsaeLibraryState = {
     poomsae: "Taeguk 1",
     linea: "1",
@@ -493,19 +506,28 @@
     const calentamientoTitulo = tab.calentamientoTitulo || (tab.id === "principiantes" ? "Calentamiento" : "Calentamiento y activación");
     const parts = [tabResumen(tab)];
 
+    // Preserve the source plan. Day filtering only affects the current view.
+    tab = {...tab, calentamiento:dailyItems(tab.calentamiento), chanonaflex:dailyItems(tab.chanonaflex), isometrico:dailyItems(tab.isometrico), pateoTecnico:dailyItems(tab.pateoTecnico)};
+    if(selectedWeekday === 0 && tab.id !== "poomsae"){
+      parts.push(section(`tab-${tab.id}-descanso`, "Día de descanso", "Domingo", "<p>Hoy puedes descansar y recuperarte. Tus clases y herramientas siguen disponibles.</p>"));
+      return parts.join("");
+    }
+
     if(tab.id === "principiantes"){
-      parts.push(section(`tab-${tab.id}-calentamiento`, calentamientoTitulo, "Preparación inicial", renderList(tab.calentamiento, "Calentamiento", "Antes de entrenar")));
-      parts.push(section(`tab-${tab.id}-chanonaflex`, "ChanonaFlex", "Flexibilidad", renderList(tab.chanonaflex, "ChanonaFlex", tab.chanonaflexDias)));
-      parts.push(section(`tab-${tab.id}-isometricos`, "Isométrico activo", "Fuerza y control", renderList(tab.isometrico, "Isométrico", tab.isometricoDias)));
-      parts.push(section(`tab-${tab.id}-pateo`, "Pateo técnico", "Exclusivo para principiantes", renderList(tab.pateoTecnico, "Pateo", tab.pateoDias)));
+      if(tab.calentamiento.length) parts.push(section(`tab-${tab.id}-calentamiento`, calentamientoTitulo, "Preparación inicial", renderList(tab.calentamiento, "", "", true)));
+      if(tab.chanonaflex.length) parts.push(section(`tab-${tab.id}-chanonaflex`, "ChanonaFlex", "Flexibilidad", renderList(tab.chanonaflex, "", "", true)));
+      if(tab.isometrico.length) parts.push(section(`tab-${tab.id}-isometricos`, "Isométrico activo", "Fuerza y control", renderList(tab.isometrico, "", "", true, true)));
+      if(tab.pateoTecnico.length) parts.push(section(`tab-${tab.id}-pateo`, "Pateo técnico", "Exclusivo para principiantes", renderList(tab.pateoTecnico, "", "", true, true)));
     }else if(tab.id === "intermedios" || tab.id === "avanzados"){
-      parts.push(section(`tab-${tab.id}-calentamiento`, calentamientoTitulo, "Preparación inicial", renderList(tab.calentamiento, "Calentamiento", "Antes de entrenar")));
-      parts.push(section(`tab-${tab.id}-chanonaflex`, "ChanonaFlex", "Flexibilidad", renderList(tab.chanonaflex, "ChanonaFlex", tab.chanonaflexDias)));
-      parts.push(section(`tab-${tab.id}-isometricos`, "Isométrico activo", "Fuerza y control", renderList(tab.isometrico, "Isométrico", tab.isometricoDias)));
+      if(tab.calentamiento.length) parts.push(section(`tab-${tab.id}-calentamiento`, calentamientoTitulo, "Preparación inicial", renderList(tab.calentamiento, "", "", true)));
+      if(tab.chanonaflex.length) parts.push(section(`tab-${tab.id}-chanonaflex`, "ChanonaFlex", "Flexibilidad", renderList(tab.chanonaflex, "", "", true)));
+      if(tab.isometrico.length) parts.push(section(`tab-${tab.id}-isometricos`, "Isométrico activo", "Fuerza y control", renderList(tab.isometrico, "", "", true, true)));
     }else if(tab.id === "pateo"){
-      parts.push(section(`tab-${tab.id}-pateo`, "Pateo técnico", "Común para intermedios y avanzados", renderList(tab.pateoTecnico, "Pateo", tab.pateoDias)));
+      parts.push(section(`tab-${tab.id}-pateo`, "Pateo técnico", "Común para intermedios y avanzados", tab.pateoTecnico.length ? renderList(tab.pateoTecnico, "", "", true, true) : '<div class="empty">No hay pateo asignado para este día.</div>'));
     }else if(tab.id === "poomsae"){
-      if(tab.poomsae?.length) parts.push(section("tab-poomsae-cronograma", "Cronograma de entrenamiento de poomsae", "Planificación por día", window.renderPoomsaeSchedule(tab.poomsae, "es")));
+      const previous = selectedWeekday === 0 ? [] : dailyItems(tab.poomsae).map((item,index)=>({...item,titulo:`Práctica ${index+1}`,dia:weekdayNames[selectedWeekday]}));
+      if(previous.length) parts.push(section("tab-poomsae-cronograma", "Prácticas de poomsae", "Referencias de la programación anterior", `<p>Estas prácticas corresponden a la programación anterior. Consúltalas como referencia.</p>${renderList(previous, "", weekdayNames[selectedWeekday], true, true)}`));
+      if(selectedWeekday === 0) parts.push(section("tab-poomsae-descanso", "Día de descanso", "Domingo", "<p>Hoy puedes descansar y recuperarte. El buscador permanece disponible.</p>"));
       parts.push(renderPoomsaeLibrary(tab));
       parts.push(renderPoomsaeInstructions(tab));
 
@@ -594,6 +616,7 @@
     root.innerHTML = [
       renderSystemIntro(plan),
       renderSystemTabsNav(plan),
+      !["clases","herramientas"].includes(active.id) ? renderWeekdays() : "",
       `<div class="systemTabPanel" data-active-tab="${safeHtml(active.id)}">${activeContent}</div>`,
       renderFloatingTopButton()
     ].join("");
@@ -604,6 +627,10 @@
         renderSystemPage(plan, alumno);
       });
     });
+    root.querySelectorAll("[data-weekday]").forEach(btn=>btn.addEventListener("click",()=>{
+      selectedWeekday=Number(btn.dataset.weekday);
+      renderSystemPage(plan, alumno);
+    }));
 
     window.preparePlanSections?.();
     setupFloatingTopButton();
