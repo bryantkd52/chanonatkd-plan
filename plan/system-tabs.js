@@ -272,7 +272,7 @@
     return section("system-intro", "ChanonaTKD System por niveles", "Nueva estructura", `
       <p>${safeHtml(plan.enfoque || "Elige la pestaña que Bryan te indique.")}</p>
       <div class="systemNotice">
-        <strong>Importante:</strong> Esta página muestra varias opciones, pero el alumno debe trabajar solamente el nivel indicado por Bryan.
+        <strong>Importante:</strong> Esta página muestra varias opciones; trabaja solamente el nivel indicado por el Profesor Chanona.
       </div>`);
   }
 
