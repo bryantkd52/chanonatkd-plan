@@ -601,10 +601,7 @@ function capitalize(text){ return text.charAt(0).toUpperCase()+text.slice(1); }
     }
     if(alumnoId === "chanonatkd_system"){
       chipSubscription.hidden = true;
-      document.getElementById("renewalCard").hidden = true;
       document.body.classList.add("systemHeaderClean");
-    }else{
-      renderRenewalNotice(alumno);
     }
     renderPage(plan, alumno);
   }catch(err){
