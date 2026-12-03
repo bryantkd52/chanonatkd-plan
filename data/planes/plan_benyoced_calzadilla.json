@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-13",
+  "updated_at": "2026-12-03",
   "nivel": "Nivel Dragones",
-  "ciclo": "Viernes 13 al miércoles 25 de noviembre de 2026",
+  "ciclo": "Martes 1 al martes 15 de diciembre de 2026",
   "enfoque_corto": "Equilibrio y control al patear",
-  "enfoque": "ChanonaFlex: lunes a sábado. Isométrico activo: lunes a sábado. Pateo técnico: lunes y miércoles.",
+  "enfoque": "Ciclo del 1 al 15 de diciembre: flexibilidad, isométrico activo y trabajo técnico de pateo.",
   "chanonaflexDias": "FLEXIBILIDAD ADAPTIVA: LUNES A SÁBADO / 1 SERIE",
   "chanonaflex": [
     {
@@ -48,31 +48,31 @@
       "reps": "Según indicación del video"
     }
   ],
-  "pateoDias": "Lunes y miércoles",
+  "pateoDias": "Lunes, martes, miércoles y jueves",
   "pateoTecnico": [
     {
-      "titulo": "Ejercicio de fortalecimiento de tobillo con banda",
+      "titulo": "Elevacion de talones frente a pared",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1Sux7kXiJImkagl3ye2nN2bMjqmJOa18O/view?usp=drive_link",
+      "url": "https://drive.google.com/file/d/1OvmO3nrmM--QtIvgsREzFGANsCzzbXin/view?usp=drive_link",
       "dia": "Lunes y miércoles",
-      "enfoque": "Realiza cada repetición extremadamente lento.",
-      "reps": "5 repeticiones por lado / 1 serie"
-    },
-    {
-      "titulo": "Ejercicio 8 - Yop Chagui",
-      "tipo": "video",
-      "url": "https://drive.google.com/file/d/1tntiO-sLdDcmO5Jhivvyq6qyzsO6gISC/view?usp=sharing",
-      "dia": "Lunes y miércoles",
-      "enfoque": "Patea como máximo a la altura de la cintura. Cuida la técnica y la postura.",
-      "reps": "3 repeticiones por pierna / 2 series"
+      "reps": "8 repeticiones / 2 series",
+      "enfoque": "Sube y baja con control."
     },
     {
       "titulo": "Silla + Ap Chaguis 3 niveles",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1AS4bfSKwxw9duMZ6Rif4EaldzgSabrGS/view?usp=sharing",
+      "url": "https://drive.google.com/open?id=1AS4bfSKwxw9duMZ6Rif4EaldzgSabrGS&usp=drive_copy",
       "dia": "Lunes y miércoles",
-      "enfoque": "Cuida la técnica en los tres niveles.",
-      "reps": "5 repeticiones por pierna / 2 series"
+      "reps": "5 repeticiones por pierna / 2 series",
+      "enfoque": "Controla la subida y el regreso."
+    },
+    {
+      "titulo": "Ejercicio 1 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1IEhzAjlydHdjRSleXxWLABQfMTMsOMG1&usp=drive_copy",
+      "dia": "Martes y jueves",
+      "reps": "3 repeticiones por pierna / 2 series",
+      "enfoque": "Mantén la patada a la altura de la cintura como máximo."
     }
   ],
   "poomsaeDias": "No asignado en este ciclo",

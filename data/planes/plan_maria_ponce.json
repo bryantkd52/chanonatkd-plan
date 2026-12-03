@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-13",
+  "updated_at": "2026-12-03",
   "nivel": "Nivel Dragones",
-  "ciclo": "Viernes 13 al miércoles 25 de noviembre de 2026",
+  "ciclo": "Martes 1 al martes 15 de diciembre de 2026",
   "enfoque_corto": "Una corrección a la vez",
-  "enfoque": "Isométrico activo: lunes a sábado. Pateo técnico: lunes, martes, miércoles y jueves. Poomsae: lunes a sábado.",
+  "enfoque": "Ciclo del 1 al 15 de diciembre: flexibilidad, isométrico activo y trabajo técnico de pateo y poomsae.",
   "chanonaflexDias": "Lunes a sábado",
   "chanonaflex": [
     {
@@ -50,188 +50,266 @@
       "reps": "Según indicación del video"
     }
   ],
-  "pateoDias": "Lunes, martes, miércoles y jueves",
+  "pateoDias": "Lunes, martes, miércoles y jueves, viernes y sábado",
   "pateoTecnico": [
     {
-      "titulo": "Elevación de talones frente a pared",
+      "titulo": "Silla + Ap Chaguis 3 niveles",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1OvmO3nrmM--QtIvgsREzFGANsCzzbXin/view",
-      "dia": "Lunes y miércoles",
-      "enfoque": "Sube y baja con control.",
-      "reps": "10 reps / 2 series"
+      "url": "https://drive.google.com/open?id=1AS4bfSKwxw9duMZ6Rif4EaldzgSabrGS&usp=drive_copy",
+      "dia": "Lunes y jueves",
+      "reps": "5 repeticiones por pierna / 2 series",
+      "enfoque": "Cuida la postura al cambiar de nivel."
     },
     {
-      "titulo": "Ap Chagui sentado",
+      "titulo": "Propuesta + ap chagui reps",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1kgNL9L8yGHWr_vMbbCZYIelzlZvqizX/view",
-      "dia": "Lunes y miércoles",
-      "enfoque": "Controla la subida y el regreso.",
-      "reps": "6 reps por pierna / 2 series"
+      "url": "https://drive.google.com/open?id=1dmkR7vXtDA1P19Ymc8cgoIUFqoUVsdO4&usp=drive_copy",
+      "dia": "Lunes y jueves",
+      "reps": "6 repeticiones por pierna / 2 series",
+      "enfoque": "Coordina la preparación y el regreso."
     },
     {
-      "titulo": "Ap Chagui 3 niveles",
+      "titulo": "Ejercicio 1 - Yop Chagui",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1iUBOiNH65FT8PGaRTv8kT4gxDV2M6_Az/view",
-      "dia": "Lunes y miércoles",
-      "enfoque": "Mantén la postura al cambiar de altura.",
-      "reps": "5 reps por pierna / 2 series"
+      "url": "https://drive.google.com/open?id=1IEhzAjlydHdjRSleXxWLABQfMTMsOMG1&usp=drive_copy",
+      "dia": "Martes y viernes",
+      "reps": "5 repeticiones por pierna / 2 series",
+      "enfoque": "Mantén el control del apoyo y de la cadera."
     },
     {
-      "titulo": "Circuito aterrizaje + preparación - Taeguk 5 L2",
+      "titulo": "Ejercicio 2 - Yop Chagui",
       "tipo": "video",
-      "url": "https://drive.google.com/open?id=1aXojkxi9SDk10XS_OUDvYgIIkAvd5Thk&usp=drive_copy",
-      "dia": "Lunes y miércoles",
-      "enfoque": "Coordina la preparación de brazos con el aterrizaje.",
-      "reps": "5 reps por lado / 2 series"
+      "url": "https://drive.google.com/open?id=1QQtR5ObV1iiSqYx-GxFfOM1Lr1jnln70&usp=drive_copy",
+      "dia": "Martes y viernes",
+      "reps": "5 repeticiones por pierna / 2 series",
+      "enfoque": "Mantén la postura durante la repetición."
     },
     {
-      "titulo": "Ap + Yop + Turn hips silla",
+      "titulo": "Circular - 1",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1x5bWaaZb97dh3Kl8KyfoBbh7c6uE_dJO/view",
-      "dia": "Martes y jueves",
-      "enfoque": "Cambio de cadera lento y fluido.",
-      "reps": "5 reps por pierna / 2 series"
+      "url": "https://drive.google.com/open?id=1c2u9l4tcX8C5qIaZ7Rau0WmPZ0_KRx3H&usp=drive_copy",
+      "dia": "Miércoles y sábado",
+      "reps": "5 repeticiones por pierna / 2 series",
+      "enfoque": "Coordina cadera y pierna."
     },
     {
-      "titulo": "Ejercicio 14 - Yop Chagui",
+      "titulo": "Balance Ap + Dollyo + Yop",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1qx3PlIWmwbD45PR89PDdCo06fPBwK8Vr/view",
-      "dia": "Martes y jueves",
-      "enfoque": "Cuida la postura durante toda la repetición.",
-      "reps": "6 reps por pierna / 2 series"
-    },
-    {
-      "titulo": "Ap + Dollyo + Yop con regreso",
-      "tipo": "video",
-      "url": "https://drive.google.com/file/d/1pUIqQv-TZfUGYydpdg8bMH9qJrEpVTXR/view",
-      "dia": "Martes y jueves",
-      "enfoque": "Controla la cámara de regreso.",
-      "reps": "4 secuencias por pierna / 2 series"
-    },
-    {
-      "titulo": "Circuito de elevación + sostener + circular",
-      "tipo": "video",
-      "url": "https://drive.google.com/file/d/1Jrwnad5LdAZdG1d_75e2QI7U2sEVLcSP/view",
-      "dia": "Martes y jueves",
-      "enfoque": "Mantén el equilibrio al sostener.",
-      "reps": "4 secuencias por lado / 1 serie"
+      "url": "https://drive.google.com/open?id=1H5wkZLaFmtdAd9CoqllwN7m-OB156tei&usp=drive_copy",
+      "dia": "Miércoles y sábado",
+      "reps": "4 secuencias por pierna / 2 series",
+      "enfoque": "Mantén el equilibrio al cambiar de patada."
     }
   ],
   "poomsaeDias": "Lunes a sábado",
   "poomsae": [
     {
-      "titulo": "Viernes 13 de noviembre",
-      "dia": "Viernes 13 de noviembre",
-      "tipo": "info",
-      "enfoque": "Taeguk 8 (línea 1): 8 min."
-    },
-    {
-      "titulo": "Apoyo para el primer movimiento",
-      "dia": "Viernes 13 de noviembre",
+      "titulo": "Taeguk 8 - Primer movimiento",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1DWX9g7vzlLsRQGNNi4RxxlA4Cz3_pHiJ/view"
+      "url": "https://drive.google.com/open?id=1DWX9g7vzlLsRQGNNi4RxxlA4Cz3_pHiJ&usp=drive_copy",
+      "dia": "Martes 1 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
     },
     {
-      "titulo": "Sábado 14 de noviembre",
-      "dia": "Sábado 14 de noviembre",
-      "tipo": "info",
-      "enfoque": "Taeguk 8 (línea 2): 8 min."
-    },
-    {
-      "titulo": "Apoyo para la transición hacia Ap Kubi",
-      "dia": "Sábado 14 de noviembre",
+      "titulo": "Transición Taeguk 8 - L1 a L2 T8",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1jLw2HUDloOvSquTlVsgMwYOwJniQsLvW/view"
+      "url": "https://drive.google.com/open?id=1PC4Rgs-4I6Bml1FTC-kl_bljImEfCow8&usp=drive_copy",
+      "dia": "Martes 1 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
     },
     {
-      "titulo": "Lunes 16 de noviembre",
-      "dia": "Lunes 16 de noviembre",
-      "tipo": "info",
-      "enfoque": "Taeguk 8 (línea 3): 8 min."
-    },
-    {
-      "titulo": "Taeguk 8 (línea 3) — video de apoyo",
-      "dia": "Lunes 16 de noviembre",
+      "titulo": "Transicion hacia ap kubi L2 T8 - Taeguk 8",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1D0g3Jmt0weJ90WGhV8LpACklDeghuC-d/view"
+      "url": "https://drive.google.com/open?id=1jLw2HUDloOvSquTlVsgMwYOwJniQsLvW&usp=drive_copy",
+      "dia": "Miércoles 2 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
     },
     {
-      "titulo": "Martes 17 de noviembre",
-      "dia": "Martes 17 de noviembre",
-      "tipo": "info",
-      "enfoque": "Taeguk 8 (línea 4): 8 min."
-    },
-    {
-      "titulo": "Taeguk 8 (línea 4) — video de apoyo",
-      "dia": "Martes 17 de noviembre",
+      "titulo": "L3 Taeguk 8 - T8 L3",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1tzS67xEzs3v28T1-kYC1ImguBsXvlsuE/view"
+      "url": "https://drive.google.com/open?id=1yNXOjP9b6Zgf7UC48anqyO0E5BcFQyXH&usp=drive_copy",
+      "dia": "Miércoles 2 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
     },
     {
-      "titulo": "Miércoles 18 de noviembre",
-      "dia": "Miércoles 18 de noviembre",
-      "tipo": "info",
-      "enfoque": "Taeguk 8: enlaza las líneas 1 y 2, luego las líneas 3 y 4. Haz 3 pasadas por bloque."
-    },
-    {
-      "titulo": "Jueves 19 de noviembre",
-      "dia": "Jueves 19 de noviembre",
-      "tipo": "info",
-      "enfoque": "Taeguk 8 (línea 1): 8 min."
-    },
-    {
-      "titulo": "Apoyo para el primer movimiento",
-      "dia": "Jueves 19 de noviembre",
+      "titulo": "L4 Taeguk 8 - T8 L4",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1DWX9g7vzlLsRQGNNi4RxxlA4Cz3_pHiJ/view"
+      "url": "https://drive.google.com/open?id=1GCH6JTNZhtumNmek2I0UWW9auQgA9w6w&usp=drive_copy",
+      "dia": "Jueves 3 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
     },
     {
-      "titulo": "Viernes 20 de noviembre",
-      "dia": "Viernes 20 de noviembre",
-      "tipo": "info",
-      "enfoque": "Taeguk 8 (línea 2): 8 min."
-    },
-    {
-      "titulo": "Apoyo para la transición hacia Ap Kubi",
-      "dia": "Viernes 20 de noviembre",
+      "titulo": "L5 Taeguk 8 - T8 L5",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1jLw2HUDloOvSquTlVsgMwYOwJniQsLvW/view"
+      "url": "https://drive.google.com/open?id=1PHIh6QX46sIzk5XbVo1wWB10hm1CUS4p&usp=drive_copy",
+      "dia": "Jueves 3 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
     },
     {
-      "titulo": "Sábado 21 de noviembre",
-      "dia": "Sábado 21 de noviembre",
-      "tipo": "info",
-      "enfoque": "Taeguk 8 (línea 3): 8 min."
-    },
-    {
-      "titulo": "Taeguk 8 (línea 3) — video de apoyo",
-      "dia": "Sábado 21 de noviembre",
+      "titulo": "Taeguk 8 - Primer movimiento",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1D0g3Jmt0weJ90WGhV8LpACklDeghuC-d/view"
+      "url": "https://drive.google.com/open?id=1DWX9g7vzlLsRQGNNi4RxxlA4Cz3_pHiJ&usp=drive_copy",
+      "dia": "Viernes 4 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
     },
     {
-      "titulo": "Lunes 23 de noviembre",
-      "dia": "Lunes 23 de noviembre",
-      "tipo": "info",
-      "enfoque": "Taeguk 8 (línea 4): 8 min."
-    },
-    {
-      "titulo": "Taeguk 8 (línea 4) — video de apoyo",
-      "dia": "Lunes 23 de noviembre",
+      "titulo": "Transición Taeguk 8 - L1 a L2 T8",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1tzS67xEzs3v28T1-kYC1ImguBsXvlsuE/view"
+      "url": "https://drive.google.com/open?id=1PC4Rgs-4I6Bml1FTC-kl_bljImEfCow8&usp=drive_copy",
+      "dia": "Viernes 4 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
     },
     {
-      "titulo": "Martes 24 de noviembre",
-      "dia": "Martes 24 de noviembre",
-      "tipo": "info",
-      "enfoque": "Taeguk 8: haz 3 pasadas de las líneas 1 a 4 de corrido."
+      "titulo": "Transicion hacia ap kubi L2 T8 - Taeguk 8",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1jLw2HUDloOvSquTlVsgMwYOwJniQsLvW&usp=drive_copy",
+      "dia": "Sábado 5 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
     },
     {
-      "titulo": "Miércoles 25 de noviembre",
-      "dia": "Miércoles 25 de noviembre",
-      "tipo": "info",
-      "enfoque": "Taeguk 8: dedica 8 min a la transición que más te cueste y termina con 2 pasadas de las líneas 1 a 4."
+      "titulo": "L3 Taeguk 8 - T8 L3",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1yNXOjP9b6Zgf7UC48anqyO0E5BcFQyXH&usp=drive_copy",
+      "dia": "Sábado 5 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "L4 Taeguk 8 - T8 L4",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1GCH6JTNZhtumNmek2I0UWW9auQgA9w6w&usp=drive_copy",
+      "dia": "Lunes 7 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "L5 Taeguk 8 - T8 L5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PHIh6QX46sIzk5XbVo1wWB10hm1CUS4p&usp=drive_copy",
+      "dia": "Lunes 7 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "Taeguk 8 - Primer movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1DWX9g7vzlLsRQGNNi4RxxlA4Cz3_pHiJ&usp=drive_copy",
+      "dia": "Martes 8 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "Transición Taeguk 8 - L1 a L2 T8",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PC4Rgs-4I6Bml1FTC-kl_bljImEfCow8&usp=drive_copy",
+      "dia": "Martes 8 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "Transicion hacia ap kubi L2 T8 - Taeguk 8",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1jLw2HUDloOvSquTlVsgMwYOwJniQsLvW&usp=drive_copy",
+      "dia": "Miércoles 9 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "L3 Taeguk 8 - T8 L3",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1yNXOjP9b6Zgf7UC48anqyO0E5BcFQyXH&usp=drive_copy",
+      "dia": "Miércoles 9 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "L4 Taeguk 8 - T8 L4",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1GCH6JTNZhtumNmek2I0UWW9auQgA9w6w&usp=drive_copy",
+      "dia": "Jueves 10 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "L5 Taeguk 8 - T8 L5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PHIh6QX46sIzk5XbVo1wWB10hm1CUS4p&usp=drive_copy",
+      "dia": "Jueves 10 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "Taeguk 8 - Primer movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1DWX9g7vzlLsRQGNNi4RxxlA4Cz3_pHiJ&usp=drive_copy",
+      "dia": "Viernes 11 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "Transición Taeguk 8 - L1 a L2 T8",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PC4Rgs-4I6Bml1FTC-kl_bljImEfCow8&usp=drive_copy",
+      "dia": "Viernes 11 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "Transicion hacia ap kubi L2 T8 - Taeguk 8",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1jLw2HUDloOvSquTlVsgMwYOwJniQsLvW&usp=drive_copy",
+      "dia": "Sábado 12 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "L3 Taeguk 8 - T8 L3",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1yNXOjP9b6Zgf7UC48anqyO0E5BcFQyXH&usp=drive_copy",
+      "dia": "Sábado 12 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "L4 Taeguk 8 - T8 L4",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1GCH6JTNZhtumNmek2I0UWW9auQgA9w6w&usp=drive_copy",
+      "dia": "Lunes 14 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "L5 Taeguk 8 - T8 L5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PHIh6QX46sIzk5XbVo1wWB10hm1CUS4p&usp=drive_copy",
+      "dia": "Lunes 14 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "Taeguk 8 - Primer movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1DWX9g7vzlLsRQGNNi4RxxlA4Cz3_pHiJ&usp=drive_copy",
+      "dia": "Martes 15 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "Transición Taeguk 8 - L1 a L2 T8",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PC4Rgs-4I6Bml1FTC-kl_bljImEfCow8&usp=drive_copy",
+      "dia": "Martes 15 de diciembre",
+      "reps": "8 minutos",
+      "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
     }
   ],
   "indicacionesExtras": [
