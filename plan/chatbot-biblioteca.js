@@ -7,6 +7,7 @@
       .replace(/\b(?:dolio|dolyo|dollyo|dolio|dollyeo)\b/g,'dollyo')
       .replace(/\b(?:yop|yeop)\b/g,'yop')
       .replace(/\b(?:tae\s*guk|taeguek)\b/g,'taeguk')
+      .replace(/\b(?:pyonwong|pyeongwon|pyongwon)\b/g,'pyeongwon')
       .replace(/\bt([1-8])\b/g,'taeguk $1')
       .replace(/\b(?:isometricos|isometrica|isometricas)\b/g,'isometrico')
       .replace(/\bpatada\s+(?:de\s+)?(?:lado|lateral)\b/g,'yop chagui')

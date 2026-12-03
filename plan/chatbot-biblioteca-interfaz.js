@@ -3,9 +3,14 @@
   'use strict';
   let lastQuestion='', offset=0, catalogue;
   function items(){
-    if(!catalogue) catalogue=fetch('../data/chatbot-catalogo.json?v=20261203-1')
-      .then(r=>{if(!r.ok) throw new Error('catalogo');return r.json();})
-      .then(data=>data.items);
+    if(!catalogue) catalogue=Promise.all([
+      fetch('../data/chatbot-catalogo.json?v=20261203-1'),
+      fetch('../data/chatbot-academia.json?v=20261203-1')
+    ]).then(async responses=>{
+      if(responses.some(r=>!r.ok)) throw new Error('catalogo');
+      const [general,academia]=await Promise.all(responses.map(r=>r.json()));
+      return [...general.items,...academia.items];
+    });
     return catalogue;
   }
   function bubble(type,text){
@@ -67,7 +72,11 @@
         const li=document.createElement('li'), a=document.createElement('a');
         a.href=item.url;a.target='_blank';a.rel='noopener noreferrer';
         a.textContent=item.title.replace(/\.(mp4|m4a|wav)$/i,'')+' ('+(item.type==='audio'?'audio':'video')+')';
-        li.appendChild(a);list.appendChild(li);
+        li.appendChild(a);
+        if(item.source==='academia'){
+          const notice=document.createElement('span');notice.textContent=' — Esto abre si tienes acceso a la Academia Digital.';li.appendChild(notice);
+        }
+        list.appendChild(li);
       }
       answer.appendChild(list);
       if(offset<matches.length){const tip=document.createElement('span');tip.textContent='Si quieres más opciones, escribe «más».';answer.appendChild(tip);}
