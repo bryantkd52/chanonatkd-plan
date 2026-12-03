@@ -590,6 +590,7 @@
       renderStreakSection(),
       renderTimerSection(),
       renderBotSection(),
+      renderHerramientasExperiencia(planActual, true),
       renderTodayCheck()
     ].join("");
   }
@@ -615,6 +616,7 @@
 
     root.innerHTML = [
       renderSystemIntro(plan),
+      renderRutaSystem(),
       renderSystemTabsNav(plan),
       !["clases","herramientas"].includes(active.id) ? renderWeekdays() : "",
       `<div class="systemTabPanel" data-active-tab="${safeHtml(active.id)}">${activeContent}</div>`,
@@ -640,6 +642,7 @@
       setupStreak();
       setupTimer();
       setupBot();
+      setupExperiencia();
       setupTodayCheck();
     }
 
