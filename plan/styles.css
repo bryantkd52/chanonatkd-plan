@@ -94,6 +94,9 @@ h3{margin:0;font-size:18px;letter-spacing:.2px;overflow-wrap:anywhere}
 .chip.red{border-color:rgba(255,31,31,.55);background:rgba(255,31,31,.10)}
 .heroActions{gap:10px;flex-wrap:wrap;margin-top:18px}
 .renewalCard{width:min(100%,410px);padding:18px;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:start;background:linear-gradient(135deg,rgba(255,31,31,.14),var(--card))}
+.motivationCard{grid-template-columns:auto 1fr}
+.motivationCard p{margin:10px 0;line-height:1.5}
+.motivationCard small{color:var(--muted);line-height:1.4}
 .cardIcon{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;border:1px solid var(--line);background:rgba(255,31,31,.10)}
 
 .main{border:1px solid var(--line);background:rgba(0,0,0,.18);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
