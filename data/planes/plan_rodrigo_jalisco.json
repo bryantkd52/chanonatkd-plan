@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-13",
+  "updated_at": "2026-12-03",
   "nivel": "Nivel Dragones",
-  "ciclo": "Viernes 13 al miércoles 25 de noviembre de 2026",
+  "ciclo": "Martes 1 al martes 15 de diciembre de 2026",
   "enfoque_corto": "Equilibrio y control al patear",
-  "enfoque": "ChanonaFlex: lunes a sábado. Isométrico activo: lunes a sábado. Pateo técnico: jueves, viernes y sábado.",
+  "enfoque": "Ciclo del 1 al 15 de diciembre: flexibilidad, isométrico activo y trabajo técnico de pateo.",
   "chanonaflexDias": "Lunes a sábado",
   "chanonaflex": [
     {
@@ -50,47 +50,55 @@
       "reps": "Según indicación del video"
     }
   ],
-  "pateoDias": "Jueves, viernes y sábado",
+  "pateoDias": "Lunes a viernes",
   "pateoTecnico": [
     {
-      "titulo": "Ejercicio de fortalecimiento de tobillo con banda",
+      "titulo": "Elevacion de talones frente a pared",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1Sux7kXiJImkagl3ye2nN2bMjqmJOa18O/view?usp=drive_link",
-      "dia": "Jueves",
-      "enfoque": "Haz cada repetición a un ritmo extremadamente lento.",
-      "reps": "10 repeticiones por lado / 1 serie"
+      "url": "https://drive.google.com/file/d/1OvmO3nrmM--QtIvgsREzFGANsCzzbXin/view?usp=drive_link",
+      "dia": "Lunes y miércoles",
+      "reps": "10 repeticiones / 2 series",
+      "enfoque": "Sube y baja con control."
     },
     {
-      "titulo": "Balance Ap + Dollyo + Yop",
+      "titulo": "Ap Chagui contra pared",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1H5wkZLaFmtdAd9CoqllwN7m-OB156tei/view?usp=drivesdk",
-      "dia": "Viernes",
-      "enfoque": "Mantén un ritmo lento y fluido.",
-      "reps": "5 repeticiones por pierna / 2 series"
+      "url": "https://drive.google.com/file/d/1CX6PkR9CrTaOvZxrZPKTyc1mPfcfJ4wp/view?usp=drive_link",
+      "dia": "Lunes y miércoles",
+      "reps": "6 repeticiones por pierna / 2 series",
+      "enfoque": "Mantén la postura y controla el regreso."
     },
     {
-      "titulo": "Ap Chagui Extensión completa",
+      "titulo": "Silla + Ap Chaguis 3 niveles",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1QwJjk1Ku_Vl3dOgMIhPJ9q-zSkvv6BuU/view?usp=drivesdk",
-      "dia": "Viernes",
-      "enfoque": "Controla la extensión y el regreso.",
-      "reps": "8 repeticiones por pierna / 2 series"
+      "url": "https://drive.google.com/open?id=1AS4bfSKwxw9duMZ6Rif4EaldzgSabrGS&usp=drive_copy",
+      "dia": "Lunes y miércoles",
+      "reps": "5 repeticiones por pierna / 2 series",
+      "enfoque": "Cambia de altura sin perder el control."
     },
     {
-      "titulo": "Yop Chagui + toque piso + equilibrio",
+      "titulo": "Ejercicio 1 - Yop Chagui",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1ZQ3ud3bkEQJcvSnUelWDVR4ECdwv1_Vn/view?usp=drivesdk",
-      "dia": "Sábado",
-      "enfoque": "Cuida el equilibrio en cada repetición.",
-      "reps": "5 repeticiones por pierna / 2 series"
+      "url": "https://drive.google.com/open?id=1IEhzAjlydHdjRSleXxWLABQfMTMsOMG1&usp=drive_copy",
+      "dia": "Martes y jueves",
+      "reps": "5 repeticiones por pierna / 2 series",
+      "enfoque": "Controla la postura y el apoyo."
     },
     {
-      "titulo": "Circuito Yop Chagui con Bloque",
+      "titulo": "Ejercicio 2 - Yop Chagui",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1KM43-3SXmlc6A-4DTSN3q9aLeZ6A2kgo/view?usp=drivesdk",
-      "dia": "Jueves",
-      "enfoque": "Sigue la secuencia del video.",
-      "reps": "1 vuelta por lado"
+      "url": "https://drive.google.com/open?id=1QQtR5ObV1iiSqYx-GxFfOM1Lr1jnln70&usp=drive_copy",
+      "dia": "Martes y jueves",
+      "reps": "5 repeticiones por pierna / 2 series",
+      "enfoque": "Mantén el equilibrio durante cada repetición."
+    },
+    {
+      "titulo": "Fortalecimiento muñeca",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1n5rHjy-8GnsRuW92dP995xllb47UJ3mW/view?usp=drive_link",
+      "dia": "Lunes, miércoles y viernes",
+      "reps": "10 repeticiones / 2 series",
+      "enfoque": "Trabaja con control."
     }
   ],
   "poomsaeDias": "No asignado en este ciclo",
