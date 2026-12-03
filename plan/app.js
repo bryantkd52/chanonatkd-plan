@@ -201,7 +201,7 @@ function renderTimerSection(){
 function renderBotSection(){
   return section("bot", "ChanonaTKD BOT", "Ayuda rápida", `
     <div id="botMessages" class="botMessages">
-      <div class="botBubble">Hola 👋 Soy <b>ChanonaTKD BOT</b>. Puedo orientarte con dudas comunes y revisar ejercicios de tu plan actual.</div>
+      <div class="botBubble">Hola 👋 Soy <b>ChanonaTKD BOT</b>. Pregúntame por una patada, poomsae o ejercicio y buscaré recursos de la biblioteca para ti.</div>
     </div>
     <form id="botForm" class="botForm">
       <input id="botInput" type="text" placeholder="Escribe tu duda..." autocomplete="off" />
