@@ -225,7 +225,7 @@ function renderTodayCheck(){
 }
 
 function renderPage(plan, alumno){
-  if(alumnoId === "rafa_hernandez") return renderRafaDailyPlan(plan, alumno);
+  if(["rafa_hernandez", "sr_jeremias"].includes(alumnoId)) return renderRafaDailyPlan(plan, alumno);
   const split = splitPoomsae(plan);
   const extras = getIndicacionesExtras(plan);
   const notas = Array.isArray(plan.notasFinales) ? plan.notasFinales : [];
@@ -286,7 +286,7 @@ function renderRafaDailyPlan(plan, alumno){
     });
     panel.innerHTML = [
       flex.length && section('rafa-flex','ChanonaFlex','Flexibilidad',renderList(flex,'',plan.chanonaflexDias,true)),
-      iso.length && section('rafa-iso','Isométrico activo','Fuerza y control',renderList(iso,'',plan.isometricoDias,true)),
+      iso.length && section('rafa-iso','Isométrico activo','Fuerza y control',renderList(iso,'',plan.isometricoDias,true,alumnoId === 'sr_jeremias')),
       kicks.length && section('rafa-pateo','Pateo técnico','Control y precisión',renderList(kicks,'',plan.pateoDias,true,true)),
       poomsae.length && section('rafa-poomsae','Poomsae','Trabajo del día',renderList(poomsae,'',plan.poomsaeDias,true,true))
     ].filter(Boolean).join('') || '<div class="section"><div class="sectionBody">No hay trabajo asignado para este día.</div></div>';
