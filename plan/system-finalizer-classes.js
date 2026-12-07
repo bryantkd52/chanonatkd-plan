@@ -35,6 +35,8 @@
   // Append new recordings to the matching library; never remove historical sessions.
   window.systemClassLibraries = {
     poomsae: [
+    { "titulo": "Taeguk 1 - Línea 4 y 5", "tipo": "video", "url": "https://drive.google.com/file/d/1bdmy3KdgBdVITtudPzW5I7ta9vnTxivz/view?usp=drivesdk" },
+    { "titulo": "Taeguk 1 - Línea 3", "tipo": "video", "url": "https://drive.google.com/file/d/1s2AigGeLpPYxS4ReYYSZX4hG9SvjIJqE/view?usp=drivesdk" },
     {
         "titulo": "Introducción Poomsae - ChanonaTKD System",
         "url": "https://drive.google.com/file/d/1yYf9_D7rrB1lnBYly73Yw7cKzwyoEasE/view?usp=drive_link",
@@ -52,6 +54,7 @@
 }
 ],
     pateo: [
+    { "titulo": "Sesión de pateo - Circuito Yop y Ap Chagui", "tipo": "video", "url": "https://drive.google.com/file/d/1pqW8fJLw7cX8bF96LZAY2_LcEx0EWt0n/view?usp=drivesdk" },
     {
         "titulo": "Introducción Pateo - ChanonaTKD System",
         "url": "https://drive.google.com/file/d/1ad_2iLvbIP7I6G-XbMTHIvuR0lZyd8HO/view?usp=sharing",
@@ -69,6 +72,7 @@
 }
 ],
     flexibilidad: [
+    { "titulo": "Sesión de flexibilidad - Circuito dinámico", "tipo": "video", "url": "https://drive.google.com/file/d/1p2TV2VFlBovy6jJo_C2N49LEoII7rKla/view?usp=drivesdk" },
     {
         "titulo": "Sesión 1 - Isquiotibiales y pantorrillas - ChanonaTKD System",
         "url": "https://drive.google.com/file/d/1ZqDvf2HG_kNswpVPkAWE7D3AKT7W015k/view?usp=sharing",
