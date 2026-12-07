@@ -348,5 +348,12 @@
     "suscripcion_activa": "Por confirmar",
     "link_entrenamiento": "https://meet.google.com/zvo-ratx-scp",
     "objetivo_proximo": "Mejora de poomsae y flexibilidad"
+  },
+  "natalia_rivera_sandoval": {
+    "nombre": "Natalia Rivera Sandoval",
+    "plan": "plan_natalia_rivera_sandoval.json",
+    "plan_activo": "Entrenamiento personalizado",
+    "objetivo_proximo": "Potencializar poomsae de competencia",
+    "link_entrenamiento": "https://meet.google.com/dsk-kzvb-rgr"
   }
 }
