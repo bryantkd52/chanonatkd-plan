@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-01",
-  "nivel": "Por definir",
-  "ciclo": "Martes 1 al martes 15 de diciembre de 2026",
-  "enfoque_corto": "Poomsae de competencia",
-  "enfoque": "Potencializar el poomsae de competencia. Plan inicial basado en el entrenamiento de Rafa, pendiente de ajustes después de conocerte.",
+  "updated_at": "2026-12-08",
+  "nivel": "Dragones Forjando Bases 2",
+  "ciclo": "Martes 8 al martes 15 de diciembre de 2026",
+  "enfoque_corto": "Poomsae, pateo y posturas",
+  "enfoque": "Mejorar poomsae, pateo y posturas, priorizando Taeguk 8 y Koryo, la extensión consciente de la pierna de apoyo, el control de Yop Chagui y la dirección de los aterrizajes.",
   "chanonaflexDias": "Lunes a sábado",
   "chanonaflex": [
     {
@@ -11,7 +11,7 @@
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1mV7dkockaExAief_qW7RsMUuouwfMKM7/view?usp=sharing",
       "dia": "Lunes a sábado",
-      "enfoque": "Prepara el cuerpo antes del trabajo principal.",
+      "enfoque": "Prepara el cuerpo antes de entrenar.",
       "reps": "Según indicación del video"
     },
     {
@@ -19,234 +19,130 @@
       "tipo": "video",
       "url": "https://drive.google.com/file/d/16UN5_qf8r8Vr5SVuWnuU5KaNibrzFcDQ/view?usp=sharing",
       "dia": "Lunes a sábado",
-      "enfoque": "Trabaja el rango, el control y la alineación.",
+      "enfoque": "Trabaja la flexibilidad de forma controlada.",
       "reps": "Según indicación del video"
     }
   ],
-  "isometricoDias": "Lunes a sábado",
+  "isometricoDias": "Lunes, martes, jueves y viernes",
   "isometrico": [
-    {
-      "titulo": "Isométrico Activo - Yop Chagui - Nivel 2",
-      "tipo": "video",
-      "url": "https://drive.google.com/file/d/1CmRB-nx4GeoPqFrpaAbClkx71BL3Yxjw/view?usp=sharing",
-      "dia": "Lunes y jueves",
-      "reps": "Según indicación del video"
-    },
     {
       "titulo": "Isométrico activo - Ap Chagui - Nivel 2",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1SWtdQOVyBEX7GTYPjPSqKz-kUiruQv6w/view?usp=sharing",
-      "dia": "Martes y viernes",
+      "dia": "Lunes y jueves",
+      "enfoque": "Mantenga la postura con control.",
       "reps": "Según indicación del video"
     },
     {
-      "titulo": "Isométrico activo - Dollyo Chagui - Nivel 2",
+      "titulo": "Isométrico Activo - Yop Chagui - Nivel 2",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1dzu_m86xye5Mr8dNE_gqozNA8k_zf6Cx/view?usp=sharing",
-      "dia": "Miércoles y sábado",
+      "url": "https://drive.google.com/file/d/1CmRB-nx4GeoPqFrpaAbClkx71BL3Yxjw/view?usp=sharing",
+      "dia": "Martes y viernes",
+      "enfoque": "Controle el apoyo y la postura.",
       "reps": "Según indicación del video"
     }
   ],
   "pateoDias": "Lunes a sábado",
   "pateoTecnico": [
     {
+      "titulo": "Ap Chagui contra pared",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1CX6PkR9CrTaOvZxrZPKTyc1mPfcfJ4wp/view?usp=drive_link",
+      "dia": "Lunes y jueves",
+      "enfoque": "Observe la pierna de apoyo y extienda la rodilla de forma consciente.",
+      "reps": "Según indicación del video"
+    },
+    {
       "titulo": "Ap Chagui 3 niveles",
       "tipo": "video",
       "url": "https://drive.google.com/open?id=1iUBOiNH65FT8PGaRTv8kT4gxDV2M6_Az&usp=drive_copy",
       "dia": "Lunes y jueves",
-      "reps": "5 repeticiones por pierna / 2 series",
-      "enfoque": "Controla la postura y el regreso de la pierna."
+      "enfoque": "Controle la pierna de apoyo y el regreso de la patada.",
+      "reps": "Según indicación del video"
     },
     {
-      "titulo": "Propuesta + ap chagui reps",
+      "titulo": "Koryo L1 hold yop + Pyonwong",
       "tipo": "video",
-      "url": "https://drive.google.com/open?id=1dmkR7vXtDA1P19Ymc8cgoIUFqoUVsdO4&usp=drive_copy",
-      "dia": "Lunes y jueves",
-      "reps": "6 repeticiones por pierna / 2 series",
-      "enfoque": "Eleva la rodilla con control y coordina la preparación."
-    },
-    {
-      "titulo": "Ejercicio 14 - Yop Chagui",
-      "tipo": "video",
-      "url": "https://drive.google.com/open?id=1qx3PlIWmwbD45PR89PDdCo06fPBwK8Vr&usp=drive_copy",
+      "url": "https://drive.google.com/open?id=1EvUXdSs21NOAQR8OkD5ip6MeEApvUDDy&usp=drive_copy",
       "dia": "Martes y viernes",
-      "reps": "6 repeticiones por pierna / 2 series",
-      "enfoque": "Evita inclinar los hombros y controla la cámara de regreso."
+      "enfoque": "Prepare la rodilla hacia el pecho, gire el pie de apoyo desde el inicio y controle el regreso.",
+      "reps": "Según indicación del video"
     },
     {
-      "titulo": "Linea 3 Koryo - Sentadilla y camara",
+      "titulo": "Doble yop hold - landing L3 koryo",
       "tipo": "video",
-      "url": "https://drive.google.com/open?id=1dlhr114oOT6oiKKaD_02J-MUBPEma9Gn&usp=drive_copy",
+      "url": "https://drive.google.com/open?id=1t70roD4P_sHZHdkCqufINYq2RJ3lNTNZ&usp=drive_copy",
       "dia": "Martes y viernes",
-      "reps": "5 repeticiones por lado / 2 series",
-      "enfoque": "Mantén estable el pie de apoyo y controla la cadera."
+      "enfoque": "Controle la trayectoria, la mirada y el aterrizaje sin lanzar el torso hacia delante.",
+      "reps": "Según indicación del video"
     },
     {
-      "titulo": "Circular - 1",
+      "titulo": "Elevacion de talones frente a pared",
       "tipo": "video",
-      "url": "https://drive.google.com/open?id=1c2u9l4tcX8C5qIaZ7Rau0WmPZ0_KRx3H&usp=drive_copy",
+      "url": "https://drive.google.com/file/d/1OvmO3nrmM--QtIvgsREzFGANsCzzbXin/view?usp=drive_link",
       "dia": "Miércoles y sábado",
-      "reps": "5 repeticiones por pierna / 2 series",
-      "enfoque": "Coordina la cadera y controla el regreso de la pierna."
-    },
-    {
-      "titulo": "Balance Ap + Dollyo + Yop",
-      "tipo": "video",
-      "url": "https://drive.google.com/open?id=1H5wkZLaFmtdAd9CoqllwN7m-OB156tei&usp=drive_copy",
-      "dia": "Miércoles y sábado",
-      "reps": "4 secuencias por pierna / 2 series",
-      "enfoque": "Mantén el equilibrio y controla la cadera al cambiar de patada."
+      "enfoque": "Trabaje las pantorrillas con control.",
+      "reps": "Según indicación del video"
     }
   ],
   "poomsaeDias": "Lunes a sábado",
   "poomsae": [
     {
-      "titulo": "Martes 1 de diciembre",
-      "dia": "Martes 1 de diciembre",
-      "tipo": "info",
-      "enfoque": "Taeguk 5, línea 2: 8 min. Línea 3: 8 min."
-    },
-    {
-      "titulo": "Miércoles 2 de diciembre",
-      "dia": "Miércoles 2 de diciembre",
-      "tipo": "info",
-      "enfoque": "Taeguk 6, línea 3: 8 min. Transiciones y Beom Sogi: 8 min."
-    },
-    {
-      "titulo": "Jueves 3 de diciembre",
-      "dia": "Jueves 3 de diciembre",
-      "tipo": "info",
-      "enfoque": "Taeguk 7, línea 5: 8 min. Golpes hacia ambos lados: 8 min."
-    },
-    {
-      "titulo": "Viernes 4 de diciembre",
-      "dia": "Viernes 4 de diciembre",
-      "tipo": "info",
-      "enfoque": "Pyeongwon, Ap Chagui + Yop Chagui: 8 min por lado."
-    },
-    {
-      "titulo": "Sábado 5 de diciembre",
-      "dia": "Sábado 5 de diciembre",
-      "tipo": "info",
-      "enfoque": "Koryo, línea 3: 8 min entre ambos lados. Taebaek, línea 3: 8 min."
-    },
-    {
-      "titulo": "Lunes 7 de diciembre",
-      "dia": "Lunes 7 de diciembre",
-      "tipo": "info",
-      "enfoque": "Keumgang, líneas 3 y 5: 8 min por línea."
-    },
-    {
-      "titulo": "Martes 8 de diciembre",
-      "dia": "Martes 8 de diciembre",
-      "tipo": "info",
-      "enfoque": "Taeguk 8, última línea: 8 min. Taeguk 5, línea 2: 8 min."
-    },
-    {
-      "titulo": "Miércoles 9 de diciembre",
-      "dia": "Miércoles 9 de diciembre",
-      "tipo": "info",
-      "enfoque": "Taebaek, línea 2: 8 min. Transición de línea 3 a línea 4: 8 min."
-    },
-    {
-      "titulo": "Jueves 10 de diciembre",
-      "dia": "Jueves 10 de diciembre",
-      "tipo": "info",
-      "enfoque": "Pyeongwon, línea 4: 8 min. Ap Chagui + Yop Chagui: 4 min por lado."
-    },
-    {
-      "titulo": "Viernes 11 de diciembre",
-      "dia": "Viernes 11 de diciembre",
-      "tipo": "info",
-      "enfoque": "Koryo, línea 3: 8 min. Transición de línea 2 a la sección 2.2: 8 min."
-    },
-    {
-      "titulo": "Sábado 12 de diciembre",
-      "dia": "Sábado 12 de diciembre",
-      "tipo": "info",
-      "enfoque": "Una ejecución completa de Taeguk 5, 6, 7 y 8, Koryo, Keumgang, Taebaek y Pyeongwon."
-    },
-    {
-      "titulo": "Lunes 14 de diciembre",
-      "dia": "Lunes 14 de diciembre",
-      "tipo": "info",
-      "enfoque": "Taeguk 6: Beom Sogi y transiciones, 8 min. Taeguk 7: torsión y golpes, 8 min."
-    },
-    {
-      "titulo": "Martes 15 de diciembre",
-      "dia": "Martes 15 de diciembre",
-      "tipo": "info",
-      "enfoque": "Elige las dos secciones que necesiten más ajuste: 8 min cada una. Termina con una ejecución completa de cada forma correspondiente."
-    },
-    {
-      "titulo": "Doble puño costado linea 5 taeguk 7",
+      "titulo": "Taeguk 8 - Primer movimiento",
       "tipo": "video",
-      "url": "https://drive.google.com/open?id=1zZLxqAg99j9GVDhRTprssnQdvgaiHszT&usp=drive_copy",
-      "dia": "Jueves 3 de diciembre",
-      "reps": "8 minutos",
-      "enfoque": "Procure equilibrar la torsión y la fuerza visible de ambos lados."
+      "url": "https://drive.google.com/open?id=1DWX9g7vzlLsRQGNNi4RxxlA4Cz3_pHiJ&usp=drive_copy",
+      "dia": "Lunes y jueves",
+      "enfoque": "Observe la dirección y la postura.",
+      "reps": "Según indicación del video"
     },
     {
-      "titulo": "Pyonwong - Codazo a Codazo - Derecha a izquierda",
+      "titulo": "Transicion hacia ap kubi L2 T8 - Taeguk 8",
       "tipo": "video",
-      "url": "https://drive.google.com/open?id=1mYj95xtS6eb5yNzInIV_UyfseDhfygg7&usp=drive_copy",
-      "dia": "Viernes 4 de diciembre",
-      "reps": "8 minutos",
-      "enfoque": "Procure preparar y completar la torsión del torso sin forzar el cuello."
+      "url": "https://drive.google.com/open?id=1jLw2HUDloOvSquTlVsgMwYOwJniQsLvW&usp=drive_copy",
+      "dia": "Lunes, miércoles, jueves y sábado",
+      "enfoque": "Cuide la dirección y extienda conscientemente la pierna trasera.",
+      "reps": "Según indicación del video"
     },
     {
-      "titulo": "Koryo L3 - Lado derecho",
+      "titulo": "Doble Ap Chagui + Aterrizaje - Taeguk 8",
       "tipo": "video",
-      "url": "https://drive.google.com/open?id=116eSAk3WUKVvXneFxAAyuyrG0mu7pwIi&usp=drive_copy",
-      "dia": "Sábado 5 de diciembre",
-      "reps": "4 minutos",
-      "enfoque": "Controle el apoyo y la amplitud de la postura."
+      "url": "https://drive.google.com/open?id=1mAlHFT6A4qise0_70UKO8UNcf_oJhjge&usp=drive_copy",
+      "dia": "Lunes, miércoles, jueves y sábado",
+      "enfoque": "Use la línea del tatami como referencia para el salto y el aterrizaje.",
+      "reps": "Según indicación del video"
     },
     {
-      "titulo": "Koryo L3 - Lado izquierdo",
+      "titulo": "Linea 1 Koryo - Precisión + Timing",
       "tipo": "video",
-      "url": "https://drive.google.com/open?id=1d39Oz_ASS6Yb-BIUclGe9QrT-WP9BgwS&usp=drive_copy",
-      "dia": "Sábado 5 de diciembre",
-      "reps": "4 minutos",
-      "enfoque": "Controle el apoyo y mantenga la alineación del torso."
+      "url": "https://drive.google.com/open?id=1F8o4BF5j1dkZdPwxREY4JodRuFLwwRMK&usp=drive_copy",
+      "dia": "Martes y viernes",
+      "enfoque": "Priorice el giro del pie de apoyo y el control de la postura.",
+      "reps": "Según indicación del video"
     },
     {
-      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "titulo": "Linea 2 Koryo - 2.1 ap chagui + golpes",
       "tipo": "video",
-      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
-      "dia": "Sábado 5 de diciembre",
-      "reps": "8 minutos",
-      "enfoque": "Marque cada movimiento y mantenga un timing consistente."
-    },
-    {
-      "titulo": "Giro correcto keumgang - pies",
-      "tipo": "video",
-      "url": "https://drive.google.com/open?id=1PDZu3MA51xQAzl-fSd4A9zXxIn7mxtH7&usp=drive_copy",
-      "dia": "Lunes 7 de diciembre",
-      "reps": "8 minutos",
-      "enfoque": "Coordine el empuje del tren inferior con el giro del cuerpo."
-    },
-    {
-      "titulo": "Linea 2.2 Koryo",
-      "tipo": "video",
-      "url": "https://drive.google.com/open?id=1p90iF0JXyFoMq7AW28VYw4g4bQekSYgQ&usp=drive_copy",
-      "dia": "Viernes 11 de diciembre",
-      "reps": "8 minutos",
-      "enfoque": "Marque el movimiento antes de continuar la transición."
+      "url": "https://drive.google.com/open?id=1D2ScTJYlw1cCZw5SfoXn5QlF0LiSjOpv&usp=drive_copy",
+      "dia": "Martes, miércoles, viernes y sábado",
+      "enfoque": "Trabaje la pierna de apoyo y la dirección de los movimientos.",
+      "reps": "Según indicación del video"
     }
   ],
   "indicacionesExtras": [
-    "Taeguk 5 — líneas 2 y 3: culmina las transiciones, controla la postura y evita pasos demasiado largos.",
-    "Taeguk 6 — línea 3: culmina cada movimiento; en Beom Sogi controla la flexión, el peso y el empuje de la pierna trasera.",
-    "Taeguk 7 — línea 5: busca torsión y giros fluidos; equilibra la precisión y la fuerza visual de ambos lados.",
-    "Taeguk 8 — última línea: marca la preparación y controla los hombros durante la Yop Chagui.",
-    "Koryo — línea 3: cuida la amplitud de la postura y controla el desplazamiento. Marca la transición entre línea 2 y sección 2.2.",
-    "Keumgang — líneas 3 y 5: coordina la cadera, el torso y el empuje; marca los movimientos de Santul Makki.",
-    "Taebaek: mantén el timing, coordina brazos y giro, y controla los pies en la transición de la línea 3 a la 4.",
-    "Pyeongwon — línea 4: prepara y torsiona el torso. En las patadas, controla los hombros, la elevación y el regreso."
+    "Use el espejo y las líneas del tatami para comprobar que los pasos, saltos y aterrizajes sigan la dirección de la forma.",
+    "En Ap Kubi, extienda conscientemente la pierna trasera sin forzar la rodilla. En Ap Chagui, atienda también a la extensión de la pierna de apoyo.",
+    "En Yop Chagui, lleve la rodilla hacia el pecho, extienda y regrese por la misma trayectoria antes de aterrizar. Puede reducir la altura para practicar la técnica.",
+    "Gire el pie de apoyo desde el inicio utilizando la bola del pie y mantenga el control durante la patada. La cadera acompaña el movimiento sin lanzar el torso hacia delante.",
+    "Mantenga la mirada en la dirección del movimiento y controle la postura antes de aterrizar."
   ],
-  "apuntes": [],
+  "apuntes": [
+    "Primera clase — 7 de diciembre: vamos a enfocarnos en Taeguk 8 y Koryo, especialmente en la extensión consciente de la pierna de apoyo, las posturas Ap Kubi y la dirección de los aterrizajes.",
+    "En la línea 1 de Koryo, practique el Yop Chagui por partes: rodilla al pecho, extensión, regreso y aterrizaje. Gire el pie de apoyo desde el primer movimiento y conserve el equilibrio antes de continuar.",
+    "Al trabajar la patada, cuide que la rodilla y el pie sigan la trayectoria desde el centro del cuerpo; evite llevar la pierna desde atrás hacia delante como en una patada circular.",
+    "Mantenga la vista hacia la dirección de la ejecución. Use la zona abdominal y los brazos para estabilizarse y evite llevar el torso hacia delante al aterrizar.",
+    "Durante la clase hablamos de fortalecer isquiotibiales y pantorrillas y de practicar la tensión muscular con trabajo isométrico. El ejercicio específico de isquiotibiales queda pendiente de selección."
+  ],
   "notasFinales": [
-    "Disfruta el entrenamiento de este ciclo. Ajusta el ritmo a cómo te sientas y dale tiempo a cada corrección. ¡Feliz entrenamiento y seguimos dándole con todo!"
+    "Campeona, practique cada movimiento con paciencia y atención al control. Si lo necesita, disminuya la altura de la patada para cuidar la trayectoria y la postura."
   ]
 }
