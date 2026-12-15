@@ -72,6 +72,7 @@
 }
 ],
     flexibilidad: [
+    { "titulo": "Flex para fuerza en ingle - ChanonaFlex", "tipo": "video", "url": "https://drive.google.com/file/d/15jMSRAZLn0f00Nt5y96q8_F4R_osDtDn/view?usp=drivesdk" },
     { "titulo": "Sesión de flexibilidad - Circuito dinámico", "tipo": "video", "url": "https://drive.google.com/file/d/1p2TV2VFlBovy6jJo_C2N49LEoII7rKla/view?usp=drivesdk" },
     {
         "titulo": "Sesión 1 - Isquiotibiales y pantorrillas - ChanonaTKD System",
