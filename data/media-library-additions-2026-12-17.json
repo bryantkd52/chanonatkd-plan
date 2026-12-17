@@ -1,0 +1,57 @@
+{
+  "review_date": "2026-12-17",
+  "resources": [
+    {
+      "title": "Flex Cadera System",
+      "url": "https://drive.google.com/file/d/1jeUTO18OOoM2Nri9ChzsexiKVoXQ-HP5/view?usp=drivesdk",
+      "media_type": "video",
+      "default_section": "clasesGrabadas",
+      "approval_status": "approved_by_bryan",
+      "approval_basis": "Clase encontrada en la carpeta de sesiones que Bryan autorizó revisar y añadir.",
+      "category": "flexibilidad"
+    },
+    {
+      "title": "Pateo y Cadera",
+      "url": "https://drive.google.com/file/d/1glp2ioZzK5U7froOZ9BQevviZB8FUaE6/view?usp=drivesdk",
+      "media_type": "video",
+      "default_section": "clasesGrabadas",
+      "approval_status": "approved_by_bryan",
+      "approval_basis": "Clase encontrada en la carpeta de sesiones que Bryan autorizó revisar y añadir.",
+      "category": "pateo"
+    },
+    {
+      "title": "6 PM ejercicio pateo y cadera",
+      "url": "https://drive.google.com/file/d/1S21fc7RTHHnt4M8wvpOhQCtG5-uOgJDK/view?usp=drivesdk",
+      "media_type": "video",
+      "default_section": "clasesGrabadas",
+      "approval_status": "approved_by_bryan",
+      "approval_basis": "Clase encontrada en la carpeta de sesiones que Bryan autorizó revisar y añadir.",
+      "category": "pateo"
+    },
+    {
+      "title": "T2 SYSTEM POOMSAE",
+      "url": "https://drive.google.com/file/d/1PMcdS5zpd8a4K0kkFbKIAJO8gUqjg1Ha/view?usp=drivesdk",
+      "media_type": "video",
+      "default_section": "clasesGrabadas",
+      "approval_status": "approved_by_bryan",
+      "approval_basis": "Clase encontrada en la carpeta de sesiones que Bryan autorizó revisar y añadir.",
+      "category": "poomsae"
+    },
+    {
+      "title": "Linea 1 con Dwit Kubi y Yops - equilibrio",
+      "url": "https://drive.google.com/file/d/1fJYy9dQuiqhoiE7-YEdVBsRj2JWHx72x/view?usp=sharing",
+      "media_type": "video",
+      "default_section": "pateoTecnico",
+      "approval_status": "approved_by_bryan",
+      "approval_basis": "Bryan proporcionó el enlace e indicó incluirlo en los planes."
+    },
+    {
+      "title": "Elevacion y yop enfoque equilibrio - dominar en rodilla",
+      "url": "https://drive.google.com/file/d/1XuYStik_ASR3-rt5EDvPOT2Y8A5PqTTB/view?usp=sharing",
+      "media_type": "video",
+      "default_section": "pateoTecnico",
+      "approval_status": "approved_by_bryan",
+      "approval_basis": "Bryan proporcionó el enlace e indicó incluirlo en los planes."
+    }
+  ]
+}
