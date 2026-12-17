@@ -1,114 +1,61 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-17",
   "nivel": "Nivel Dragones",
-  "ciclo": "Martes 1 al martes 15 de diciembre de 2026",
-  "enfoque_corto": "Equilibrio y control al patear",
-  "enfoque": "Ciclo del 1 al 15 de diciembre: flexibilidad, isométrico activo y trabajo técnico de pateo.",
-  "chanonaflexDias": "Lunes a sábado",
+  "ciclo": "Jueves 17 al miércoles 30 de diciembre de 2026",
+  "enfoque_corto": "Flexibilidad",
+  "enfoque": "En este ciclo trabajaremos exclusivamente flexibilidad con una sesión por día de entrenamiento.",
+  "chanonaflexDias": "Lunes, miércoles y viernes",
   "chanonaflex": [
     {
-      "titulo": "Pre-Chanonaflex - Estiramiento inicial",
+      "titulo": "Flex Cadera System",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/1mV7dkockaExAief_qW7RsMUuouwfMKM7/view?usp=sharing",
-      "dia": "Lunes a sábado",
-      "enfoque": "Prepara el cuerpo antes del trabajo principal.",
-      "reps": "Según indicación del video"
+      "url": "https://drive.google.com/file/d/1jeUTO18OOoM2Nri9ChzsexiKVoXQ-HP5/view?usp=drivesdk",
+      "enfoque": "Trabaja ambos lados.",
+      "reps": "15 minutos entre ambas piernas / 1 serie",
+      "dia": "Viernes 18 de diciembre"
     },
     {
-      "titulo": "Chanonaflex Desde Propuesta - Nivel 3",
+      "titulo": "Sesión 6 - Flex isquio y elevación",
       "tipo": "video",
-      "url": "https://drive.google.com/file/d/16UN5_qf8r8Vr5SVuWnuU5KaNibrzFcDQ/view?usp=sharing",
-      "dia": "Lunes a sábado",
-      "enfoque": "Cuida la postura y el control durante el estiramiento.",
-      "reps": "Según indicación del video"
+      "url": "https://drive.google.com/file/d/15wa5_3WL7EORRiV-zz8aA2dQol4AoALI/view?usp=drivesdk",
+      "enfoque": "Trabaja ambos lados.",
+      "reps": "15 minutos entre ambas piernas / 1 serie",
+      "dia": "Lunes 21 de diciembre"
+    },
+    {
+      "titulo": "Flex Cadera System",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1jeUTO18OOoM2Nri9ChzsexiKVoXQ-HP5/view?usp=drivesdk",
+      "enfoque": "Trabaja ambos lados.",
+      "reps": "15 minutos entre ambas piernas / 1 serie",
+      "dia": "Miércoles 23 de diciembre"
+    },
+    {
+      "titulo": "Sesión 6 - Flex isquio y elevación",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/15wa5_3WL7EORRiV-zz8aA2dQol4AoALI/view?usp=drivesdk",
+      "enfoque": "Trabaja ambos lados.",
+      "reps": "15 minutos entre ambas piernas / 1 serie",
+      "dia": "Lunes 28 de diciembre"
+    },
+    {
+      "titulo": "Flex Cadera System",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1jeUTO18OOoM2Nri9ChzsexiKVoXQ-HP5/view?usp=drivesdk",
+      "enfoque": "Trabaja ambos lados.",
+      "reps": "15 minutos entre ambas piernas / 1 serie",
+      "dia": "Miércoles 30 de diciembre"
     }
   ],
-  "isometricoDias": "Lunes a sábado",
-  "isometrico": [
-    {
-      "titulo": "Glúteo y gancho - Isométrico activo - Intermedio",
-      "tipo": "video",
-      "url": "https://drive.google.com/file/d/1S4PWmc52Ot9k-IrXt38L-Spx0tjqj8Lr/view?usp=sharing",
-      "dia": "Lunes y viernes",
-      "enfoque": "Trabaja el glúteo y el gancho con control. Usa una polaina de ¼ kg (250 g) en la pierna que trabaja.",
-      "reps": "Según indicación del video"
-    },
-    {
-      "titulo": "Isométrico Activo - Yop Chagui - Nivel 2",
-      "tipo": "video",
-      "url": "https://drive.google.com/file/d/1CmRB-nx4GeoPqFrpaAbClkx71BL3Yxjw/view?usp=sharing",
-      "dia": "Martes y jueves",
-      "enfoque": "Cuida la cámara, la postura y la pierna de apoyo. Usa una polaina de ¼ kg (250 g) en la pierna que trabaja.",
-      "reps": "Según indicación del video"
-    },
-    {
-      "titulo": "Isométrico activo - Ap Chagui - Nivel 2",
-      "tipo": "video",
-      "url": "https://drive.google.com/file/d/1SWtdQOVyBEX7GTYPjPSqKz-kUiruQv6w/view?usp=sharing",
-      "dia": "Miércoles y sábado",
-      "enfoque": "Mantén la alineación y controla el regreso de la pierna.",
-      "reps": "Según indicación del video"
-    }
-  ],
-  "pateoDias": "Lunes a viernes",
-  "pateoTecnico": [
-    {
-      "titulo": "Elevacion de talones frente a pared",
-      "tipo": "video",
-      "url": "https://drive.google.com/file/d/1OvmO3nrmM--QtIvgsREzFGANsCzzbXin/view?usp=drive_link",
-      "dia": "Lunes y miércoles",
-      "reps": "10 repeticiones / 2 series",
-      "enfoque": "Sube y baja con control."
-    },
-    {
-      "titulo": "Ap Chagui contra pared",
-      "tipo": "video",
-      "url": "https://drive.google.com/file/d/1CX6PkR9CrTaOvZxrZPKTyc1mPfcfJ4wp/view?usp=drive_link",
-      "dia": "Lunes y miércoles",
-      "reps": "6 repeticiones por pierna / 2 series",
-      "enfoque": "Mantén la postura y controla el regreso."
-    },
-    {
-      "titulo": "Silla + Ap Chaguis 3 niveles",
-      "tipo": "video",
-      "url": "https://drive.google.com/open?id=1AS4bfSKwxw9duMZ6Rif4EaldzgSabrGS&usp=drive_copy",
-      "dia": "Lunes y miércoles",
-      "reps": "5 repeticiones por pierna / 2 series",
-      "enfoque": "Cambia de altura sin perder el control."
-    },
-    {
-      "titulo": "Ejercicio 1 - Yop Chagui",
-      "tipo": "video",
-      "url": "https://drive.google.com/open?id=1IEhzAjlydHdjRSleXxWLABQfMTMsOMG1&usp=drive_copy",
-      "dia": "Martes y jueves",
-      "reps": "5 repeticiones por pierna / 2 series",
-      "enfoque": "Controla la postura y el apoyo."
-    },
-    {
-      "titulo": "Ejercicio 2 - Yop Chagui",
-      "tipo": "video",
-      "url": "https://drive.google.com/open?id=1QQtR5ObV1iiSqYx-GxFfOM1Lr1jnln70&usp=drive_copy",
-      "dia": "Martes y jueves",
-      "reps": "5 repeticiones por pierna / 2 series",
-      "enfoque": "Mantén el equilibrio durante cada repetición."
-    },
-    {
-      "titulo": "Fortalecimiento muñeca",
-      "tipo": "video",
-      "url": "https://drive.google.com/file/d/1n5rHjy-8GnsRuW92dP995xllb47UJ3mW/view?usp=drive_link",
-      "dia": "Lunes, miércoles y viernes",
-      "reps": "10 repeticiones / 2 series",
-      "enfoque": "Trabaja con control."
-    }
-  ],
+  "isometricoDias": "No asignado en este ciclo",
+  "isometrico": [],
+  "pateoDias": "No asignado en este ciclo",
+  "pateoTecnico": [],
   "poomsaeDias": "No asignado en este ciclo",
   "poomsae": [],
   "indicacionesExtras": [],
-  "apuntes": [
-    "Trabaja tu flexibilidad y fuerza isométrica, cuidando la postura, el equilibrio y el control en Ap Chagui y Yop Chagui."
-  ],
+  "apuntes": [],
   "notasFinales": [
-    "En este ciclo vamos a trabajar el equilibrio al cambiar de patada, la extensión del Ap Chagui y el control del Yop. Haz cada repetición con la postura que practicamos en clase. Si pierdes el equilibrio, baja el ritmo, recupera la postura y vuelve a intentarlo.",
-    "¡Feliz entrenamiento! Seguimos dándole con todo."
+    "Cada sesión dura 15 minutos, alternando ambas piernas, en una serie."
   ]
 }
