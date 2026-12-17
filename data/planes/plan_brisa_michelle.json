@@ -1,0 +1,334 @@
+{
+  "updated_at": "2026-12-17",
+  "nivel": "Por confirmar",
+  "ciclo": "Jueves 17 al miércoles 30 de diciembre de 2026",
+  "enfoque_corto": "Poomsae y pateo",
+  "enfoque": "Mejorar la poomsae y el pateo rumbo a la Olimpiada Nacional.",
+  "chanonaflexDias": "Lunes a sábado",
+  "chanonaflex": [
+    {
+      "titulo": "Pre-Chanonaflex - Estiramiento inicial",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1mV7dkockaExAief_qW7RsMUuouwfMKM7/view?usp=sharing",
+      "dia": "Lunes a sábado",
+      "enfoque": "Prepara el cuerpo antes del trabajo principal.",
+      "reps": "Según indicación del video"
+    },
+    {
+      "titulo": "Chanonaflex Desde Propuesta - Nivel 3",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/16UN5_qf8r8Vr5SVuWnuU5KaNibrzFcDQ/view?usp=sharing",
+      "dia": "Lunes a sábado",
+      "enfoque": "Trabaja el rango, el control y la alineación.",
+      "reps": "Según indicación del video"
+    }
+  ],
+  "isometricoDias": "Lunes a sábado",
+  "isometrico": [
+    {
+      "titulo": "Isométrico Activo - Yop Chagui - Nivel 2",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1CmRB-nx4GeoPqFrpaAbClkx71BL3Yxjw/view?usp=sharing",
+      "dia": "Lunes y jueves",
+      "reps": "Según indicación del video"
+    },
+    {
+      "titulo": "Isométrico activo - Ap Chagui - Nivel 2",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1SWtdQOVyBEX7GTYPjPSqKz-kUiruQv6w/view?usp=sharing",
+      "dia": "Martes y viernes",
+      "reps": "Según indicación del video"
+    },
+    {
+      "titulo": "Isométrico activo - Dollyo Chagui - Nivel 2",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1dzu_m86xye5Mr8dNE_gqozNA8k_zf6Cx/view?usp=sharing",
+      "dia": "Miércoles y sábado",
+      "reps": "Según indicación del video"
+    }
+  ],
+  "pateoDias": "Lunes a sábado",
+  "pateoTecnico": [
+    {
+      "titulo": "Ap Chagui 3 niveles",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1iUBOiNH65FT8PGaRTv8kT4gxDV2M6_Az&usp=drive_copy",
+      "dia": "Lunes y jueves",
+      "reps": "5 repeticiones por pierna / 2 series",
+      "enfoque": "Controla la postura y el regreso de la pierna."
+    },
+    {
+      "titulo": "Propuesta + ap chagui reps",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1dmkR7vXtDA1P19Ymc8cgoIUFqoUVsdO4&usp=drive_copy",
+      "dia": "Lunes y jueves",
+      "reps": "6 repeticiones por pierna / 2 series",
+      "enfoque": "Eleva la rodilla con control y coordina la preparación."
+    },
+    {
+      "titulo": "Ejercicio 14 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1qx3PlIWmwbD45PR89PDdCo06fPBwK8Vr&usp=drive_copy",
+      "dia": "Martes y viernes",
+      "reps": "6 repeticiones por pierna / 2 series",
+      "enfoque": "Evita inclinar los hombros y controla la cámara de regreso."
+    },
+    {
+      "titulo": "Linea 3 Koryo - Sentadilla y camara",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1dlhr114oOT6oiKKaD_02J-MUBPEma9Gn&usp=drive_copy",
+      "dia": "Martes y viernes",
+      "reps": "5 repeticiones por lado / 2 series",
+      "enfoque": "Mantén estable el pie de apoyo y controla la cadera."
+    },
+    {
+      "titulo": "Circular - 1",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1c2u9l4tcX8C5qIaZ7Rau0WmPZ0_KRx3H&usp=drive_copy",
+      "dia": "Miércoles y sábado",
+      "reps": "5 repeticiones por pierna / 2 series",
+      "enfoque": "Coordina la cadera y controla el regreso de la pierna."
+    },
+    {
+      "titulo": "Balance Ap + Dollyo + Yop",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1H5wkZLaFmtdAd9CoqllwN7m-OB156tei&usp=drive_copy",
+      "dia": "Miércoles y sábado",
+      "reps": "4 secuencias por pierna / 2 series",
+      "enfoque": "Mantén el equilibrio y controla la cadera al cambiar de patada."
+    },
+    {
+      "titulo": "Linea 1 con Dwit Kubi y Yops - equilibrio",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1fJYy9dQuiqhoiE7-YEdVBsRj2JWHx72x/view?usp=sharing",
+      "dia": "Lunes, miércoles y viernes",
+      "enfoque": "Trabaja el equilibrio con control.",
+      "reps": "20 repeticiones / 1 serie"
+    },
+    {
+      "titulo": "Elevacion y yop enfoque equilibrio - dominar en rodilla",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1XuYStik_ASR3-rt5EDvPOT2Y8A5PqTTB/view?usp=sharing",
+      "dia": "Martes, jueves y sábado",
+      "enfoque": "Alterna ambos lados.",
+      "reps": "10 minutos alternando ambos lados / 1 serie"
+    }
+  ],
+  "poomsaeDias": "Lunes a sábado",
+  "poomsae": [
+    {
+      "titulo": "Taeguk 4 — línea 2",
+      "tipo": "info",
+      "dia": "Jueves 17 de diciembre",
+      "enfoque": "Practica la línea 2 de Taeguk 4.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 5 — línea 2",
+      "tipo": "info",
+      "dia": "Jueves 17 de diciembre",
+      "enfoque": "Practica la línea 2 de Taeguk 5.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 6 — línea 3",
+      "tipo": "info",
+      "dia": "Jueves 17 de diciembre",
+      "enfoque": "Practica la línea 3 de Taeguk 6.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 7 — línea 5",
+      "tipo": "info",
+      "dia": "Viernes 18 de diciembre",
+      "enfoque": "Practica la línea 5 de Taeguk 7.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 8 — línea 3",
+      "tipo": "info",
+      "dia": "Viernes 18 de diciembre",
+      "enfoque": "Practica la línea 3 de Taeguk 8.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo — línea 3",
+      "tipo": "info",
+      "dia": "Viernes 18 de diciembre",
+      "enfoque": "Practica la línea 3 de Koryo.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 4 — línea 2",
+      "tipo": "info",
+      "dia": "Sábado 19 de diciembre",
+      "enfoque": "Practica la línea 2 de Taeguk 4.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 6 — línea 3",
+      "tipo": "info",
+      "dia": "Sábado 19 de diciembre",
+      "enfoque": "Practica la línea 3 de Taeguk 6.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Keumgang — línea 3",
+      "tipo": "info",
+      "dia": "Sábado 19 de diciembre",
+      "enfoque": "Practica la línea 3 de Keumgang.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 4 — línea 2",
+      "tipo": "info",
+      "dia": "Lunes 21 de diciembre",
+      "enfoque": "Practica la línea 2 de Taeguk 4.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 5 — línea 2",
+      "tipo": "info",
+      "dia": "Lunes 21 de diciembre",
+      "enfoque": "Practica la línea 2 de Taeguk 5.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 6 — línea 3",
+      "tipo": "info",
+      "dia": "Lunes 21 de diciembre",
+      "enfoque": "Practica la línea 3 de Taeguk 6.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 7 — línea 5",
+      "tipo": "info",
+      "dia": "Martes 22 de diciembre",
+      "enfoque": "Practica la línea 5 de Taeguk 7.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 8 — línea 3",
+      "tipo": "info",
+      "dia": "Martes 22 de diciembre",
+      "enfoque": "Practica la línea 3 de Taeguk 8.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo — línea 3",
+      "tipo": "info",
+      "dia": "Martes 22 de diciembre",
+      "enfoque": "Practica la línea 3 de Koryo.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 4 — línea 2",
+      "tipo": "info",
+      "dia": "Miércoles 23 de diciembre",
+      "enfoque": "Practica la línea 2 de Taeguk 4.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 6 — línea 3",
+      "tipo": "info",
+      "dia": "Miércoles 23 de diciembre",
+      "enfoque": "Practica la línea 3 de Taeguk 6.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Keumgang — línea 3",
+      "tipo": "info",
+      "dia": "Miércoles 23 de diciembre",
+      "enfoque": "Practica la línea 3 de Keumgang.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 4 — línea 2",
+      "tipo": "info",
+      "dia": "Sábado 26 de diciembre",
+      "enfoque": "Practica la línea 2 de Taeguk 4.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 5 — línea 2",
+      "tipo": "info",
+      "dia": "Sábado 26 de diciembre",
+      "enfoque": "Practica la línea 2 de Taeguk 5.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 6 — línea 3",
+      "tipo": "info",
+      "dia": "Sábado 26 de diciembre",
+      "enfoque": "Practica la línea 3 de Taeguk 6.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 7 — línea 5",
+      "tipo": "info",
+      "dia": "Lunes 28 de diciembre",
+      "enfoque": "Practica la línea 5 de Taeguk 7.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 8 — línea 3",
+      "tipo": "info",
+      "dia": "Lunes 28 de diciembre",
+      "enfoque": "Practica la línea 3 de Taeguk 8.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo — línea 3",
+      "tipo": "info",
+      "dia": "Lunes 28 de diciembre",
+      "enfoque": "Practica la línea 3 de Koryo.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 4 — línea 2",
+      "tipo": "info",
+      "dia": "Martes 29 de diciembre",
+      "enfoque": "Practica la línea 2 de Taeguk 4.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 6 — línea 3",
+      "tipo": "info",
+      "dia": "Martes 29 de diciembre",
+      "enfoque": "Practica la línea 3 de Taeguk 6.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Keumgang — línea 3",
+      "tipo": "info",
+      "dia": "Martes 29 de diciembre",
+      "enfoque": "Practica la línea 3 de Keumgang.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 4 — línea 2",
+      "tipo": "info",
+      "dia": "Miércoles 30 de diciembre",
+      "enfoque": "Practica la línea 2 de Taeguk 4.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 5 — línea 2",
+      "tipo": "info",
+      "dia": "Miércoles 30 de diciembre",
+      "enfoque": "Practica la línea 2 de Taeguk 5.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 6 — línea 3",
+      "tipo": "info",
+      "dia": "Miércoles 30 de diciembre",
+      "enfoque": "Practica la línea 3 de Taeguk 6.",
+      "reps": "10 minutos / 1 serie"
+    }
+  ],
+  "apuntes": [],
+  "notasFinales": [
+    "Entrena con atención a cada movimiento y disfruta tu proceso."
+  ]
+}
