@@ -2,8 +2,8 @@
   "updated_at": "2026-12-17",
   "nivel": "Nivel Dragones",
   "ciclo": "Jueves 17 al miércoles 30 de diciembre de 2026",
-  "enfoque_corto": "Flexibilidad, fuerza y pateo",
-  "enfoque": "Ciclo del 17 al 30 de diciembre: flexibilidad, fuerza isométrica y cuatro ejercicios de pateo por día de entrenamiento.",
+  "enfoque_corto": "Poomsae, pateo y flexibilidad",
+  "enfoque": "Ciclo del 17 al 30 de diciembre: flexibilidad, fuerza isométrica, cuatro ejercicios de pateo y tres líneas de poomsae por día de entrenamiento.",
   "chanonaflexDias": "PRE: LUNES A SÁBADO / NIVEL 2: LUNES - MIÉRCOLES - VIERNES",
   "chanonaflex": [
     {
@@ -147,8 +147,246 @@
       "enfoque": "Alternen ambos lados."
     }
   ],
-  "poomsaeDias": "NO ASIGNADO POR EL MOMENTO",
-  "poomsae": [],
+  "poomsaeDias": "Lunes a sábado, excepto festivos",
+  "poomsae": [
+    {
+      "titulo": "Linea 2 de Taeguk 4",
+      "url": "https://drive.google.com/open?id=1UCEynIyojh6rMVSsyJuIJmJft72g89WB&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Jueves 17 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 2 de Taeguk 5",
+      "url": "https://drive.google.com/open?id=177JxxwUBRrcWLybTy67ER2Hhe-iHAc7V&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Jueves 17 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 1 de Taeguk 6",
+      "url": "https://drive.google.com/open?id=1Qlt4HXhI6Pw77woVdH-rPP6QfC16qJ9O&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Jueves 17 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 5 taeguk 7",
+      "url": "https://drive.google.com/open?id=13WNzHHj7NHueKdgebU79zpNh8rNS56DA&usp=drive_copy",
+      "tipo": "video",
+      "dia": "Viernes 18 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taeguk 8 - T8 L3",
+      "url": "https://drive.google.com/open?id=1yNXOjP9b6Zgf7UC48anqyO0E5BcFQyXH&usp=drive_copy",
+      "tipo": "video",
+      "dia": "Viernes 18 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 3 Koryo",
+      "url": "https://drive.google.com/open?id=10o0AJ_apfYR0Ea07gG8vb1jnpRoC2Mtb&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Viernes 18 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 3 Keumgang",
+      "url": "https://drive.google.com/open?id=1qIR-Y7aZQolSGThfIknVjy1WNYZy7JQq&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Sábado 19 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "tipo": "video",
+      "dia": "Sábado 19 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyeongwon — línea 4",
+      "tipo": "info",
+      "dia": "Sábado 19 de diciembre",
+      "enfoque": "Practiquen la línea 4 de Pyeongwon.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 2 de Taeguk 4",
+      "url": "https://drive.google.com/open?id=1UCEynIyojh6rMVSsyJuIJmJft72g89WB&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Lunes 21 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 2 de Taeguk 5",
+      "url": "https://drive.google.com/open?id=177JxxwUBRrcWLybTy67ER2Hhe-iHAc7V&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Lunes 21 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 1 de Taeguk 6",
+      "url": "https://drive.google.com/open?id=1Qlt4HXhI6Pw77woVdH-rPP6QfC16qJ9O&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Lunes 21 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 5 taeguk 7",
+      "url": "https://drive.google.com/open?id=13WNzHHj7NHueKdgebU79zpNh8rNS56DA&usp=drive_copy",
+      "tipo": "video",
+      "dia": "Martes 22 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taeguk 8 - T8 L3",
+      "url": "https://drive.google.com/open?id=1yNXOjP9b6Zgf7UC48anqyO0E5BcFQyXH&usp=drive_copy",
+      "tipo": "video",
+      "dia": "Martes 22 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 3 Koryo",
+      "url": "https://drive.google.com/open?id=10o0AJ_apfYR0Ea07gG8vb1jnpRoC2Mtb&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Martes 22 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 3 Keumgang",
+      "url": "https://drive.google.com/open?id=1qIR-Y7aZQolSGThfIknVjy1WNYZy7JQq&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Miércoles 23 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "tipo": "video",
+      "dia": "Miércoles 23 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyeongwon — línea 4",
+      "tipo": "info",
+      "dia": "Miércoles 23 de diciembre",
+      "enfoque": "Practiquen la línea 4 de Pyeongwon.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 2 de Taeguk 4",
+      "url": "https://drive.google.com/open?id=1UCEynIyojh6rMVSsyJuIJmJft72g89WB&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Sábado 26 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 2 de Taeguk 5",
+      "url": "https://drive.google.com/open?id=177JxxwUBRrcWLybTy67ER2Hhe-iHAc7V&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Sábado 26 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 1 de Taeguk 6",
+      "url": "https://drive.google.com/open?id=1Qlt4HXhI6Pw77woVdH-rPP6QfC16qJ9O&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Sábado 26 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 5 taeguk 7",
+      "url": "https://drive.google.com/open?id=13WNzHHj7NHueKdgebU79zpNh8rNS56DA&usp=drive_copy",
+      "tipo": "video",
+      "dia": "Lunes 28 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taeguk 8 - T8 L3",
+      "url": "https://drive.google.com/open?id=1yNXOjP9b6Zgf7UC48anqyO0E5BcFQyXH&usp=drive_copy",
+      "tipo": "video",
+      "dia": "Lunes 28 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 3 Koryo",
+      "url": "https://drive.google.com/open?id=10o0AJ_apfYR0Ea07gG8vb1jnpRoC2Mtb&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Lunes 28 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 3 Keumgang",
+      "url": "https://drive.google.com/open?id=1qIR-Y7aZQolSGThfIknVjy1WNYZy7JQq&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Martes 29 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "tipo": "video",
+      "dia": "Martes 29 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyeongwon — línea 4",
+      "tipo": "info",
+      "dia": "Martes 29 de diciembre",
+      "enfoque": "Practiquen la línea 4 de Pyeongwon.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 2 de Taeguk 4",
+      "url": "https://drive.google.com/open?id=1UCEynIyojh6rMVSsyJuIJmJft72g89WB&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Miércoles 30 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 2 de Taeguk 5",
+      "url": "https://drive.google.com/open?id=177JxxwUBRrcWLybTy67ER2Hhe-iHAc7V&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Miércoles 30 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 1 de Taeguk 6",
+      "url": "https://drive.google.com/open?id=1Qlt4HXhI6Pw77woVdH-rPP6QfC16qJ9O&usp=drive_copy",
+      "tipo": "audio",
+      "dia": "Miércoles 30 de diciembre",
+      "enfoque": "Practiquen la línea indicada con control.",
+      "reps": "10 minutos / 1 serie"
+    }
+  ],
   "apuntes": [
     "El objetivo de este plan es darle estructura, seguimiento y guía al trabajo que vamos entrenando como Team Poomsae.",
     "Si faltan a clases o no pueden entrenar muchos días conmigo, revisen qué toca hacer en este plan para no perder continuidad.",
