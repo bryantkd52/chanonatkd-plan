@@ -27,10 +27,12 @@
     const holiday=d=>(d.getMonth()===11 && [24,25,31].includes(d.getDate())) || (d.getMonth()===0 && [1,2].includes(d.getDate()));
     const onDay=(x, fallback, d)=>{
       const label=norm(x.dia||fallback), day=dayNames[d.getDay()];
+      const exact=label.match(/\b(\d{1,2}) de diciembre\b/);
+      if(exact) return d.getMonth()===11 && Number(exact[1])===d.getDate();
       if(label.includes('lunes a sabado')) return d.getDay()!==0;
       return label.includes(day);
     };
-    const row=(x,i)=>`<div class="item"><b>${i}. ${x.titulo||'Ejercicio'}</b><div class="meta">${x.enfoque||x.nota||''}</div>${x.reps?`<div class="meta"><b>Reps:</b> ${x.reps}</div>`:''}<a class="btn" href="${x.url}" target="_blank" rel="noreferrer">▶ Reproducir</a></div>`;
+    const row=(x,i)=>`<div class="item"><b>${i}. ${x.titulo||'Ejercicio'}</b><div class="meta">${x.enfoque||x.nota||''}</div>${x.reps?`<div class="meta"><b>Reps:</b> ${x.reps}</div>`:''}${x.url?`<a class="btn" href="${x.url}" target="_blank" rel="noreferrer">▶ Reproducir</a>`:''}</div>`;
     const block=(title,arr)=>arr.length?`<div class="card"><h2>${title}</h2>${arr.map((x,i)=>row(x,i+1)).join('')}</div>`:'';
     fetch('../data/planes/plan_team_poomsae.json',{cache:'no-store'}).then(r=>{if(!r.ok) throw Error('No se pudo cargar');return r.json()}).then(p=>{
       const draw=()=>{
@@ -45,6 +47,7 @@
             block('ChanonaFlex',pick(p.chanonaflex,p.chanonaflexDias))+
             block('Isométricos',pick(p.isometrico,p.isometricoDias))+
             block('Pateo técnico',pick(p.pateoTecnico,p.pateoDias))+
+            block('Poomsae',pick(p.poomsae,p.poomsaeDias))+
             `<div class="card"><h2>Apuntes</h2><ol>${(p.apuntes||[]).map(x=>`<li>${x}</li>`).join('')}</ol></div>`+
             `<div class="card"><h2>Notas finales</h2><ul>${(p.notasFinales||[]).map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
         }
