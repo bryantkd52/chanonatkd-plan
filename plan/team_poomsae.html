@@ -23,6 +23,12 @@
     const row=(x,i,b)=>`<div class="item"><b>${i}. ${x.titulo||'Ejercicio'}</b><div class="meta">${x.enfoque||x.nota||''}</div>${x.reps?`<div class="meta"><b>Reps:</b> ${x.reps}</div>`:''}<a class="btn" href="${x.url}" target="_blank" rel="noreferrer">▶ Reproducir</a></div>`;
     const block=(title,arr,b)=>`<div class="card"><h2>${title}</h2>${(arr||[]).map((x,i)=>row(x,i+1,b)).join('')||'<div class="meta">No asignado.</div>'}</div>`;
     fetch('../data/planes/plan_team_poomsae.json',{cache:'no-store'}).then(r=>r.json()).then(p=>{
+      const today=new Date(), month=today.getMonth(), day=today.getDate();
+      if((month===11 && [24,25,31].includes(day)) || (month===0 && [1,2].includes(day))){
+        document.querySelector('h1').hidden=true;
+        app.innerHTML='<h2>¡Felices fiestas!</h2><p>Hoy no se entrena, se disfruta. ¡Les deseamos felices fiestas!</p>';
+        return;
+      }
       app.innerHTML=`<h2>${p.nivel}</h2><div class="meta"><b>Ciclo:</b> ${p.ciclo}</div><div class="meta"><b>Enfoque:</b> ${p.enfoque_corto}</div><p>${p.enfoque}</p>`+
       block('ChanonaFlex',p.chanonaflex,'ChanonaFlex')+
       block('Isométricos',p.isometrico,'Isométrico')+
