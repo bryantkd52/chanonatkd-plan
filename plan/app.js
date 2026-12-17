@@ -225,8 +225,17 @@ function renderTodayCheck(){
     </section>`;
 }
 
+function isDecemberHoliday(date){
+  const m=date.getMonth(), d=date.getDate();
+  return (m===11 && [24,25,31].includes(d)) || (m===0 && [1,2].includes(d));
+}
 function renderPage(plan, alumno){
-  if(["rafa_hernandez", "sr_jeremias", "evan_mael", "alma_patricia", "patricio_leigh", "daniele_biasetti", "rodrigo_gonzalez", "mtro_mariano_agustina", "karen_sanchez", "ximena_palacios", "omar_azi", "scarlet_arianna", "maria_ponce", "luis_holanda", "rodrigo_jalisco", "benyoced_calzadilla", "leonardo_gonzalez", "leticia_erguera", "diego_pineda"].includes(alumnoId)) return renderRafaDailyPlan(plan, alumno);
+  if(isDecemberHoliday(new Date()) && alumnoId !== "chanonatkd_system"){
+    const hero=document.querySelector(".heroGrid"); if(hero){ hero.hidden=true; hero.style.display="none"; }
+    content.innerHTML=section("holiday-message","¡Felices fiestas!","",'<p>Hoy no se entrena, se disfruta. ¡Les deseamos felices fiestas!</p>');
+    return;
+  }
+  if(["team_poomsae", "brisa_michelle", "zaira_ruiz", "nancy_vermilus", "rafa_hernandez", "sr_jeremias", "evan_mael", "alma_patricia", "patricio_leigh", "daniele_biasetti", "rodrigo_gonzalez", "mtro_mariano_agustina", "karen_sanchez", "ximena_palacios", "omar_azi", "scarlet_arianna", "maria_ponce", "luis_holanda", "rodrigo_jalisco", "benyoced_calzadilla", "leonardo_gonzalez", "leticia_erguera", "diego_pineda"].includes(alumnoId)) return renderRafaDailyPlan(plan, alumno);
   const split = splitPoomsae(plan);
   const extras = getIndicacionesExtras(plan);
   const notas = Array.isArray(plan.notasFinales) ? plan.notasFinales : [];
@@ -254,15 +263,19 @@ function renderPage(plan, alumno){
 }
 
 function renderRafaDailyPlan(plan, alumno){
-  const first = new Date(2026, 11, 1), last = new Date(2026, 11, 15);
+  const currentCycle = plan.updated_at === "2026-12-17";
+  const first = new Date(2026, 11, currentCycle ? 17 : 1), last = new Date(2026, 11, currentCycle ? 30 : 15);
   let selected = new Date(); selected.setHours(0,0,0,0);
   const format = d => new Intl.DateTimeFormat('es-MX',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(d);
   const names = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
   const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const isScheduled = (item, day) => {
     const label = norm(item.dia || item.dias), target = norm(day);
-    if(label.includes('lunes a sabado')) return target !== 'domingo';
-    return label.includes(target);
+    const exact=label.match(/\b(\d{1,2})\s+(?:de\s+)?(?:diciembre|decembre)\b/);
+    if(exact) return selected.getMonth()===11 && Number(exact[1])===selected.getDate();
+    if(label.includes('lunes a sabado') || label.includes('lundi au samedi') || label.includes('lundi a samedi')) return target !== 'domingo';
+    const french={lunes:'lundi',martes:'mardi',miercoles:'mercredi',jueves:'jeudi',viernes:'vendredi',sabado:'samedi',domingo:'dimanche'};
+    return label.includes(target) || !!(french[target] && label.includes(french[target]));
   };
   content.innerHTML = [
     section('rafa-resumen','Tu entrenamiento','Ciclo actual',`<p>${safeHtml(plan.enfoque)}</p><div class="rafaDayNav"><button class="action" id="rafaPrev" type="button">← Anterior</button><strong id="rafaDate" aria-live="polite"></strong><button class="action" id="rafaNext" type="button">Siguiente →</button></div>`),
@@ -278,16 +291,20 @@ function renderRafaDailyPlan(plan, alumno){
   function draw(){
     dateEl.textContent = capitalize(format(selected));
     const prev = document.getElementById('rafaPrev'), next = document.getElementById('rafaNext');
-    prev.disabled = selected.getTime() === first.getTime(); next.disabled = selected.getTime() === last.getTime();
+    prev.disabled = selected.getTime() <= first.getTime(); next.disabled = selected.getTime() >= last.getTime();
+    const holiday=isDecemberHoliday(selected);
+    Array.from(content.children).forEach(el=>{ if(el.id!=="rafa-resumen" && el.id!=="rafaDaily"){ el.hidden=holiday; el.style.display=holiday?"none":""; } });
+    const hero=document.querySelector(".heroGrid"); if(hero){ hero.hidden=holiday; hero.style.display=holiday?"none":""; }
+    if(holiday){panel.innerHTML='<div class="section"><div class="sectionBody">Hoy no se entrena, se disfruta. ¡Les deseamos felices fiestas!</div></div>';return;}
     if(selected < first || selected > last){
-      panel.innerHTML = '<div class="section"><div class="sectionBody">Esta fecha está fuera del ciclo. Usa las flechas para consultar el plan del 1 al 15 de diciembre.</div></div>'; return;
+      panel.innerHTML = '<div class="section"><div class="sectionBody">Esta fecha está fuera del ciclo. Usa las flechas para consultar las fechas del plan.</div></div>'; return;
     }
     if(selected.getDay() === 0){ panel.innerHTML = '<div class="section"><div class="sectionBody">Hoy es día de descanso. ¡Recupérate y disfruta tu día!</div></div>'; return; }
     const day = names[selected.getDay()];
     const daily = (items, fallback) => (items || []).filter(item => isScheduled(item.dia ? item : {...item, dia:fallback},day));
     const flex = daily(plan.chanonaflex,plan.chanonaflexDias), iso = daily(plan.isometrico,plan.isometricoDias), kicks = daily(plan.pateoTecnico,plan.pateoDias);
     const poomsae = (plan.poomsae||[]).filter(item => {
-      const match = norm(item.dia).match(/\b(\d{1,2}) de diciembre\b/);
+      const match = norm(item.dia).match(/\b(\d{1,2})\s+(?:de\s+)?(?:diciembre|decembre)\b/);
       return match && Number(match[1]) === selected.getDate();
     });
     panel.innerHTML = [

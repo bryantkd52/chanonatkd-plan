@@ -35,6 +35,7 @@
   // Append new recordings to the matching library; never remove historical sessions.
   window.systemClassLibraries = {
     poomsae: [
+    {"titulo":"T2 SYSTEM POOMSAE","tipo":"video","url":"https://drive.google.com/file/d/1PMcdS5zpd8a4K0kkFbKIAJO8gUqjg1Ha/view?usp=drivesdk"},
     { "titulo": "Taeguk 1 - Línea 4 y 5", "tipo": "video", "url": "https://drive.google.com/file/d/1bdmy3KdgBdVITtudPzW5I7ta9vnTxivz/view?usp=drivesdk" },
     { "titulo": "Taeguk 1 - Línea 3", "tipo": "video", "url": "https://drive.google.com/file/d/1s2AigGeLpPYxS4ReYYSZX4hG9SvjIJqE/view?usp=drivesdk" },
     {
@@ -54,6 +55,8 @@
 }
 ],
     pateo: [
+    {"titulo":"Pateo y Cadera","tipo":"video","url":"https://drive.google.com/file/d/1glp2ioZzK5U7froOZ9BQevviZB8FUaE6/view?usp=drivesdk"},
+    {"titulo":"6 PM ejercicio pateo y cadera","tipo":"video","url":"https://drive.google.com/file/d/1S21fc7RTHHnt4M8wvpOhQCtG5-uOgJDK/view?usp=drivesdk"},
     { "titulo": "Sesión de pateo - Circuito Yop y Ap Chagui", "tipo": "video", "url": "https://drive.google.com/file/d/1pqW8fJLw7cX8bF96LZAY2_LcEx0EWt0n/view?usp=drivesdk" },
     {
         "titulo": "Introducción Pateo - ChanonaTKD System",
@@ -72,6 +75,7 @@
 }
 ],
     flexibilidad: [
+    {"titulo":"Flex Cadera System","tipo":"video","url":"https://drive.google.com/file/d/1jeUTO18OOoM2Nri9ChzsexiKVoXQ-HP5/view?usp=drivesdk"},
     { "titulo": "Flex para fuerza en ingle - ChanonaFlex", "tipo": "video", "url": "https://drive.google.com/file/d/15jMSRAZLn0f00Nt5y96q8_F4R_osDtDn/view?usp=drivesdk" },
     { "titulo": "Sesión de flexibilidad - Circuito dinámico", "tipo": "video", "url": "https://drive.google.com/file/d/1p2TV2VFlBovy6jJo_C2N49LEoII7rKla/view?usp=drivesdk" },
     {

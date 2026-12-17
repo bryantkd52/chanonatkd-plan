@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-17",
   "nivel": "Nivel Dragones",
-  "ciclo": "Martes 1 al martes 15 de diciembre de 2026",
+  "ciclo": "Jueves 17 al miércoles 30 de diciembre de 2026",
   "enfoque_corto": "Equilibrio y control al patear",
-  "enfoque": "Ciclo del 1 al 15 de diciembre: flexibilidad, isométrico activo y trabajo técnico de pateo.",
+  "enfoque": "Ciclo del 17 al 30 de diciembre: flexibilidad, fuerza isométrica y técnica de pateo.",
   "chanonaflexDias": "Lunes a sábado",
   "chanonaflex": [
     {
@@ -91,6 +91,22 @@
       "dia": "Martes y jueves",
       "reps": "5 repeticiones por pierna / 2 series",
       "enfoque": "Mantén el equilibrio durante cada repetición."
+    },
+    {
+      "titulo": "Linea 1 con Dwit Kubi y Yops - equilibrio",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1fJYy9dQuiqhoiE7-YEdVBsRj2JWHx72x/view?usp=sharing",
+      "dia": "Lunes, miércoles y viernes",
+      "reps": "20 repeticiones / 1 serie",
+      "enfoque": "Trabaja el equilibrio con control."
+    },
+    {
+      "titulo": "Elevacion y yop enfoque equilibrio - dominar en rodilla",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1XuYStik_ASR3-rt5EDvPOT2Y8A5PqTTB/view?usp=sharing",
+      "dia": "Martes, jueves y sábado",
+      "reps": "10 minutos alternando ambos lados / 1 serie",
+      "enfoque": "Alterna ambos lados."
     }
   ],
   "poomsaeDias": "No asignado en este ciclo",

@@ -356,5 +356,19 @@
     "objetivo_proximo": "Mejorar poomsae, pateo y posturas de poomsae",
     "link_entrenamiento": "https://meet.google.com/dsk-kzvb-rgr",
     "suscripcion_activa": "7 de cada mes"
+  },
+  "brisa_michelle": {
+    "nombre": "Brisa Michelle",
+    "plan": "plan_brisa_michelle.json",
+    "plan_activo": "Avanzado de Campeones",
+    "suscripcion_activa": "Por confirmar",
+    "objetivo_proximo": "Mejorar poomsae y pateo rumbo a la Olimpiada Nacional"
+  },
+  "zaira_ruiz": {
+    "nombre": "Zaira Ruiz",
+    "plan": "plan_zaira_ruiz.json",
+    "plan_activo": "Avanzado de Campeones",
+    "suscripcion_activa": "Por confirmar",
+    "objetivo_proximo": "Mejorar movilidad de cadera, flexibilidad y equilibrio para combate"
   }
 }
