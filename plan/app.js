@@ -231,7 +231,7 @@ function isDecemberHoliday(date){
 }
 function renderPage(plan, alumno){
   if(isDecemberHoliday(new Date()) && alumnoId !== "chanonatkd_system"){
-    const hero=document.querySelector(".heroGrid"); if(hero) hero.hidden=true;
+    const hero=document.querySelector(".heroGrid"); if(hero){ hero.hidden=true; hero.style.display="none"; }
     content.innerHTML=section("holiday-message","¡Felices fiestas!","",'<p>Hoy no se entrena, se disfruta. ¡Les deseamos felices fiestas!</p>');
     return;
   }
@@ -293,8 +293,8 @@ function renderRafaDailyPlan(plan, alumno){
     const prev = document.getElementById('rafaPrev'), next = document.getElementById('rafaNext');
     prev.disabled = selected.getTime() <= first.getTime(); next.disabled = selected.getTime() >= last.getTime();
     const holiday=isDecemberHoliday(selected);
-    Array.from(content.children).forEach(el=>{ if(el.id!=="rafa-resumen" && el.id!=="rafaDaily") el.hidden=holiday; });
-    const hero=document.querySelector(".heroGrid"); if(hero) hero.hidden=holiday;
+    Array.from(content.children).forEach(el=>{ if(el.id!=="rafa-resumen" && el.id!=="rafaDaily"){ el.hidden=holiday; el.style.display=holiday?"none":""; } });
+    const hero=document.querySelector(".heroGrid"); if(hero){ hero.hidden=holiday; hero.style.display=holiday?"none":""; }
     if(holiday){panel.innerHTML='<div class="section"><div class="sectionBody">Hoy no se entrena, se disfruta. ¡Les deseamos felices fiestas!</div></div>';return;}
     if(selected < first || selected > last){
       panel.innerHTML = '<div class="section"><div class="sectionBody">Esta fecha está fuera del ciclo. Usa las flechas para consultar las fechas del plan.</div></div>'; return;
