@@ -61,6 +61,30 @@
       "approval_status": "approved_by_bryan",
       "approval_basis": "Enlace y sesión propuestos y aprobados por Bryan para Rodrigo Jalisco.",
       "category": "flexibilidad"
+    },
+    {
+      "title": "Pre-Chanonaflex - Estiramiento inicial",
+      "url": "https://drive.google.com/file/d/1mV7dkockaExAief_qW7RsMUuouwfMKM7/view?usp=drive_link",
+      "media_type": "video",
+      "default_section": "chanonaflex",
+      "approval_status": "preserved_existing",
+      "approval_basis": "Recurso ya utilizado en el plan de Chetumal, conservado en la actualización solicitada por Bryan."
+    },
+    {
+      "title": "Chanonaflex - intermedio",
+      "url": "https://drive.google.com/file/d/1mYFY4MKpp85CG6aVN1s3bqLn1p12Tb74/view?usp=drive_link",
+      "media_type": "video",
+      "default_section": "chanonaflex",
+      "approval_status": "preserved_existing",
+      "approval_basis": "Recurso ya utilizado en el plan de Chetumal, conservado en la actualización solicitada por Bryan."
+    },
+    {
+      "title": "Split de Yop Chagui",
+      "url": "https://drive.google.com/file/d/1y5VPwL9XoGo8javxUs5KPpsFRhmVpoyA/view?usp=drive_link",
+      "media_type": "video",
+      "default_section": "pateoTecnico",
+      "approval_status": "preserved_existing",
+      "approval_basis": "Recurso ya utilizado en el plan de Chetumal, conservado en la actualización solicitada por Bryan."
     }
   ]
 }
