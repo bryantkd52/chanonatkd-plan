@@ -52,6 +52,15 @@
       "default_section": "pateoTecnico",
       "approval_status": "approved_by_bryan",
       "approval_basis": "Bryan proporcionó el enlace e indicó incluirlo en los planes."
+    },
+    {
+      "title": "Sesión 6 - Flex isquio y elevación",
+      "url": "https://drive.google.com/file/d/15wa5_3WL7EORRiV-zz8aA2dQol4AoALI/view?usp=drivesdk",
+      "media_type": "video",
+      "default_section": "clasesGrabadas",
+      "approval_status": "approved_by_bryan",
+      "approval_basis": "Enlace y sesión propuestos y aprobados por Bryan para Rodrigo Jalisco.",
+      "category": "flexibilidad"
     }
   ]
 }
