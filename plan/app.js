@@ -293,6 +293,10 @@ function renderRafaDailyPlan(plan, alumno){
     const prev = document.getElementById('rafaPrev'), next = document.getElementById('rafaNext');
     prev.disabled = selected.getTime() <= first.getTime(); next.disabled = selected.getTime() >= last.getTime();
     const holiday=isDecemberHoliday(selected);
+    const summaryHead=document.querySelector("#rafa-resumen .sectionHead");
+    const summaryText=document.querySelector("#rafa-resumen .sectionBody > p");
+    if(summaryHead) summaryHead.style.display=holiday?"none":"";
+    if(summaryText) summaryText.style.display=holiday?"none":"";
     Array.from(content.children).forEach(el=>{ if(el.id!=="rafa-resumen" && el.id!=="rafaDaily"){ el.hidden=holiday; el.style.display=holiday?"none":""; } });
     const hero=document.querySelector(".heroGrid"); if(hero){ hero.hidden=holiday; hero.style.display=holiday?"none":""; }
     if(holiday){panel.innerHTML='<div class="section"><div class="sectionBody">Hoy no se entrena, se disfruta. ¡Les deseamos felices fiestas!</div></div>';return;}
