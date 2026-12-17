@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-17",
   "nivel": "Nivel Dragones",
-  "ciclo": "Martes 1 al martes 15 de diciembre de 2026",
+  "ciclo": "Jueves 17 al miércoles 30 de diciembre de 2026",
   "enfoque_corto": "Una corrección a la vez",
-  "enfoque": "Ciclo del 1 al 15 de diciembre: flexibilidad, isométrico activo y trabajo técnico de pateo y poomsae.",
+  "enfoque": "Ciclo del 17 al 30 de diciembre: trabajo de poomsae, pateo, flexibilidad y fuerza isométrica.",
   "chanonaflexDias": "Lunes a sábado",
   "chanonaflex": [
     {
@@ -99,6 +99,22 @@
       "dia": "Miércoles y sábado",
       "reps": "4 secuencias por pierna / 2 series",
       "enfoque": "Mantén el equilibrio al cambiar de patada."
+    },
+    {
+      "titulo": "Linea 1 con Dwit Kubi y Yops - equilibrio",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1fJYy9dQuiqhoiE7-YEdVBsRj2JWHx72x/view?usp=sharing",
+      "dia": "Lunes, miércoles y viernes",
+      "reps": "20 repeticiones / 1 serie",
+      "enfoque": "Trabaja el equilibrio con control."
+    },
+    {
+      "titulo": "Elevacion y yop enfoque equilibrio - dominar en rodilla",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1XuYStik_ASR3-rt5EDvPOT2Y8A5PqTTB/view?usp=sharing",
+      "dia": "Martes, jueves y sábado",
+      "reps": "10 minutos alternando ambos lados / 1 serie",
+      "enfoque": "Alterna ambos lados."
     }
   ],
   "poomsaeDias": "Lunes a sábado",
@@ -310,6 +326,216 @@
       "dia": "Martes 15 de diciembre",
       "reps": "8 minutos",
       "enfoque": "Cuida las posiciones, las preparaciones y el control de la transición."
+    },
+    {
+      "titulo": "Taeguk 7 — línea 5",
+      "tipo": "info",
+      "dia": "Jueves 17 de diciembre",
+      "enfoque": "Practica la línea 5 de Taeguk 7.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo — línea 3",
+      "tipo": "info",
+      "dia": "Jueves 17 de diciembre",
+      "enfoque": "Practica la línea 3 de Koryo.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taebaek — línea 3",
+      "tipo": "info",
+      "dia": "Jueves 17 de diciembre",
+      "enfoque": "Practica la línea 3 de Taebaek. Cuide el pie de apoyo, el aterrizaje y la torsión del torso, según sus apuntes.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 7 — línea 5",
+      "tipo": "info",
+      "dia": "Viernes 18 de diciembre",
+      "enfoque": "Practica la línea 5 de Taeguk 7.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo — línea 3",
+      "tipo": "info",
+      "dia": "Viernes 18 de diciembre",
+      "enfoque": "Practica la línea 3 de Koryo.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taebaek — línea 3",
+      "tipo": "info",
+      "dia": "Viernes 18 de diciembre",
+      "enfoque": "Practica la línea 3 de Taebaek. Cuide el pie de apoyo, el aterrizaje y la torsión del torso, según sus apuntes.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 7 — línea 5",
+      "tipo": "info",
+      "dia": "Sábado 19 de diciembre",
+      "enfoque": "Practica la línea 5 de Taeguk 7.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo — línea 3",
+      "tipo": "info",
+      "dia": "Sábado 19 de diciembre",
+      "enfoque": "Practica la línea 3 de Koryo.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taebaek — línea 3",
+      "tipo": "info",
+      "dia": "Sábado 19 de diciembre",
+      "enfoque": "Practica la línea 3 de Taebaek. Cuide el pie de apoyo, el aterrizaje y la torsión del torso, según sus apuntes.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 7 — línea 5",
+      "tipo": "info",
+      "dia": "Lunes 21 de diciembre",
+      "enfoque": "Practica la línea 5 de Taeguk 7.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo — línea 3",
+      "tipo": "info",
+      "dia": "Lunes 21 de diciembre",
+      "enfoque": "Practica la línea 3 de Koryo.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taebaek — línea 3",
+      "tipo": "info",
+      "dia": "Lunes 21 de diciembre",
+      "enfoque": "Practica la línea 3 de Taebaek. Cuide el pie de apoyo, el aterrizaje y la torsión del torso, según sus apuntes.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 7 — línea 5",
+      "tipo": "info",
+      "dia": "Martes 22 de diciembre",
+      "enfoque": "Practica la línea 5 de Taeguk 7.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo — línea 3",
+      "tipo": "info",
+      "dia": "Martes 22 de diciembre",
+      "enfoque": "Practica la línea 3 de Koryo.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taebaek — línea 3",
+      "tipo": "info",
+      "dia": "Martes 22 de diciembre",
+      "enfoque": "Practica la línea 3 de Taebaek. Cuide el pie de apoyo, el aterrizaje y la torsión del torso, según sus apuntes.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 7 — línea 5",
+      "tipo": "info",
+      "dia": "Miércoles 23 de diciembre",
+      "enfoque": "Practica la línea 5 de Taeguk 7.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo — línea 3",
+      "tipo": "info",
+      "dia": "Miércoles 23 de diciembre",
+      "enfoque": "Practica la línea 3 de Koryo.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taebaek — línea 3",
+      "tipo": "info",
+      "dia": "Miércoles 23 de diciembre",
+      "enfoque": "Practica la línea 3 de Taebaek. Cuide el pie de apoyo, el aterrizaje y la torsión del torso, según sus apuntes.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 7 — línea 5",
+      "tipo": "info",
+      "dia": "Sábado 26 de diciembre",
+      "enfoque": "Practica la línea 5 de Taeguk 7.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo — línea 3",
+      "tipo": "info",
+      "dia": "Sábado 26 de diciembre",
+      "enfoque": "Practica la línea 3 de Koryo.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taebaek — línea 3",
+      "tipo": "info",
+      "dia": "Sábado 26 de diciembre",
+      "enfoque": "Practica la línea 3 de Taebaek. Cuide el pie de apoyo, el aterrizaje y la torsión del torso, según sus apuntes.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 7 — línea 5",
+      "tipo": "info",
+      "dia": "Lunes 28 de diciembre",
+      "enfoque": "Practica la línea 5 de Taeguk 7.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo — línea 3",
+      "tipo": "info",
+      "dia": "Lunes 28 de diciembre",
+      "enfoque": "Practica la línea 3 de Koryo.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taebaek — línea 3",
+      "tipo": "info",
+      "dia": "Lunes 28 de diciembre",
+      "enfoque": "Practica la línea 3 de Taebaek. Cuide el pie de apoyo, el aterrizaje y la torsión del torso, según sus apuntes.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 7 — línea 5",
+      "tipo": "info",
+      "dia": "Martes 29 de diciembre",
+      "enfoque": "Practica la línea 5 de Taeguk 7.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo — línea 3",
+      "tipo": "info",
+      "dia": "Martes 29 de diciembre",
+      "enfoque": "Practica la línea 3 de Koryo.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taebaek — línea 3",
+      "tipo": "info",
+      "dia": "Martes 29 de diciembre",
+      "enfoque": "Practica la línea 3 de Taebaek. Cuide el pie de apoyo, el aterrizaje y la torsión del torso, según sus apuntes.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taeguk 7 — línea 5",
+      "tipo": "info",
+      "dia": "Miércoles 30 de diciembre",
+      "enfoque": "Practica la línea 5 de Taeguk 7.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo — línea 3",
+      "tipo": "info",
+      "dia": "Miércoles 30 de diciembre",
+      "enfoque": "Practica la línea 3 de Koryo.",
+      "reps": "10 minutos / 1 serie"
+    },
+    {
+      "titulo": "Taebaek — línea 3",
+      "tipo": "info",
+      "dia": "Miércoles 30 de diciembre",
+      "enfoque": "Practica la línea 3 de Taebaek. Cuide el pie de apoyo, el aterrizaje y la torsión del torso, según sus apuntes.",
+      "reps": "10 minutos / 1 serie"
     }
   ],
   "indicacionesExtras": [
