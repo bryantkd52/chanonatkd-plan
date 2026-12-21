@@ -263,7 +263,7 @@ function renderPage(plan, alumno){
 }
 
 function renderRafaDailyPlan(plan, alumno){
-  const currentCycle = plan.updated_at === "2026-12-17";
+  const currentCycle = plan.updated_at === "2026-12-17" || (alumnoId === "brisa_michelle" && plan.ciclo === "Jueves 17 al miércoles 30 de diciembre de 2026");
   const first = new Date(2026, 11, currentCycle ? 17 : 1), last = new Date(2026, 11, currentCycle ? 30 : 15);
   let selected = new Date(); selected.setHours(0,0,0,0);
   const format = d => new Intl.DateTimeFormat('es-MX',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(d);
@@ -314,7 +314,7 @@ function renderRafaDailyPlan(plan, alumno){
     panel.innerHTML = [
       flex.length && section('rafa-flex','ChanonaFlex','Flexibilidad',renderList(flex,'',plan.chanonaflexDias,true)),
       iso.length && section('rafa-iso','Isométrico activo','Fuerza y control',renderList(iso,'',plan.isometricoDias,true,alumnoId !== 'rafa_hernandez')),
-      kicks.length && section('rafa-pateo','Pateo técnico','Control y precisión',renderList(kicks,'',plan.pateoDias,true,true)),
+      kicks.length ? section('rafa-pateo','Pateo técnico','Control y precisión',renderList(kicks,'',plan.pateoDias,true,true)) : (alumnoId === 'brisa_michelle' && plan.pateoDias ? section('rafa-pateo','Pateo técnico','',`<p>${safeHtml(plan.pateoDias)}</p>`) : ''),
       poomsae.length && section('rafa-poomsae','Poomsae','Trabajo del día',renderList(poomsae,'',plan.poomsaeDias,true,true))
     ].filter(Boolean).join('') || '<div class="section"><div class="sectionBody">No hay trabajo asignado para este día.</div></div>';
   }
