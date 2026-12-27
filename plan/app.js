@@ -658,6 +658,12 @@ function planWithDisplayCycle(plan, id){
       document.body.classList.add("systemHeaderClean");
     }
     renderPage(displayPlan, alumno);
+    if(alumnoId !== "chanonatkd_system"){
+      const expectedCycleText = `Ciclo: ${ciclo} • Para: ${para}`;
+      const keepCycleVisible = ()=>{ if(planSub.textContent !== expectedCycleText) planSub.textContent = expectedCycleText; };
+      keepCycleVisible();
+      new MutationObserver(keepCycleVisible).observe(planSub, {childList:true, characterData:true, subtree:true});
+    }
   }catch(err){
     content.innerHTML = `<div class="loaderCard"><div class="loaderTitle">Error cargando</div><div class="loaderSub">${safeHtml(err.message)}</div></div>`;
     brandSub.textContent = "Error";
