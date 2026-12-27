@@ -20,7 +20,7 @@
   </div>
   <script>
     const app=document.getElementById('app'), heading=document.querySelector('h1');
-    const first=new Date(2026,11,17), last=new Date(2026,11,30);
+    const first=new Date(2026,11,16), last=new Date(2027,0,2);
     let selected=new Date(); selected.setHours(0,0,0,0);
     const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
     const dayNames=['domingo','lunes','martes','miercoles','jueves','viernes','sabado'];
@@ -38,12 +38,12 @@
       const draw=()=>{
         const nav=`<div class="meta"><button id="prev" type="button" ${selected<=first?'disabled':''}>← Anterior</button> <strong>${new Intl.DateTimeFormat('es-MX',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(selected)}</strong> <button id="next" type="button" ${selected>=last?'disabled':''}>Siguiente →</button></div>`;
         heading.hidden=holiday(selected);
-        if(holiday(selected)) app.innerHTML=nav+'<h2>¡Felices fiestas!</h2><p>Hoy no se entrena, se disfruta. ¡Les deseamos felices fiestas!</p>';
+        if(holiday(selected)){ const isNewYear=(selected.getMonth()===11 && selected.getDate()===31)||(selected.getMonth()===0 && selected.getDate()===1); app.innerHTML=nav+(isNewYear?'<p>Hoy no se entrena. ¡Feliz Año Nuevo!</p>':'<p>Hoy no se entrena, se disfruta. ¡Les deseamos felices fiestas!</p>'); }
         else if(selected<first || selected>last) app.innerHTML=nav+'<p>Esta fecha está fuera del ciclo.</p>';
         else if(selected.getDay()===0) app.innerHTML=nav+'<p>Hoy es día de descanso. ¡Disfruten su día!</p>';
         else {
           const pick=(items,fallback)=>(items||[]).filter(x=>onDay(x,fallback,selected));
-          app.innerHTML=nav+`<h2>${p.nivel}</h2><div class="meta"><b>Ciclo:</b> ${p.ciclo}</div><p>${p.enfoque}</p>`+
+          app.innerHTML=nav+`<h2>${p.nivel}</h2><div class="meta"><b>Ciclo:</b> Miércoles 16 de diciembre de 2026 al sábado 2 de enero de 2027</div><p>${String(p.enfoque||'').replace(/^Ciclo del [^:]+:/i,'Ciclo del 16 de diciembre de 2026 al 2 de enero de 2027:')}</p>`+
             block('ChanonaFlex',pick(p.chanonaflex,p.chanonaflexDias))+
             block('Isométricos',pick(p.isometrico,p.isometricoDias))+
             block('Pateo técnico',pick(p.pateoTecnico,p.pateoDias))+

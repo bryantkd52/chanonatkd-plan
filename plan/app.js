@@ -229,11 +229,27 @@ function isDecemberHoliday(date){
   const m=date.getMonth(), d=date.getDate();
   return (m===11 && [24,25,31].includes(d)) || (m===0 && [1,2].includes(d));
 }
+function holidayText(date){
+  return (date.getMonth()===11 && date.getDate()===31) || (date.getMonth()===0 && date.getDate()===1)
+    ? "Hoy no se entrena. ¡Feliz Año Nuevo!"
+    : "Hoy no se entrena, se disfruta. ¡Les deseamos felices fiestas!";
+}
 function renderPage(plan, alumno){
   if(isDecemberHoliday(new Date()) && alumnoId !== "chanonatkd_system"){
     const hero=document.querySelector(".heroGrid"); if(hero){ hero.hidden=true; hero.style.display="none"; }
-    content.innerHTML=section("holiday-message","¡Felices fiestas!","",'<p>Hoy no se entrena, se disfruta. ¡Les deseamos felices fiestas!</p>');
+    content.innerHTML=section("holiday-message","","",`<p>${safeHtml(holidayText(new Date()))}</p>`);
     return;
+  }
+  if(alumnoId === "scarlet_arianna"){
+    const hero=document.querySelector(".heroGrid");
+    const reminder=(plan.apuntes || []).find(text=>text === "Trabajar pelvis diario: 10 repeticiones de 10 segundos.");
+    if(hero && reminder && !document.getElementById("scarlet-pelvis-reminder")){
+      const banner=document.createElement("section");
+      banner.id="scarlet-pelvis-reminder"; banner.className="section";
+      banner.setAttribute("role","note"); banner.style.margin="0 0 16px";
+      banner.innerHTML=`<div class="sectionBody"><strong>Recordatorio diario</strong><p>${safeHtml(reminder)}</p></div>`;
+      hero.parentNode.insertBefore(banner,hero);
+    }
   }
   if(["team_poomsae", "brisa_michelle", "zaira_ruiz", "nancy_vermilus", "rafa_hernandez", "sr_jeremias", "evan_mael", "alma_patricia", "patricio_leigh", "daniele_biasetti", "rodrigo_gonzalez", "mtro_mariano_agustina", "karen_sanchez", "ximena_palacios", "omar_azi", "scarlet_arianna", "maria_ponce", "luis_holanda", "rodrigo_jalisco", "benyoced_calzadilla", "leonardo_gonzalez", "leticia_erguera", "diego_pineda"].includes(alumnoId)) return renderRafaDailyPlan(plan, alumno);
   const split = splitPoomsae(plan);
@@ -263,8 +279,7 @@ function renderPage(plan, alumno){
 }
 
 function renderRafaDailyPlan(plan, alumno){
-  const currentCycle = plan.updated_at === "2026-12-17" || (alumnoId === "brisa_michelle" && plan.ciclo === "Jueves 17 al miércoles 30 de diciembre de 2026");
-  const first = new Date(2026, 11, currentCycle ? 17 : 1), last = new Date(2026, 11, currentCycle ? 30 : 15);
+  const first = new Date(2026, 11, 16), last = new Date(2027, 0, 2);
   let selected = new Date(); selected.setHours(0,0,0,0);
   const format = d => new Intl.DateTimeFormat('es-MX',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(d);
   const names = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
@@ -299,7 +314,8 @@ function renderRafaDailyPlan(plan, alumno){
     if(summaryText) summaryText.style.display=holiday?"none":"";
     Array.from(content.children).forEach(el=>{ if(el.id!=="rafa-resumen" && el.id!=="rafaDaily"){ el.hidden=holiday; el.style.display=holiday?"none":""; } });
     const hero=document.querySelector(".heroGrid"); if(hero){ hero.hidden=holiday; hero.style.display=holiday?"none":""; }
-    if(holiday){panel.innerHTML='<div class="section"><div class="sectionBody">Hoy no se entrena, se disfruta. ¡Les deseamos felices fiestas!</div></div>';return;}
+    const reminder=document.getElementById("scarlet-pelvis-reminder"); if(reminder){reminder.hidden=holiday;reminder.style.display=holiday?"none":"";}
+    if(holiday){panel.innerHTML=`<div class="section"><div class="sectionBody">${safeHtml(holidayText(selected))}</div></div>`;return;}
     if(selected < first || selected > last){
       panel.innerHTML = '<div class="section"><div class="sectionBody">Esta fecha está fuera del ciclo. Usa las flechas para consultar las fechas del plan.</div></div>'; return;
     }
@@ -590,6 +606,15 @@ function renderRenewalNotice(alumno){
 function formatDate(date){ return new Intl.DateTimeFormat("es-MX",{day:"numeric",month:"long",year:"numeric"}).format(date); }
 function capitalize(text){ return text.charAt(0).toUpperCase()+text.slice(1); }
 
+function planWithDisplayCycle(plan, id){
+  if(id === "chanonatkd_system") return plan;
+  const cycleLabel = id === "nancy_vermilus" ? "Du mercredi 16 décembre 2026 au samedi 2 janvier 2027" :
+    id === "anna_georgia" ? "Wednesday, December 16, 2026 to Saturday, January 2, 2027" :
+    "Miércoles 16 de diciembre de 2026 al sábado 2 de enero de 2027";
+  return {...plan, ciclo: cycleLabel,
+    enfoque: safeText(plan.enfoque || "").replace(/^Ciclo del [^:]+:/i, "Ciclo del 16 de diciembre de 2026 al 2 de enero de 2027:")};
+}
+
 (async function init(){
   try{
     logoImg.src = LOGO_URL;
@@ -612,7 +637,8 @@ function capitalize(text){ return text.charAt(0).toUpperCase()+text.slice(1); }
     planActual = plan;
 
     const nivel = safeText(plan.nivel || alumno.plan_activo || "Plan");
-    const ciclo = safeText(plan.ciclo || "—");
+    const displayPlan = planWithDisplayCycle(plan, alumnoId);
+    const ciclo = safeText(displayPlan.ciclo || "—");
     const para = safeText(alumno.nombre || "Alumno");
     planTitle.textContent = `Plan • ${nivel}`;
     planSub.textContent = alumnoId === "chanonatkd_system" ? "Tu entrenamiento, a tu ritmo" : `Ciclo: ${ciclo} • Para: ${para}`;
@@ -631,7 +657,13 @@ function capitalize(text){ return text.charAt(0).toUpperCase()+text.slice(1); }
       chipSubscription.hidden = true;
       document.body.classList.add("systemHeaderClean");
     }
-    renderPage(plan, alumno);
+    renderPage(displayPlan, alumno);
+    if(alumnoId !== "chanonatkd_system"){
+      const expectedCycleText = `Ciclo: ${ciclo} • Para: ${para}`;
+      const keepCycleVisible = ()=>{ if(planSub.textContent !== expectedCycleText) planSub.textContent = expectedCycleText; };
+      keepCycleVisible();
+      new MutationObserver(keepCycleVisible).observe(planSub, {childList:true, characterData:true, subtree:true});
+    }
   }catch(err){
     content.innerHTML = `<div class="loaderCard"><div class="loaderTitle">Error cargando</div><div class="loaderSub">${safeHtml(err.message)}</div></div>`;
     brandSub.textContent = "Error";
