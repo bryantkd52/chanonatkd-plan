@@ -251,7 +251,7 @@ function renderPage(plan, alumno){
       hero.parentNode.insertBefore(banner,hero);
     }
   }
-  if(["team_poomsae", "brisa_michelle", "zaira_ruiz", "nancy_vermilus", "rafa_hernandez", "sr_jeremias", "evan_mael", "alma_patricia", "patricio_leigh", "daniele_biasetti", "rodrigo_gonzalez", "mtro_mariano_agustina", "karen_sanchez", "ximena_palacios", "omar_azi", "scarlet_arianna", "maria_ponce", "luis_holanda", "rodrigo_jalisco", "benyoced_calzadilla", "leonardo_gonzalez", "leticia_erguera", "diego_pineda"].includes(alumnoId)) return renderRafaDailyPlan(plan, alumno);
+  if(["max_braiden", "team_poomsae", "brisa_michelle", "zaira_ruiz", "nancy_vermilus", "rafa_hernandez", "sr_jeremias", "evan_mael", "alma_patricia", "patricio_leigh", "daniele_biasetti", "rodrigo_gonzalez", "mtro_mariano_agustina", "karen_sanchez", "ximena_palacios", "omar_azi", "scarlet_arianna", "maria_ponce", "luis_holanda", "rodrigo_jalisco", "benyoced_calzadilla", "leonardo_gonzalez", "leticia_erguera", "diego_pineda"].includes(alumnoId)) return renderRafaDailyPlan(plan, alumno);
   const split = splitPoomsae(plan);
   const extras = getIndicacionesExtras(plan);
   const notas = Array.isArray(plan.notasFinales) ? plan.notasFinales : [];
@@ -279,13 +279,18 @@ function renderPage(plan, alumno){
 }
 
 function renderRafaDailyPlan(plan, alumno){
-  const first = new Date(2026, 11, 16), last = new Date(2027, 0, 2);
+  const first = alumnoId === "max_braiden" ? new Date(2026, 11, 30) : new Date(2026, 11, 16);
+  const last = alumnoId === "max_braiden" ? new Date(2027, 0, 30) : new Date(2027, 0, 2);
   let selected = new Date(); selected.setHours(0,0,0,0);
   const format = d => new Intl.DateTimeFormat('es-MX',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(d);
   const names = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
   const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const isScheduled = (item, day) => {
     const label = norm(item.dia || item.dias), target = norm(day);
+    if(alumnoId === "max_braiden"){
+      const exactMax=label.match(/\b(\d{1,2})\s+de\s+(diciembre|enero)\s+de\s+(\d{4})\b/);
+      if(exactMax) return Number(exactMax[1])===selected.getDate() && (exactMax[2]==="diciembre"?11:0)===selected.getMonth() && Number(exactMax[3])===selected.getFullYear();
+    }
     const exact=label.match(/\b(\d{1,2})\s+(?:de\s+)?(?:diciembre|decembre)\b/);
     if(exact) return selected.getMonth()===11 && Number(exact[1])===selected.getDate();
     if(label.includes('lunes a sabado') || label.includes('lundi au samedi') || label.includes('lundi a samedi')) return target !== 'domingo';
@@ -324,6 +329,7 @@ function renderRafaDailyPlan(plan, alumno){
     const daily = (items, fallback) => (items || []).filter(item => isScheduled(item.dia ? item : {...item, dia:fallback},day));
     const flex = daily(plan.chanonaflex,plan.chanonaflexDias), iso = daily(plan.isometrico,plan.isometricoDias), kicks = daily(plan.pateoTecnico,plan.pateoDias);
     const poomsae = (plan.poomsae||[]).filter(item => {
+      if(alumnoId === "max_braiden") return isScheduled(item, day);
       const match = norm(item.dia).match(/\b(\d{1,2})\s+(?:de\s+)?(?:diciembre|decembre)\b/);
       return match && Number(match[1]) === selected.getDate();
     });
@@ -607,7 +613,7 @@ function formatDate(date){ return new Intl.DateTimeFormat("es-MX",{day:"numeric"
 function capitalize(text){ return text.charAt(0).toUpperCase()+text.slice(1); }
 
 function planWithDisplayCycle(plan, id){
-  if(id === "chanonatkd_system") return plan;
+  if(id === "chanonatkd_system" || id === "max_braiden") return plan;
   const cycleLabel = id === "nancy_vermilus" ? "Du mercredi 16 décembre 2026 au samedi 2 janvier 2027" :
     id === "anna_georgia" ? "Wednesday, December 16, 2026 to Saturday, January 2, 2027" :
     "Miércoles 16 de diciembre de 2026 al sábado 2 de enero de 2027";

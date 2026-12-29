@@ -1,0 +1,2472 @@
+{
+  "updated_at": "2026-12-29",
+  "nivel": "Avanzado de Campeones",
+  "ciclo": "Miércoles 30 de diciembre de 2026 al sábado 30 de enero de 2027",
+  "enfoque_corto": "Técnica de pateo y poomsae",
+  "enfoque": "Trabaje la técnica de Ap Chagui y Yop Chagui, y las poomsaes de Taeguk 5 a Pyeongwon, cuidando posturas, manos, fuerza y control.",
+  "chanonaflexDias": "Lunes a sábado",
+  "chanonaflex": [
+    {
+      "titulo": "Chanonaflex - Con silla",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1JuMZJNBn1U6euSphL1qrAgu6bN89p_VM/view?usp=drive_link",
+      "dia": "Lunes a sábado",
+      "reps": "1 serie completa según el video"
+    },
+    {
+      "titulo": "Chanonaflex - Avanzado",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1bvgIvuAgE0kiFASyBQaVQyRRIFFGfnhc/view?usp=sharing",
+      "dia": "Lunes a sábado",
+      "reps": "1 serie completa según el video"
+    }
+  ],
+  "isometricoDias": "Lunes a sábado",
+  "isometrico": [
+    {
+      "titulo": "Isométrico activo - Ap Chagui - Nivel 2",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1SWtdQOVyBEX7GTYPjPSqKz-kUiruQv6w/view?usp=sharing",
+      "dia": "Lunes y jueves",
+      "reps": "1 serie completa según el video"
+    },
+    {
+      "titulo": "Isométrico Activo - Yop Chagui - Nivel 2",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1CmRB-nx4GeoPqFrpaAbClkx71BL3Yxjw/view?usp=sharing",
+      "dia": "Martes y viernes",
+      "reps": "1 serie completa según el video"
+    },
+    {
+      "titulo": "Isométrico activo - Dollyo Chagui - Nivel 2",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1dzu_m86xye5Mr8dNE_gqozNA8k_zf6Cx/view?usp=sharing",
+      "dia": "Miércoles y sábado",
+      "reps": "1 serie completa según el video"
+    },
+    {
+      "titulo": "Glúteo y gancho - Isométrico activo - Intermedio",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1S4PWmc52Ot9k-IrXt38L-Spx0tjqj8Lr/view?usp=sharing",
+      "dia": "Lunes, miércoles y viernes",
+      "reps": "1 serie completa según el video"
+    }
+  ],
+  "pateoDias": "Lunes a sábado",
+  "pateoTecnico": [
+    {
+      "titulo": "Ap chaguis dos bloques",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1cdbZKTfQ1kzIFEfiUBQb7wusgY2fhXXa&usp=drive_copy",
+      "dia": "30 de diciembre de 2026",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + ap chagui reps",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1dmkR7vXtDA1P19Ymc8cgoIUFqoUVsdO4&usp=drive_copy",
+      "dia": "30 de diciembre de 2026",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + Empuje",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1kzwJdTRsxkrWvgY6QRZCEBtdb_81H1d0&usp=drive_copy",
+      "dia": "30 de diciembre de 2026",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Yop Chagui - Taeguk 5 T5 - L5",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1ML3DfsZnfUfFqbMbONSu70lKJNb8repM/view?usp=drive_link",
+      "dia": "30 de diciembre de 2026",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Linea 3 Koryo - Sentadilla y camara",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1dlhr114oOT6oiKKaD_02J-MUBPEma9Gn&usp=drive_copy",
+      "dia": "30 de diciembre de 2026",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Koryo L1 hold yop + Pyonwong",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1EvUXdSs21NOAQR8OkD5ip6MeEApvUDDy&usp=drive_copy",
+      "dia": "30 de diciembre de 2026",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chagui + Propuesta stand",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1xDDf3xWV9jLSS2buYRk0ocGBw8eRKigi&usp=drive_copy",
+      "dia": "4 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "L2 Koryo - hold en ap chaguis",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1lww5GhU6ZYxtSnnqkniIr04Snu6H3A-L&usp=drive_copy",
+      "dia": "4 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap hold 3 + L2 Koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1Tuep3FQZCHwcQuziQAnDoSbwnwCugKYz&usp=drive_copy",
+      "dia": "4 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Pyonwong + Sonnal Montong Bakkat Makki",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=164BkY5_QP6CC7z0MVa1eejIT0BbkAX4K&usp=drive_copy",
+      "dia": "4 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Doble yop hold + landing L3 + L1 koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1Q7MJDpbWzyIRu8UUqeFB7RB5_006E8hH&usp=drive_copy",
+      "dia": "4 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Doble yop hold - landing L3 koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1t70roD4P_sHZHdkCqufINYq2RJ3lNTNZ&usp=drive_copy",
+      "dia": "4 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap + Extension",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZyIyNBp104LrxnSukkJkzaNiWSGVEXdk&usp=drive_copy",
+      "dia": "5 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chaguis dos bloques",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1cdbZKTfQ1kzIFEfiUBQb7wusgY2fhXXa&usp=drive_copy",
+      "dia": "5 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + ap chagui reps",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1dmkR7vXtDA1P19Ymc8cgoIUFqoUVsdO4&usp=drive_copy",
+      "dia": "5 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara + Pyonwong + T7 + Camara + T6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1FkwN47UEeHLbhMDURk9JtL3srML0Ugb5&usp=drive_copy",
+      "dia": "5 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara + L3 Koryo + L1 Koryo + L3 koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=19Bnqxd9uX73eYMDzKuaTW7U4o725JVXK&usp=drive_copy",
+      "dia": "5 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara L3 Koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=10nz0e_wowhkr4rk7uUlobLrKCFpA6OXy&usp=drive_copy",
+      "dia": "5 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + Empuje",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1kzwJdTRsxkrWvgY6QRZCEBtdb_81H1d0&usp=drive_copy",
+      "dia": "6 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chagui + Propuesta stand",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1xDDf3xWV9jLSS2buYRk0ocGBw8eRKigi&usp=drive_copy",
+      "dia": "6 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "L2 Koryo - hold en ap chaguis",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1lww5GhU6ZYxtSnnqkniIr04Snu6H3A-L&usp=drive_copy",
+      "dia": "6 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara + L3 Koryo + L5 T5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=15eKiPwUQSRQAutTZ1s1XD8s-stSXe9PE&usp=drive_copy",
+      "dia": "6 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara Yop + L3 Koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1pawGP6dSyFvgL_Ly22ePFP7XR_cImOcq&usp=drive_copy",
+      "dia": "6 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara + Pyonwong + T7 + T6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1jDNn0y7aBi3-rEJbRwm419VJiegccheM&usp=drive_copy",
+      "dia": "6 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap hold 3 + L2 Koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1Tuep3FQZCHwcQuziQAnDoSbwnwCugKYz&usp=drive_copy",
+      "dia": "7 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap + Extension",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZyIyNBp104LrxnSukkJkzaNiWSGVEXdk&usp=drive_copy",
+      "dia": "7 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chaguis dos bloques",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1cdbZKTfQ1kzIFEfiUBQb7wusgY2fhXXa&usp=drive_copy",
+      "dia": "7 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 18 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1scoy1p0QcxGDWuPXCcBkZjUguA8X7jNL&usp=drive_copy",
+      "dia": "7 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 17 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1pQf3ikpRZ_PsmVgj-ePf1twsz_htDIqq&usp=drive_copy",
+      "dia": "7 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 15 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=17YveGmdGny-g79ofbFy4D_YplmQ8j2RQ&usp=drive_copy",
+      "dia": "7 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + ap chagui reps",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1dmkR7vXtDA1P19Ymc8cgoIUFqoUVsdO4&usp=drive_copy",
+      "dia": "8 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + Empuje",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1kzwJdTRsxkrWvgY6QRZCEBtdb_81H1d0&usp=drive_copy",
+      "dia": "8 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chagui + Propuesta stand",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1xDDf3xWV9jLSS2buYRk0ocGBw8eRKigi&usp=drive_copy",
+      "dia": "8 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 14 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1qx3PlIWmwbD45PR89PDdCo06fPBwK8Vr&usp=drive_copy",
+      "dia": "8 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 12 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1rWkqFQhFatE3TgXkKwOeS4jRQiUeECuO&usp=drive_copy",
+      "dia": "8 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 11 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1RKv0EEWwS8ufeaAKt5BoiqD0PPVVWIxf&usp=drive_copy",
+      "dia": "8 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "L2 Koryo - hold en ap chaguis",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1lww5GhU6ZYxtSnnqkniIr04Snu6H3A-L&usp=drive_copy",
+      "dia": "9 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap hold 3 + L2 Koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1Tuep3FQZCHwcQuziQAnDoSbwnwCugKYz&usp=drive_copy",
+      "dia": "9 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap + Extension",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZyIyNBp104LrxnSukkJkzaNiWSGVEXdk&usp=drive_copy",
+      "dia": "9 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 10 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1oMx08N2-kRO_FaGR4cCffYBb8qgbRa-k&usp=drive_copy",
+      "dia": "9 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 9 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=13tX2PW24qgf_mf7A3KcyIf9YLq7YlbvE&usp=drive_copy",
+      "dia": "9 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 8 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1tntiO-sLdDcmO5Jhivvyq6qyzsO6gISC&usp=drive_copy",
+      "dia": "9 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chaguis dos bloques",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1cdbZKTfQ1kzIFEfiUBQb7wusgY2fhXXa&usp=drive_copy",
+      "dia": "11 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + ap chagui reps",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1dmkR7vXtDA1P19Ymc8cgoIUFqoUVsdO4&usp=drive_copy",
+      "dia": "11 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + Empuje",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1kzwJdTRsxkrWvgY6QRZCEBtdb_81H1d0&usp=drive_copy",
+      "dia": "11 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 7 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=198q-dEzz9xLIOrraEZvtUr9vFKGJz6M2&usp=drive_copy",
+      "dia": "11 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 6 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1p8W-xuLUEI8VmTXd1GFCJOQqf29h9Q4-&usp=drive_copy",
+      "dia": "11 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 5 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1m7kLYBbo-a9gyy0xKyzY_aoXJVainWBl&usp=drive_copy",
+      "dia": "11 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chagui + Propuesta stand",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1xDDf3xWV9jLSS2buYRk0ocGBw8eRKigi&usp=drive_copy",
+      "dia": "12 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "L2 Koryo - hold en ap chaguis",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1lww5GhU6ZYxtSnnqkniIr04Snu6H3A-L&usp=drive_copy",
+      "dia": "12 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap hold 3 + L2 Koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1Tuep3FQZCHwcQuziQAnDoSbwnwCugKYz&usp=drive_copy",
+      "dia": "12 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 4 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1FNXtT-Houho3o-jgZ9Bo2XLLcRZyTwBX&usp=drive_copy",
+      "dia": "12 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 3 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1lBjcj7KrgG8HFLZcFKvzWPQDxVL6zwU7&usp=drive_copy",
+      "dia": "12 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 2 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1QQtR5ObV1iiSqYx-GxFfOM1Lr1jnln70&usp=drive_copy",
+      "dia": "12 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap + Extension",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZyIyNBp104LrxnSukkJkzaNiWSGVEXdk&usp=drive_copy",
+      "dia": "13 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chaguis dos bloques",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1cdbZKTfQ1kzIFEfiUBQb7wusgY2fhXXa&usp=drive_copy",
+      "dia": "13 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + ap chagui reps",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1dmkR7vXtDA1P19Ymc8cgoIUFqoUVsdO4&usp=drive_copy",
+      "dia": "13 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 1 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1IEhzAjlydHdjRSleXxWLABQfMTMsOMG1&usp=drive_copy",
+      "dia": "13 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Yop Chagui - Taeguk 5 T5 - L5",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1ML3DfsZnfUfFqbMbONSu70lKJNb8repM/view?usp=drive_link",
+      "dia": "13 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Linea 3 Koryo - Sentadilla y camara",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1dlhr114oOT6oiKKaD_02J-MUBPEma9Gn&usp=drive_copy",
+      "dia": "13 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + Empuje",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1kzwJdTRsxkrWvgY6QRZCEBtdb_81H1d0&usp=drive_copy",
+      "dia": "14 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chagui + Propuesta stand",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1xDDf3xWV9jLSS2buYRk0ocGBw8eRKigi&usp=drive_copy",
+      "dia": "14 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "L2 Koryo - hold en ap chaguis",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1lww5GhU6ZYxtSnnqkniIr04Snu6H3A-L&usp=drive_copy",
+      "dia": "14 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Koryo L1 hold yop + Pyonwong",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1EvUXdSs21NOAQR8OkD5ip6MeEApvUDDy&usp=drive_copy",
+      "dia": "14 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Pyonwong + Sonnal Montong Bakkat Makki",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=164BkY5_QP6CC7z0MVa1eejIT0BbkAX4K&usp=drive_copy",
+      "dia": "14 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Doble yop hold + landing L3 + L1 koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1Q7MJDpbWzyIRu8UUqeFB7RB5_006E8hH&usp=drive_copy",
+      "dia": "14 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap hold 3 + L2 Koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1Tuep3FQZCHwcQuziQAnDoSbwnwCugKYz&usp=drive_copy",
+      "dia": "15 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap + Extension",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZyIyNBp104LrxnSukkJkzaNiWSGVEXdk&usp=drive_copy",
+      "dia": "15 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chaguis dos bloques",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1cdbZKTfQ1kzIFEfiUBQb7wusgY2fhXXa&usp=drive_copy",
+      "dia": "15 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Doble yop hold - landing L3 koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1t70roD4P_sHZHdkCqufINYq2RJ3lNTNZ&usp=drive_copy",
+      "dia": "15 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara + Pyonwong + T7 + Camara + T6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1FkwN47UEeHLbhMDURk9JtL3srML0Ugb5&usp=drive_copy",
+      "dia": "15 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara + L3 Koryo + L1 Koryo + L3 koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=19Bnqxd9uX73eYMDzKuaTW7U4o725JVXK&usp=drive_copy",
+      "dia": "15 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + ap chagui reps",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1dmkR7vXtDA1P19Ymc8cgoIUFqoUVsdO4&usp=drive_copy",
+      "dia": "16 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + Empuje",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1kzwJdTRsxkrWvgY6QRZCEBtdb_81H1d0&usp=drive_copy",
+      "dia": "16 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chagui + Propuesta stand",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1xDDf3xWV9jLSS2buYRk0ocGBw8eRKigi&usp=drive_copy",
+      "dia": "16 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara L3 Koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=10nz0e_wowhkr4rk7uUlobLrKCFpA6OXy&usp=drive_copy",
+      "dia": "16 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara + L3 Koryo + L5 T5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=15eKiPwUQSRQAutTZ1s1XD8s-stSXe9PE&usp=drive_copy",
+      "dia": "16 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara Yop + L3 Koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1pawGP6dSyFvgL_Ly22ePFP7XR_cImOcq&usp=drive_copy",
+      "dia": "16 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "L2 Koryo - hold en ap chaguis",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1lww5GhU6ZYxtSnnqkniIr04Snu6H3A-L&usp=drive_copy",
+      "dia": "18 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap hold 3 + L2 Koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1Tuep3FQZCHwcQuziQAnDoSbwnwCugKYz&usp=drive_copy",
+      "dia": "18 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap + Extension",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZyIyNBp104LrxnSukkJkzaNiWSGVEXdk&usp=drive_copy",
+      "dia": "18 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara + Pyonwong + T7 + T6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1jDNn0y7aBi3-rEJbRwm419VJiegccheM&usp=drive_copy",
+      "dia": "18 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 18 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1scoy1p0QcxGDWuPXCcBkZjUguA8X7jNL&usp=drive_copy",
+      "dia": "18 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 17 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1pQf3ikpRZ_PsmVgj-ePf1twsz_htDIqq&usp=drive_copy",
+      "dia": "18 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chaguis dos bloques",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1cdbZKTfQ1kzIFEfiUBQb7wusgY2fhXXa&usp=drive_copy",
+      "dia": "19 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + ap chagui reps",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1dmkR7vXtDA1P19Ymc8cgoIUFqoUVsdO4&usp=drive_copy",
+      "dia": "19 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + Empuje",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1kzwJdTRsxkrWvgY6QRZCEBtdb_81H1d0&usp=drive_copy",
+      "dia": "19 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 15 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=17YveGmdGny-g79ofbFy4D_YplmQ8j2RQ&usp=drive_copy",
+      "dia": "19 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 14 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1qx3PlIWmwbD45PR89PDdCo06fPBwK8Vr&usp=drive_copy",
+      "dia": "19 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 12 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1rWkqFQhFatE3TgXkKwOeS4jRQiUeECuO&usp=drive_copy",
+      "dia": "19 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chagui + Propuesta stand",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1xDDf3xWV9jLSS2buYRk0ocGBw8eRKigi&usp=drive_copy",
+      "dia": "20 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "L2 Koryo - hold en ap chaguis",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1lww5GhU6ZYxtSnnqkniIr04Snu6H3A-L&usp=drive_copy",
+      "dia": "20 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap hold 3 + L2 Koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1Tuep3FQZCHwcQuziQAnDoSbwnwCugKYz&usp=drive_copy",
+      "dia": "20 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 11 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1RKv0EEWwS8ufeaAKt5BoiqD0PPVVWIxf&usp=drive_copy",
+      "dia": "20 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 10 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1oMx08N2-kRO_FaGR4cCffYBb8qgbRa-k&usp=drive_copy",
+      "dia": "20 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 9 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=13tX2PW24qgf_mf7A3KcyIf9YLq7YlbvE&usp=drive_copy",
+      "dia": "20 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap + Extension",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZyIyNBp104LrxnSukkJkzaNiWSGVEXdk&usp=drive_copy",
+      "dia": "21 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chaguis dos bloques",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1cdbZKTfQ1kzIFEfiUBQb7wusgY2fhXXa&usp=drive_copy",
+      "dia": "21 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + ap chagui reps",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1dmkR7vXtDA1P19Ymc8cgoIUFqoUVsdO4&usp=drive_copy",
+      "dia": "21 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 8 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1tntiO-sLdDcmO5Jhivvyq6qyzsO6gISC&usp=drive_copy",
+      "dia": "21 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 7 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=198q-dEzz9xLIOrraEZvtUr9vFKGJz6M2&usp=drive_copy",
+      "dia": "21 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 6 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1p8W-xuLUEI8VmTXd1GFCJOQqf29h9Q4-&usp=drive_copy",
+      "dia": "21 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + Empuje",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1kzwJdTRsxkrWvgY6QRZCEBtdb_81H1d0&usp=drive_copy",
+      "dia": "22 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chagui + Propuesta stand",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1xDDf3xWV9jLSS2buYRk0ocGBw8eRKigi&usp=drive_copy",
+      "dia": "22 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "L2 Koryo - hold en ap chaguis",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1lww5GhU6ZYxtSnnqkniIr04Snu6H3A-L&usp=drive_copy",
+      "dia": "22 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 5 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1m7kLYBbo-a9gyy0xKyzY_aoXJVainWBl&usp=drive_copy",
+      "dia": "22 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 4 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1FNXtT-Houho3o-jgZ9Bo2XLLcRZyTwBX&usp=drive_copy",
+      "dia": "22 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 3 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1lBjcj7KrgG8HFLZcFKvzWPQDxVL6zwU7&usp=drive_copy",
+      "dia": "22 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap hold 3 + L2 Koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1Tuep3FQZCHwcQuziQAnDoSbwnwCugKYz&usp=drive_copy",
+      "dia": "23 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap + Extension",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZyIyNBp104LrxnSukkJkzaNiWSGVEXdk&usp=drive_copy",
+      "dia": "23 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chaguis dos bloques",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1cdbZKTfQ1kzIFEfiUBQb7wusgY2fhXXa&usp=drive_copy",
+      "dia": "23 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 2 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1QQtR5ObV1iiSqYx-GxFfOM1Lr1jnln70&usp=drive_copy",
+      "dia": "23 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 1 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1IEhzAjlydHdjRSleXxWLABQfMTMsOMG1&usp=drive_copy",
+      "dia": "23 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Yop Chagui - Taeguk 5 T5 - L5",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1ML3DfsZnfUfFqbMbONSu70lKJNb8repM/view?usp=drive_link",
+      "dia": "23 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + ap chagui reps",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1dmkR7vXtDA1P19Ymc8cgoIUFqoUVsdO4&usp=drive_copy",
+      "dia": "25 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + Empuje",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1kzwJdTRsxkrWvgY6QRZCEBtdb_81H1d0&usp=drive_copy",
+      "dia": "25 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chagui + Propuesta stand",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1xDDf3xWV9jLSS2buYRk0ocGBw8eRKigi&usp=drive_copy",
+      "dia": "25 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Linea 3 Koryo - Sentadilla y camara",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1dlhr114oOT6oiKKaD_02J-MUBPEma9Gn&usp=drive_copy",
+      "dia": "25 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Koryo L1 hold yop + Pyonwong",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1EvUXdSs21NOAQR8OkD5ip6MeEApvUDDy&usp=drive_copy",
+      "dia": "25 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Pyonwong + Sonnal Montong Bakkat Makki",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=164BkY5_QP6CC7z0MVa1eejIT0BbkAX4K&usp=drive_copy",
+      "dia": "25 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "L2 Koryo - hold en ap chaguis",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1lww5GhU6ZYxtSnnqkniIr04Snu6H3A-L&usp=drive_copy",
+      "dia": "26 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap hold 3 + L2 Koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1Tuep3FQZCHwcQuziQAnDoSbwnwCugKYz&usp=drive_copy",
+      "dia": "26 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap + Extension",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZyIyNBp104LrxnSukkJkzaNiWSGVEXdk&usp=drive_copy",
+      "dia": "26 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Doble yop hold + landing L3 + L1 koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1Q7MJDpbWzyIRu8UUqeFB7RB5_006E8hH&usp=drive_copy",
+      "dia": "26 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Doble yop hold - landing L3 koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1t70roD4P_sHZHdkCqufINYq2RJ3lNTNZ&usp=drive_copy",
+      "dia": "26 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara + Pyonwong + T7 + Camara + T6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1FkwN47UEeHLbhMDURk9JtL3srML0Ugb5&usp=drive_copy",
+      "dia": "26 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chaguis dos bloques",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1cdbZKTfQ1kzIFEfiUBQb7wusgY2fhXXa&usp=drive_copy",
+      "dia": "27 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + ap chagui reps",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1dmkR7vXtDA1P19Ymc8cgoIUFqoUVsdO4&usp=drive_copy",
+      "dia": "27 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + Empuje",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1kzwJdTRsxkrWvgY6QRZCEBtdb_81H1d0&usp=drive_copy",
+      "dia": "27 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara + L3 Koryo + L1 Koryo + L3 koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=19Bnqxd9uX73eYMDzKuaTW7U4o725JVXK&usp=drive_copy",
+      "dia": "27 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara L3 Koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=10nz0e_wowhkr4rk7uUlobLrKCFpA6OXy&usp=drive_copy",
+      "dia": "27 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara + L3 Koryo + L5 T5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=15eKiPwUQSRQAutTZ1s1XD8s-stSXe9PE&usp=drive_copy",
+      "dia": "27 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chagui + Propuesta stand",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1xDDf3xWV9jLSS2buYRk0ocGBw8eRKigi&usp=drive_copy",
+      "dia": "28 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "L2 Koryo - hold en ap chaguis",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1lww5GhU6ZYxtSnnqkniIr04Snu6H3A-L&usp=drive_copy",
+      "dia": "28 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap hold 3 + L2 Koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1Tuep3FQZCHwcQuziQAnDoSbwnwCugKYz&usp=drive_copy",
+      "dia": "28 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara Yop + L3 Koryo",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1pawGP6dSyFvgL_Ly22ePFP7XR_cImOcq&usp=drive_copy",
+      "dia": "28 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Camara + Pyonwong + T7 + T6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1jDNn0y7aBi3-rEJbRwm419VJiegccheM&usp=drive_copy",
+      "dia": "28 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 18 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1scoy1p0QcxGDWuPXCcBkZjUguA8X7jNL&usp=drive_copy",
+      "dia": "28 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap + Extension",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZyIyNBp104LrxnSukkJkzaNiWSGVEXdk&usp=drive_copy",
+      "dia": "29 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chaguis dos bloques",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1cdbZKTfQ1kzIFEfiUBQb7wusgY2fhXXa&usp=drive_copy",
+      "dia": "29 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + ap chagui reps",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1dmkR7vXtDA1P19Ymc8cgoIUFqoUVsdO4&usp=drive_copy",
+      "dia": "29 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 17 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1pQf3ikpRZ_PsmVgj-ePf1twsz_htDIqq&usp=drive_copy",
+      "dia": "29 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 15 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=17YveGmdGny-g79ofbFy4D_YplmQ8j2RQ&usp=drive_copy",
+      "dia": "29 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 14 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1qx3PlIWmwbD45PR89PDdCo06fPBwK8Vr&usp=drive_copy",
+      "dia": "29 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Propuesta + Empuje",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1kzwJdTRsxkrWvgY6QRZCEBtdb_81H1d0&usp=drive_copy",
+      "dia": "30 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ap chagui + Propuesta stand",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1xDDf3xWV9jLSS2buYRk0ocGBw8eRKigi&usp=drive_copy",
+      "dia": "30 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "L2 Koryo - hold en ap chaguis",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1lww5GhU6ZYxtSnnqkniIr04Snu6H3A-L&usp=drive_copy",
+      "dia": "30 de enero de 2027",
+      "enfoque": "Ap Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 12 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1rWkqFQhFatE3TgXkKwOeS4jRQiUeECuO&usp=drive_copy",
+      "dia": "30 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 11 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1RKv0EEWwS8ufeaAKt5BoiqD0PPVVWIxf&usp=drive_copy",
+      "dia": "30 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    },
+    {
+      "titulo": "Ejercicio 10 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1oMx08N2-kRO_FaGR4cCffYBb8qgbRa-k&usp=drive_copy",
+      "dia": "30 de enero de 2027",
+      "enfoque": "Yop Chagui: trabaje la técnica y el control.",
+      "reps": "10 repeticiones por pierna / 2 series"
+    }
+  ],
+  "poomsaeDias": "Lunes a sábado",
+  "poomsae": [
+    {
+      "titulo": "Transición doble montong makki - L1 a L2 T5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1nS4odRmRR7Da-q3oGTI1UOYhuqKpzCah&usp=drive_copy",
+      "dia": "30 de diciembre de 2026",
+      "enfoque": "Taeguk 5 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L2 a L3 de Taeguk 6 - T6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1qM7-pg_CPQ480Oqb3fKD-nb4noUaKEEy&usp=drive_copy",
+      "dia": "30 de diciembre de 2026",
+      "enfoque": "Taeguk 6 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Transicion L3 a 4 Taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1tGc0eDrUrA4wkyZap38r-Zt8V-PK-E-H&usp=drive_copy",
+      "dia": "30 de diciembre de 2026",
+      "enfoque": "Taeguk 7 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Transición Taeguk 8 - L1 a L2 T8",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PC4Rgs-4I6Bml1FTC-kl_bljImEfCow8&usp=drive_copy",
+      "dia": "30 de diciembre de 2026",
+      "enfoque": "Taeguk 8 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 1 Koryo - Precisión + Timing",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1F8o4BF5j1dkZdPwxREY4JodRuFLwwRMK&usp=drive_copy",
+      "dia": "30 de diciembre de 2026",
+      "enfoque": "Koryo — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Giro correcto keumgang - pies",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PDZu3MA51xQAzl-fSd4A9zXxIn7mxtH7&usp=drive_copy",
+      "dia": "30 de diciembre de 2026",
+      "enfoque": "Keumgang — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Transicion L3 a 4 Taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1tGc0eDrUrA4wkyZap38r-Zt8V-PK-E-H&usp=drive_copy",
+      "dia": "4 de enero de 2027",
+      "enfoque": "Taeguk 7 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Transición Taeguk 8 - L1 a L2 T8",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PC4Rgs-4I6Bml1FTC-kl_bljImEfCow8&usp=drive_copy",
+      "dia": "4 de enero de 2027",
+      "enfoque": "Taeguk 8 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 1 Koryo - Precisión + Timing",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1F8o4BF5j1dkZdPwxREY4JodRuFLwwRMK&usp=drive_copy",
+      "dia": "4 de enero de 2027",
+      "enfoque": "Koryo — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Giro correcto keumgang - pies",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PDZu3MA51xQAzl-fSd4A9zXxIn7mxtH7&usp=drive_copy",
+      "dia": "4 de enero de 2027",
+      "enfoque": "Keumgang — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "4 de enero de 2027",
+      "enfoque": "Taebaek — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Codazo a Codazo - Derecha a izquierda",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1mYj95xtS6eb5yNzInIV_UyfseDhfygg7&usp=drive_copy",
+      "dia": "4 de enero de 2027",
+      "enfoque": "Pyeongwon — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 1 Koryo - Precisión + Timing",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1F8o4BF5j1dkZdPwxREY4JodRuFLwwRMK&usp=drive_copy",
+      "dia": "5 de enero de 2027",
+      "enfoque": "Koryo — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Giro correcto keumgang - pies",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PDZu3MA51xQAzl-fSd4A9zXxIn7mxtH7&usp=drive_copy",
+      "dia": "5 de enero de 2027",
+      "enfoque": "Keumgang — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "5 de enero de 2027",
+      "enfoque": "Taebaek — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Codazo a Codazo - Derecha a izquierda",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1mYj95xtS6eb5yNzInIV_UyfseDhfygg7&usp=drive_copy",
+      "dia": "5 de enero de 2027",
+      "enfoque": "Pyeongwon — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Transición doble montong makki - L1 a L2 T5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1nS4odRmRR7Da-q3oGTI1UOYhuqKpzCah&usp=drive_copy",
+      "dia": "5 de enero de 2027",
+      "enfoque": "Taeguk 5 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L2 a L3 de Taeguk 6 - T6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1qM7-pg_CPQ480Oqb3fKD-nb4noUaKEEy&usp=drive_copy",
+      "dia": "5 de enero de 2027",
+      "enfoque": "Taeguk 6 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "6 de enero de 2027",
+      "enfoque": "Taebaek — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Codazo a Codazo - Derecha a izquierda",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1mYj95xtS6eb5yNzInIV_UyfseDhfygg7&usp=drive_copy",
+      "dia": "6 de enero de 2027",
+      "enfoque": "Pyeongwon — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Transición doble montong makki - L1 a L2 T5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1nS4odRmRR7Da-q3oGTI1UOYhuqKpzCah&usp=drive_copy",
+      "dia": "6 de enero de 2027",
+      "enfoque": "Taeguk 5 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L2 a L3 de Taeguk 6 - T6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1qM7-pg_CPQ480Oqb3fKD-nb4noUaKEEy&usp=drive_copy",
+      "dia": "6 de enero de 2027",
+      "enfoque": "Taeguk 6 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Transicion L3 a 4 Taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1tGc0eDrUrA4wkyZap38r-Zt8V-PK-E-H&usp=drive_copy",
+      "dia": "6 de enero de 2027",
+      "enfoque": "Taeguk 7 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Transición Taeguk 8 - L1 a L2 T8",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PC4Rgs-4I6Bml1FTC-kl_bljImEfCow8&usp=drive_copy",
+      "dia": "6 de enero de 2027",
+      "enfoque": "Taeguk 8 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Transición doble montong makki - L1 a L2 T5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1nS4odRmRR7Da-q3oGTI1UOYhuqKpzCah&usp=drive_copy",
+      "dia": "7 de enero de 2027",
+      "enfoque": "Taeguk 5 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L2 a L3 de Taeguk 6 - T6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1qM7-pg_CPQ480Oqb3fKD-nb4noUaKEEy&usp=drive_copy",
+      "dia": "7 de enero de 2027",
+      "enfoque": "Taeguk 6 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Transicion L3 a 4 Taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1tGc0eDrUrA4wkyZap38r-Zt8V-PK-E-H&usp=drive_copy",
+      "dia": "7 de enero de 2027",
+      "enfoque": "Taeguk 7 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Transición Taeguk 8 - L1 a L2 T8",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PC4Rgs-4I6Bml1FTC-kl_bljImEfCow8&usp=drive_copy",
+      "dia": "7 de enero de 2027",
+      "enfoque": "Taeguk 8 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 1 Koryo - Precisión + Timing",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1F8o4BF5j1dkZdPwxREY4JodRuFLwwRMK&usp=drive_copy",
+      "dia": "7 de enero de 2027",
+      "enfoque": "Koryo — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Giro correcto keumgang - pies",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PDZu3MA51xQAzl-fSd4A9zXxIn7mxtH7&usp=drive_copy",
+      "dia": "7 de enero de 2027",
+      "enfoque": "Keumgang — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Transicion L3 a 4 Taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1tGc0eDrUrA4wkyZap38r-Zt8V-PK-E-H&usp=drive_copy",
+      "dia": "8 de enero de 2027",
+      "enfoque": "Taeguk 7 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Transición Taeguk 8 - L1 a L2 T8",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PC4Rgs-4I6Bml1FTC-kl_bljImEfCow8&usp=drive_copy",
+      "dia": "8 de enero de 2027",
+      "enfoque": "Taeguk 8 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 1 Koryo - Precisión + Timing",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1F8o4BF5j1dkZdPwxREY4JodRuFLwwRMK&usp=drive_copy",
+      "dia": "8 de enero de 2027",
+      "enfoque": "Koryo — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Giro correcto keumgang - pies",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PDZu3MA51xQAzl-fSd4A9zXxIn7mxtH7&usp=drive_copy",
+      "dia": "8 de enero de 2027",
+      "enfoque": "Keumgang — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "8 de enero de 2027",
+      "enfoque": "Taebaek — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Codazo a Codazo - Derecha a izquierda",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1mYj95xtS6eb5yNzInIV_UyfseDhfygg7&usp=drive_copy",
+      "dia": "8 de enero de 2027",
+      "enfoque": "Pyeongwon — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 1 Koryo - Precisión + Timing",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1F8o4BF5j1dkZdPwxREY4JodRuFLwwRMK&usp=drive_copy",
+      "dia": "9 de enero de 2027",
+      "enfoque": "Koryo — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Giro correcto keumgang - pies",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PDZu3MA51xQAzl-fSd4A9zXxIn7mxtH7&usp=drive_copy",
+      "dia": "9 de enero de 2027",
+      "enfoque": "Keumgang — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "9 de enero de 2027",
+      "enfoque": "Taebaek — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Codazo a Codazo - Derecha a izquierda",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1mYj95xtS6eb5yNzInIV_UyfseDhfygg7&usp=drive_copy",
+      "dia": "9 de enero de 2027",
+      "enfoque": "Pyeongwon — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Transición doble montong makki - L1 a L2 T5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1nS4odRmRR7Da-q3oGTI1UOYhuqKpzCah&usp=drive_copy",
+      "dia": "9 de enero de 2027",
+      "enfoque": "Taeguk 5 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L2 a L3 de Taeguk 6 - T6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1qM7-pg_CPQ480Oqb3fKD-nb4noUaKEEy&usp=drive_copy",
+      "dia": "9 de enero de 2027",
+      "enfoque": "Taeguk 6 — Giros y transiciones: cuide la continuidad de pies, eje y posiciones.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "11 de enero de 2027",
+      "enfoque": "Taebaek — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Santul hasta final",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1DZ9aNf69oaoCha-hDp-SOSmCSepG7e_R&usp=drive_copy",
+      "dia": "11 de enero de 2027",
+      "enfoque": "Pyeongwon — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Sonnal y codazo + timing - T5 L3",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1yFJM2dRU3-OJCETZq5i9iYkz72W2aOnT&usp=drive_copy",
+      "dia": "11 de enero de 2027",
+      "enfoque": "Taeguk 5 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Sonnal + golpe + ap y twit kubis - T6 L6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1IHopOX0RybZ4XY9mNx2qk8XkhK3N5gxk&usp=drive_copy",
+      "dia": "11 de enero de 2027",
+      "enfoque": "Taeguk 6 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Línea 1 Taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1T-Z7RUtNLaBebIKtihzZbgumhMoUlNCG&usp=drive_copy",
+      "dia": "11 de enero de 2027",
+      "enfoque": "Taeguk 7 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taeguk 8 - T8 L3",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1yNXOjP9b6Zgf7UC48anqyO0E5BcFQyXH&usp=drive_copy",
+      "dia": "11 de enero de 2027",
+      "enfoque": "Taeguk 8 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Sonnal y codazo + timing - T5 L3",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1yFJM2dRU3-OJCETZq5i9iYkz72W2aOnT&usp=drive_copy",
+      "dia": "12 de enero de 2027",
+      "enfoque": "Taeguk 5 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Sonnal + golpe + ap y twit kubis - T6 L6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1IHopOX0RybZ4XY9mNx2qk8XkhK3N5gxk&usp=drive_copy",
+      "dia": "12 de enero de 2027",
+      "enfoque": "Taeguk 6 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Línea 1 Taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1T-Z7RUtNLaBebIKtihzZbgumhMoUlNCG&usp=drive_copy",
+      "dia": "12 de enero de 2027",
+      "enfoque": "Taeguk 7 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taeguk 8 - T8 L3",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1yNXOjP9b6Zgf7UC48anqyO0E5BcFQyXH&usp=drive_copy",
+      "dia": "12 de enero de 2027",
+      "enfoque": "Taeguk 8 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo L4 - Golpes y defensas",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1UHV_mYsNFt3pZIiQKAWXIYWjGcpoguwP&usp=drive_copy",
+      "dia": "12 de enero de 2027",
+      "enfoque": "Koryo — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Keumgang - Teisho Chigi",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1bAA_R_Jmy-U_gzfgrSJxkUJ6A4sarNcu&usp=drive_copy",
+      "dia": "12 de enero de 2027",
+      "enfoque": "Keumgang — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Línea 1 Taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1T-Z7RUtNLaBebIKtihzZbgumhMoUlNCG&usp=drive_copy",
+      "dia": "13 de enero de 2027",
+      "enfoque": "Taeguk 7 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taeguk 8 - T8 L3",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1yNXOjP9b6Zgf7UC48anqyO0E5BcFQyXH&usp=drive_copy",
+      "dia": "13 de enero de 2027",
+      "enfoque": "Taeguk 8 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo L4 - Golpes y defensas",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1UHV_mYsNFt3pZIiQKAWXIYWjGcpoguwP&usp=drive_copy",
+      "dia": "13 de enero de 2027",
+      "enfoque": "Koryo — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Keumgang - Teisho Chigi",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1bAA_R_Jmy-U_gzfgrSJxkUJ6A4sarNcu&usp=drive_copy",
+      "dia": "13 de enero de 2027",
+      "enfoque": "Keumgang — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "13 de enero de 2027",
+      "enfoque": "Taebaek — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Santul hasta final",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1DZ9aNf69oaoCha-hDp-SOSmCSepG7e_R&usp=drive_copy",
+      "dia": "13 de enero de 2027",
+      "enfoque": "Pyeongwon — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo L4 - Golpes y defensas",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1UHV_mYsNFt3pZIiQKAWXIYWjGcpoguwP&usp=drive_copy",
+      "dia": "14 de enero de 2027",
+      "enfoque": "Koryo — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Keumgang - Teisho Chigi",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1bAA_R_Jmy-U_gzfgrSJxkUJ6A4sarNcu&usp=drive_copy",
+      "dia": "14 de enero de 2027",
+      "enfoque": "Keumgang — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "14 de enero de 2027",
+      "enfoque": "Taebaek — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Santul hasta final",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1DZ9aNf69oaoCha-hDp-SOSmCSepG7e_R&usp=drive_copy",
+      "dia": "14 de enero de 2027",
+      "enfoque": "Pyeongwon — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Sonnal y codazo + timing - T5 L3",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1yFJM2dRU3-OJCETZq5i9iYkz72W2aOnT&usp=drive_copy",
+      "dia": "14 de enero de 2027",
+      "enfoque": "Taeguk 5 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Sonnal + golpe + ap y twit kubis - T6 L6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1IHopOX0RybZ4XY9mNx2qk8XkhK3N5gxk&usp=drive_copy",
+      "dia": "14 de enero de 2027",
+      "enfoque": "Taeguk 6 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "15 de enero de 2027",
+      "enfoque": "Taebaek — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Santul hasta final",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1DZ9aNf69oaoCha-hDp-SOSmCSepG7e_R&usp=drive_copy",
+      "dia": "15 de enero de 2027",
+      "enfoque": "Pyeongwon — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Sonnal y codazo + timing - T5 L3",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1yFJM2dRU3-OJCETZq5i9iYkz72W2aOnT&usp=drive_copy",
+      "dia": "15 de enero de 2027",
+      "enfoque": "Taeguk 5 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Sonnal + golpe + ap y twit kubis - T6 L6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1IHopOX0RybZ4XY9mNx2qk8XkhK3N5gxk&usp=drive_copy",
+      "dia": "15 de enero de 2027",
+      "enfoque": "Taeguk 6 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Línea 1 Taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1T-Z7RUtNLaBebIKtihzZbgumhMoUlNCG&usp=drive_copy",
+      "dia": "15 de enero de 2027",
+      "enfoque": "Taeguk 7 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taeguk 8 - T8 L3",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1yNXOjP9b6Zgf7UC48anqyO0E5BcFQyXH&usp=drive_copy",
+      "dia": "15 de enero de 2027",
+      "enfoque": "Taeguk 8 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Sonnal y codazo + timing - T5 L3",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1yFJM2dRU3-OJCETZq5i9iYkz72W2aOnT&usp=drive_copy",
+      "dia": "16 de enero de 2027",
+      "enfoque": "Taeguk 5 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Sonnal + golpe + ap y twit kubis - T6 L6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1IHopOX0RybZ4XY9mNx2qk8XkhK3N5gxk&usp=drive_copy",
+      "dia": "16 de enero de 2027",
+      "enfoque": "Taeguk 6 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Línea 1 Taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1T-Z7RUtNLaBebIKtihzZbgumhMoUlNCG&usp=drive_copy",
+      "dia": "16 de enero de 2027",
+      "enfoque": "Taeguk 7 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taeguk 8 - T8 L3",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1yNXOjP9b6Zgf7UC48anqyO0E5BcFQyXH&usp=drive_copy",
+      "dia": "16 de enero de 2027",
+      "enfoque": "Taeguk 8 — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo L4 - Golpes y defensas",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1UHV_mYsNFt3pZIiQKAWXIYWjGcpoguwP&usp=drive_copy",
+      "dia": "16 de enero de 2027",
+      "enfoque": "Koryo — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Keumgang - Teisho Chigi",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1bAA_R_Jmy-U_gzfgrSJxkUJ6A4sarNcu&usp=drive_copy",
+      "dia": "16 de enero de 2027",
+      "enfoque": "Keumgang — Posiciones y manos: marque la preparación y termine cada defensa o golpe con claridad.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Línea 2 Taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1GRS7al4XuNufi7Xj_ZgsLqWQFyisjxDP&usp=drive_copy",
+      "dia": "18 de enero de 2027",
+      "enfoque": "Taeguk 7 — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L4 Taeguk 8 - T8 L4",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1GCH6JTNZhtumNmek2I0UWW9auQgA9w6w&usp=drive_copy",
+      "dia": "18 de enero de 2027",
+      "enfoque": "Taeguk 8 — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo L3 - Lado derecho",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=116eSAk3WUKVvXneFxAAyuyrG0mu7pwIi&usp=drive_copy",
+      "dia": "18 de enero de 2027",
+      "enfoque": "Koryo — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Giro Keumgang - Brazos",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1iWCms4SdYP5mseBqXgkdyZp_kD5dSar-&usp=drive_copy",
+      "dia": "18 de enero de 2027",
+      "enfoque": "Keumgang — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "18 de enero de 2027",
+      "enfoque": "Taebaek — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Codazo a Codazo - Derecha a izquierda",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1mYj95xtS6eb5yNzInIV_UyfseDhfygg7&usp=drive_copy",
+      "dia": "18 de enero de 2027",
+      "enfoque": "Pyeongwon — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo L3 - Lado derecho",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=116eSAk3WUKVvXneFxAAyuyrG0mu7pwIi&usp=drive_copy",
+      "dia": "19 de enero de 2027",
+      "enfoque": "Koryo — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Giro Keumgang - Brazos",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1iWCms4SdYP5mseBqXgkdyZp_kD5dSar-&usp=drive_copy",
+      "dia": "19 de enero de 2027",
+      "enfoque": "Keumgang — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "19 de enero de 2027",
+      "enfoque": "Taebaek — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Codazo a Codazo - Derecha a izquierda",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1mYj95xtS6eb5yNzInIV_UyfseDhfygg7&usp=drive_copy",
+      "dia": "19 de enero de 2027",
+      "enfoque": "Pyeongwon — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Correcto aterrizaje y prep golpe revés- L2 T5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1sYO2lMMZOuZF7-doTLcXFO7itTmlKVe1&usp=drive_copy",
+      "dia": "19 de enero de 2027",
+      "enfoque": "Taeguk 5 — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "5 seconds Taeguk 6 - T6 L4",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1h2DAwawrW8Ed-91RtFZ9vrlUW38YEVQd&usp=drive_copy",
+      "dia": "19 de enero de 2027",
+      "enfoque": "Taeguk 6 — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "20 de enero de 2027",
+      "enfoque": "Taebaek — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Codazo a Codazo - Derecha a izquierda",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1mYj95xtS6eb5yNzInIV_UyfseDhfygg7&usp=drive_copy",
+      "dia": "20 de enero de 2027",
+      "enfoque": "Pyeongwon — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Correcto aterrizaje y prep golpe revés- L2 T5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1sYO2lMMZOuZF7-doTLcXFO7itTmlKVe1&usp=drive_copy",
+      "dia": "20 de enero de 2027",
+      "enfoque": "Taeguk 5 — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "5 seconds Taeguk 6 - T6 L4",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1h2DAwawrW8Ed-91RtFZ9vrlUW38YEVQd&usp=drive_copy",
+      "dia": "20 de enero de 2027",
+      "enfoque": "Taeguk 6 — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Línea 2 Taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1GRS7al4XuNufi7Xj_ZgsLqWQFyisjxDP&usp=drive_copy",
+      "dia": "20 de enero de 2027",
+      "enfoque": "Taeguk 7 — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L4 Taeguk 8 - T8 L4",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1GCH6JTNZhtumNmek2I0UWW9auQgA9w6w&usp=drive_copy",
+      "dia": "20 de enero de 2027",
+      "enfoque": "Taeguk 8 — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Correcto aterrizaje y prep golpe revés- L2 T5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1sYO2lMMZOuZF7-doTLcXFO7itTmlKVe1&usp=drive_copy",
+      "dia": "21 de enero de 2027",
+      "enfoque": "Taeguk 5 — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "5 seconds Taeguk 6 - T6 L4",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1h2DAwawrW8Ed-91RtFZ9vrlUW38YEVQd&usp=drive_copy",
+      "dia": "21 de enero de 2027",
+      "enfoque": "Taeguk 6 — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Línea 2 Taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1GRS7al4XuNufi7Xj_ZgsLqWQFyisjxDP&usp=drive_copy",
+      "dia": "21 de enero de 2027",
+      "enfoque": "Taeguk 7 — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L4 Taeguk 8 - T8 L4",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1GCH6JTNZhtumNmek2I0UWW9auQgA9w6w&usp=drive_copy",
+      "dia": "21 de enero de 2027",
+      "enfoque": "Taeguk 8 — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo L3 - Lado derecho",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=116eSAk3WUKVvXneFxAAyuyrG0mu7pwIi&usp=drive_copy",
+      "dia": "21 de enero de 2027",
+      "enfoque": "Koryo — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Giro Keumgang - Brazos",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1iWCms4SdYP5mseBqXgkdyZp_kD5dSar-&usp=drive_copy",
+      "dia": "21 de enero de 2027",
+      "enfoque": "Keumgang — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Línea 2 Taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1GRS7al4XuNufi7Xj_ZgsLqWQFyisjxDP&usp=drive_copy",
+      "dia": "22 de enero de 2027",
+      "enfoque": "Taeguk 7 — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L4 Taeguk 8 - T8 L4",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1GCH6JTNZhtumNmek2I0UWW9auQgA9w6w&usp=drive_copy",
+      "dia": "22 de enero de 2027",
+      "enfoque": "Taeguk 8 — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo L3 - Lado derecho",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=116eSAk3WUKVvXneFxAAyuyrG0mu7pwIi&usp=drive_copy",
+      "dia": "22 de enero de 2027",
+      "enfoque": "Koryo — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Giro Keumgang - Brazos",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1iWCms4SdYP5mseBqXgkdyZp_kD5dSar-&usp=drive_copy",
+      "dia": "22 de enero de 2027",
+      "enfoque": "Keumgang — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "22 de enero de 2027",
+      "enfoque": "Taebaek — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Codazo a Codazo - Derecha a izquierda",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1mYj95xtS6eb5yNzInIV_UyfseDhfygg7&usp=drive_copy",
+      "dia": "22 de enero de 2027",
+      "enfoque": "Pyeongwon — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Koryo L3 - Lado derecho",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=116eSAk3WUKVvXneFxAAyuyrG0mu7pwIi&usp=drive_copy",
+      "dia": "23 de enero de 2027",
+      "enfoque": "Koryo — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Giro Keumgang - Brazos",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1iWCms4SdYP5mseBqXgkdyZp_kD5dSar-&usp=drive_copy",
+      "dia": "23 de enero de 2027",
+      "enfoque": "Keumgang — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "23 de enero de 2027",
+      "enfoque": "Taebaek — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Codazo a Codazo - Derecha a izquierda",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1mYj95xtS6eb5yNzInIV_UyfseDhfygg7&usp=drive_copy",
+      "dia": "23 de enero de 2027",
+      "enfoque": "Pyeongwon — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Correcto aterrizaje y prep golpe revés- L2 T5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1sYO2lMMZOuZF7-doTLcXFO7itTmlKVe1&usp=drive_copy",
+      "dia": "23 de enero de 2027",
+      "enfoque": "Taeguk 5 — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "5 seconds Taeguk 6 - T6 L4",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1h2DAwawrW8Ed-91RtFZ9vrlUW38YEVQd&usp=drive_copy",
+      "dia": "23 de enero de 2027",
+      "enfoque": "Taeguk 6 — Control y precisión: mantenga la alineación, el equilibrio y la estabilidad de las posturas.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "25 de enero de 2027",
+      "enfoque": "Taebaek — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Santul hasta final",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1DZ9aNf69oaoCha-hDp-SOSmCSepG7e_R&usp=drive_copy",
+      "dia": "25 de enero de 2027",
+      "enfoque": "Pyeongwon — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Are + montong + Ap - T5 L4",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1FwqSElEVd8CZ6QQNKTFSjow2yYjUgwxG&usp=drive_copy",
+      "dia": "25 de enero de 2027",
+      "enfoque": "Taeguk 5 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Defensa a la cara Taeguk 6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1t7jfM7QOba7tFmJ6kfcXNYonl-pyJJrv&usp=drive_copy",
+      "dia": "25 de enero de 2027",
+      "enfoque": "Taeguk 6 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 5 taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=13WNzHHj7NHueKdgebU79zpNh8rNS56DA&usp=drive_copy",
+      "dia": "25 de enero de 2027",
+      "enfoque": "Taeguk 7 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L5 Taeguk 8 - T8 L5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PHIh6QX46sIzk5XbVo1wWB10hm1CUS4p&usp=drive_copy",
+      "dia": "25 de enero de 2027",
+      "enfoque": "Taeguk 8 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Are + montong + Ap - T5 L4",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1FwqSElEVd8CZ6QQNKTFSjow2yYjUgwxG&usp=drive_copy",
+      "dia": "26 de enero de 2027",
+      "enfoque": "Taeguk 5 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Defensa a la cara Taeguk 6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1t7jfM7QOba7tFmJ6kfcXNYonl-pyJJrv&usp=drive_copy",
+      "dia": "26 de enero de 2027",
+      "enfoque": "Taeguk 6 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 5 taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=13WNzHHj7NHueKdgebU79zpNh8rNS56DA&usp=drive_copy",
+      "dia": "26 de enero de 2027",
+      "enfoque": "Taeguk 7 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L5 Taeguk 8 - T8 L5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PHIh6QX46sIzk5XbVo1wWB10hm1CUS4p&usp=drive_copy",
+      "dia": "26 de enero de 2027",
+      "enfoque": "Taeguk 8 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 2 Koryo - 2.1 ap chagui + golpes",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1D2ScTJYlw1cCZw5SfoXn5QlF0LiSjOpv&usp=drive_copy",
+      "dia": "26 de enero de 2027",
+      "enfoque": "Koryo — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Keumgang - An Palmok Momtong Hecho Makki",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1qxsvhqlQDfLzTEeHxlbDHwAnijHjAWA1&usp=drive_copy",
+      "dia": "26 de enero de 2027",
+      "enfoque": "Keumgang — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 5 taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=13WNzHHj7NHueKdgebU79zpNh8rNS56DA&usp=drive_copy",
+      "dia": "27 de enero de 2027",
+      "enfoque": "Taeguk 7 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L5 Taeguk 8 - T8 L5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PHIh6QX46sIzk5XbVo1wWB10hm1CUS4p&usp=drive_copy",
+      "dia": "27 de enero de 2027",
+      "enfoque": "Taeguk 8 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 2 Koryo - 2.1 ap chagui + golpes",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1D2ScTJYlw1cCZw5SfoXn5QlF0LiSjOpv&usp=drive_copy",
+      "dia": "27 de enero de 2027",
+      "enfoque": "Koryo — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Keumgang - An Palmok Momtong Hecho Makki",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1qxsvhqlQDfLzTEeHxlbDHwAnijHjAWA1&usp=drive_copy",
+      "dia": "27 de enero de 2027",
+      "enfoque": "Keumgang — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "27 de enero de 2027",
+      "enfoque": "Taebaek — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Santul hasta final",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1DZ9aNf69oaoCha-hDp-SOSmCSepG7e_R&usp=drive_copy",
+      "dia": "27 de enero de 2027",
+      "enfoque": "Pyeongwon — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 2 Koryo - 2.1 ap chagui + golpes",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1D2ScTJYlw1cCZw5SfoXn5QlF0LiSjOpv&usp=drive_copy",
+      "dia": "28 de enero de 2027",
+      "enfoque": "Koryo — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Keumgang - An Palmok Momtong Hecho Makki",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1qxsvhqlQDfLzTEeHxlbDHwAnijHjAWA1&usp=drive_copy",
+      "dia": "28 de enero de 2027",
+      "enfoque": "Keumgang — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "28 de enero de 2027",
+      "enfoque": "Taebaek — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Santul hasta final",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1DZ9aNf69oaoCha-hDp-SOSmCSepG7e_R&usp=drive_copy",
+      "dia": "28 de enero de 2027",
+      "enfoque": "Pyeongwon — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Are + montong + Ap - T5 L4",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1FwqSElEVd8CZ6QQNKTFSjow2yYjUgwxG&usp=drive_copy",
+      "dia": "28 de enero de 2027",
+      "enfoque": "Taeguk 5 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Defensa a la cara Taeguk 6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1t7jfM7QOba7tFmJ6kfcXNYonl-pyJJrv&usp=drive_copy",
+      "dia": "28 de enero de 2027",
+      "enfoque": "Taeguk 6 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L3 Taebaek - Correcta ejecución por movimiento",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1ZO57uNvwp0oYS6BpWSIonc54PDorpFiK&usp=drive_copy",
+      "dia": "29 de enero de 2027",
+      "enfoque": "Taebaek — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Pyonwong - Santul hasta final",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1DZ9aNf69oaoCha-hDp-SOSmCSepG7e_R&usp=drive_copy",
+      "dia": "29 de enero de 2027",
+      "enfoque": "Pyeongwon — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Are + montong + Ap - T5 L4",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1FwqSElEVd8CZ6QQNKTFSjow2yYjUgwxG&usp=drive_copy",
+      "dia": "29 de enero de 2027",
+      "enfoque": "Taeguk 5 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Defensa a la cara Taeguk 6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1t7jfM7QOba7tFmJ6kfcXNYonl-pyJJrv&usp=drive_copy",
+      "dia": "29 de enero de 2027",
+      "enfoque": "Taeguk 6 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 5 taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=13WNzHHj7NHueKdgebU79zpNh8rNS56DA&usp=drive_copy",
+      "dia": "29 de enero de 2027",
+      "enfoque": "Taeguk 7 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L5 Taeguk 8 - T8 L5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PHIh6QX46sIzk5XbVo1wWB10hm1CUS4p&usp=drive_copy",
+      "dia": "29 de enero de 2027",
+      "enfoque": "Taeguk 8 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Are + montong + Ap - T5 L4",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1FwqSElEVd8CZ6QQNKTFSjow2yYjUgwxG&usp=drive_copy",
+      "dia": "30 de enero de 2027",
+      "enfoque": "Taeguk 5 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Defensa a la cara Taeguk 6",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1t7jfM7QOba7tFmJ6kfcXNYonl-pyJJrv&usp=drive_copy",
+      "dia": "30 de enero de 2027",
+      "enfoque": "Taeguk 6 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 5 taeguk 7",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=13WNzHHj7NHueKdgebU79zpNh8rNS56DA&usp=drive_copy",
+      "dia": "30 de enero de 2027",
+      "enfoque": "Taeguk 7 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "L5 Taeguk 8 - T8 L5",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1PHIh6QX46sIzk5XbVo1wWB10hm1CUS4p&usp=drive_copy",
+      "dia": "30 de enero de 2027",
+      "enfoque": "Taeguk 8 — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Linea 2 Koryo - 2.1 ap chagui + golpes",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1D2ScTJYlw1cCZw5SfoXn5QlF0LiSjOpv&usp=drive_copy",
+      "dia": "30 de enero de 2027",
+      "enfoque": "Koryo — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    },
+    {
+      "titulo": "Keumgang - An Palmok Momtong Hecho Makki",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1qxsvhqlQDfLzTEeHxlbDHwAnijHjAWA1&usp=drive_copy",
+      "dia": "30 de enero de 2027",
+      "enfoque": "Keumgang — Fuerza y timing: marque cada movimiento con intención, sin perder la técnica.",
+      "reps": "5 minutos / 1 serie"
+    }
+  ],
+  "apuntes": [
+    "Cuide que cada posición termine con estabilidad y alineación antes de continuar a la siguiente.",
+    "Marque la preparación y trayectoria de las manos para que cada defensa y golpe se distinga con claridad.",
+    "En las transiciones controle pies, cadera y eje corporal; procure mantener el nivel del cuerpo al avanzar.",
+    "En el pateo, eleve la rodilla hacia la cámara, controle el pie de apoyo y evite inclinar el torso hacia delante.",
+    "Trabaje la fuerza y potencia sin perder precisión, equilibrio ni control al terminar el movimiento."
+  ],
+  "notasFinales": [
+    "Realice cada serie de flexibilidad e isométricos completa, siguiendo las indicaciones del video.",
+    "En pateo realice 10 repeticiones por pierna y 2 series por ejercicio. En poomsae dedique 5 minutos a cada ejercicio."
+  ]
+}
