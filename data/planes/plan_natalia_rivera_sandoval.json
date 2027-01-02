@@ -1,131 +1,251 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2027-01-02",
   "nivel": "Dragones Forjando Bases 2",
-  "ciclo": "Martes 8 al martes 15 de diciembre de 2026",
+  "ciclo": "Lunes 4 al lunes 18 de enero de 2027",
   "enfoque_corto": "Poomsae, pateo y posturas",
   "enfoque": "Mejorar poomsae, pateo y posturas, priorizando Taeguk 8 y Koryo, la extensión consciente de la pierna de apoyo, el control de Yop Chagui y la dirección de los aterrizajes.",
-  "chanonaflexDias": "Lunes a sábado",
+  "chanonaflexDias": "Lunes, martes, miércoles, jueves, viernes, sábado",
   "chanonaflex": [
     {
       "titulo": "Pre-Chanonaflex - Estiramiento inicial",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1mV7dkockaExAief_qW7RsMUuouwfMKM7/view?usp=sharing",
-      "dia": "Lunes a sábado",
       "enfoque": "Prepara el cuerpo antes de entrenar.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-18"
+      ],
+      "dia": "Lunes, martes, miércoles, jueves, viernes, sábado"
     },
     {
       "titulo": "Chanonaflex Desde Propuesta - Nivel 3",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/16UN5_qf8r8Vr5SVuWnuU5KaNibrzFcDQ/view?usp=sharing",
-      "dia": "Lunes a sábado",
       "enfoque": "Trabaja la flexibilidad de forma controlada.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-18"
+      ],
+      "dia": "Lunes, martes, miércoles, jueves, viernes, sábado"
     }
   ],
-  "isometricoDias": "Lunes, martes, jueves y viernes",
+  "isometricoDias": "Lunes, martes, jueves, viernes",
   "isometrico": [
     {
       "titulo": "Isométrico activo - Ap Chagui - Nivel 2",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1SWtdQOVyBEX7GTYPjPSqKz-kUiruQv6w/view?usp=sharing",
-      "dia": "Lunes y jueves",
       "enfoque": "Mantenga la postura con control.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-07",
+        "2027-01-11",
+        "2027-01-14",
+        "2027-01-18"
+      ],
+      "dia": "Lunes, jueves"
     },
     {
       "titulo": "Isométrico Activo - Yop Chagui - Nivel 2",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1CmRB-nx4GeoPqFrpaAbClkx71BL3Yxjw/view?usp=sharing",
-      "dia": "Martes y viernes",
       "enfoque": "Controle el apoyo y la postura.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-05",
+        "2027-01-08",
+        "2027-01-12",
+        "2027-01-15"
+      ],
+      "dia": "Martes, viernes"
     }
   ],
-  "pateoDias": "Lunes a sábado",
+  "pateoDias": "Lunes, martes, miércoles, jueves, viernes, sábado",
   "pateoTecnico": [
     {
       "titulo": "Ap Chagui contra pared",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1CX6PkR9CrTaOvZxrZPKTyc1mPfcfJ4wp/view?usp=drive_link",
-      "dia": "Lunes y jueves",
       "enfoque": "Observe la pierna de apoyo y extienda la rodilla de forma consciente.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-07",
+        "2027-01-11",
+        "2027-01-14",
+        "2027-01-18"
+      ],
+      "dia": "Lunes, jueves"
     },
     {
       "titulo": "Ap Chagui 3 niveles",
       "tipo": "video",
       "url": "https://drive.google.com/open?id=1iUBOiNH65FT8PGaRTv8kT4gxDV2M6_Az&usp=drive_copy",
-      "dia": "Lunes y jueves",
       "enfoque": "Controle la pierna de apoyo y el regreso de la patada.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-07",
+        "2027-01-11",
+        "2027-01-14",
+        "2027-01-18"
+      ],
+      "dia": "Lunes, jueves"
     },
     {
       "titulo": "Koryo L1 hold yop + Pyonwong",
       "tipo": "video",
       "url": "https://drive.google.com/open?id=1EvUXdSs21NOAQR8OkD5ip6MeEApvUDDy&usp=drive_copy",
-      "dia": "Martes y viernes",
       "enfoque": "Prepare la rodilla hacia el pecho, gire el pie de apoyo desde el inicio y controle el regreso.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-05",
+        "2027-01-08",
+        "2027-01-12",
+        "2027-01-15"
+      ],
+      "dia": "Martes, viernes"
     },
     {
       "titulo": "Doble yop hold - landing L3 koryo",
       "tipo": "video",
       "url": "https://drive.google.com/open?id=1t70roD4P_sHZHdkCqufINYq2RJ3lNTNZ&usp=drive_copy",
-      "dia": "Martes y viernes",
       "enfoque": "Controle la trayectoria, la mirada y el aterrizaje sin lanzar el torso hacia delante.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-05",
+        "2027-01-08",
+        "2027-01-12",
+        "2027-01-15"
+      ],
+      "dia": "Martes, viernes"
     },
     {
       "titulo": "Elevacion de talones frente a pared",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1OvmO3nrmM--QtIvgsREzFGANsCzzbXin/view?usp=drive_link",
-      "dia": "Miércoles y sábado",
       "enfoque": "Trabaje las pantorrillas con control.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-06",
+        "2027-01-09",
+        "2027-01-13",
+        "2027-01-16"
+      ],
+      "dia": "Miércoles, sábado"
     }
   ],
-  "poomsaeDias": "Lunes a sábado",
+  "poomsaeDias": "Lunes, martes, miércoles, jueves, viernes, sábado",
   "poomsae": [
     {
       "titulo": "Taeguk 8 - Primer movimiento",
       "tipo": "video",
       "url": "https://drive.google.com/open?id=1DWX9g7vzlLsRQGNNi4RxxlA4Cz3_pHiJ&usp=drive_copy",
-      "dia": "Lunes y jueves",
       "enfoque": "Observe la dirección y la postura.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-07",
+        "2027-01-11",
+        "2027-01-14",
+        "2027-01-18"
+      ],
+      "dia": "Lunes, jueves"
     },
     {
       "titulo": "Transicion hacia ap kubi L2 T8 - Taeguk 8",
       "tipo": "video",
       "url": "https://drive.google.com/open?id=1jLw2HUDloOvSquTlVsgMwYOwJniQsLvW&usp=drive_copy",
-      "dia": "Lunes, miércoles, jueves y sábado",
       "enfoque": "Cuide la dirección y extienda conscientemente la pierna trasera.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-09",
+        "2027-01-11",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-16",
+        "2027-01-18"
+      ],
+      "dia": "Lunes, miércoles, jueves, sábado"
     },
     {
       "titulo": "Doble Ap Chagui + Aterrizaje - Taeguk 8",
       "tipo": "video",
       "url": "https://drive.google.com/open?id=1mAlHFT6A4qise0_70UKO8UNcf_oJhjge&usp=drive_copy",
-      "dia": "Lunes, miércoles, jueves y sábado",
       "enfoque": "Use la línea del tatami como referencia para el salto y el aterrizaje.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-09",
+        "2027-01-11",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-16",
+        "2027-01-18"
+      ],
+      "dia": "Lunes, miércoles, jueves, sábado"
     },
     {
       "titulo": "Linea 1 Koryo - Precisión + Timing",
       "tipo": "video",
       "url": "https://drive.google.com/open?id=1F8o4BF5j1dkZdPwxREY4JodRuFLwwRMK&usp=drive_copy",
-      "dia": "Martes y viernes",
       "enfoque": "Priorice el giro del pie de apoyo y el control de la postura.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-05",
+        "2027-01-08",
+        "2027-01-12",
+        "2027-01-15"
+      ],
+      "dia": "Martes, viernes"
     },
     {
       "titulo": "Linea 2 Koryo - 2.1 ap chagui + golpes",
       "tipo": "video",
       "url": "https://drive.google.com/open?id=1D2ScTJYlw1cCZw5SfoXn5QlF0LiSjOpv&usp=drive_copy",
-      "dia": "Martes, miércoles, viernes y sábado",
       "enfoque": "Trabaje la pierna de apoyo y la dirección de los movimientos.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-15",
+        "2027-01-16"
+      ],
+      "dia": "Martes, miércoles, viernes, sábado"
     }
   ],
   "indicacionesExtras": [
@@ -144,5 +264,7 @@
   ],
   "notasFinales": [
     "Campeona, practique cada movimiento con paciencia y atención al control. Si lo necesita, disminuya la altura de la patada para cuidar la trayectoria y la postura."
-  ]
+  ],
+  "ciclo_inicio": "2027-01-04",
+  "ciclo_fin": "2027-01-18"
 }

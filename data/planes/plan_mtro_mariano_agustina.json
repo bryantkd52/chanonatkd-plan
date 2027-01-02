@@ -1,112 +1,331 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2027-01-02",
   "nivel": "Nivel Dragones",
-  "ciclo": "Jueves 17 al miércoles 30 de diciembre de 2026",
+  "ciclo": "Lunes 4 al lunes 18 de enero de 2027",
   "enfoque_corto": "Equilibrio y control al patear",
-  "enfoque": "Ciclo del 17 al 30 de diciembre: flexibilidad, fuerza isométrica y técnica de pateo.",
-  "chanonaflexDias": "Lunes a sábado",
+  "enfoque": "Ciclo del 4 al 18 de enero: flexibilidad, fuerza isométrica y técnica de pateo.",
+  "chanonaflexDias": "Lunes, martes, miércoles, jueves, viernes, sábado",
   "chanonaflex": [
     {
       "titulo": "Pre-Chanonaflex - Estiramiento inicial",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1mV7dkockaExAief_qW7RsMUuouwfMKM7/view?usp=sharing",
-      "dia": "Lunes a sábado",
       "enfoque": "Prepara el cuerpo antes del trabajo principal.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-18"
+      ],
+      "dia": "4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 18 de enero"
     },
     {
       "titulo": "Chanonaflex Desde Propuesta - Nivel 3",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/16UN5_qf8r8Vr5SVuWnuU5KaNibrzFcDQ/view?usp=sharing",
-      "dia": "Lunes a sábado",
       "enfoque": "Cuida la postura y el control durante el estiramiento.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-01-16",
+        "2027-01-18"
+      ],
+      "dia": "4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 18 de enero"
     }
   ],
-  "isometricoDias": "Lunes a sábado",
+  "isometricoDias": "Lunes, martes, miércoles, jueves, viernes, sábado",
   "isometrico": [
     {
       "titulo": "Glúteo y gancho - Isométrico activo - Intermedio",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1S4PWmc52Ot9k-IrXt38L-Spx0tjqj8Lr/view?usp=sharing",
-      "dia": "Lunes y viernes",
       "enfoque": "Trabaja el glúteo y el gancho con control. Usa una polaina de ¼ kg (250 g) en la pierna que trabaja.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-11",
+        "2027-01-18"
+      ],
+      "dia": "4, 11, 18 de enero"
     },
     {
       "titulo": "Isométrico Activo - Yop Chagui - Nivel 2",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1CmRB-nx4GeoPqFrpaAbClkx71BL3Yxjw/view?usp=sharing",
-      "dia": "Martes y jueves",
       "enfoque": "Cuida la cámara, la postura y la pierna de apoyo. Usa una polaina de ¼ kg (250 g) en la pierna que trabaja.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-05",
+        "2027-01-12"
+      ],
+      "dia": "5, 12 de enero"
     },
     {
       "titulo": "Isométrico activo - Ap Chagui - Nivel 2",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1SWtdQOVyBEX7GTYPjPSqKz-kUiruQv6w/view?usp=sharing",
-      "dia": "Miércoles y sábado",
       "enfoque": "Mantén la alineación y controla el regreso de la pierna.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-06",
+        "2027-01-13"
+      ],
+      "dia": "6, 13 de enero"
+    },
+    {
+      "titulo": "Isométrico Activo - Yop Chagui - Nivel 2",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1CmRB-nx4GeoPqFrpaAbClkx71BL3Yxjw/view?usp=sharing",
+      "enfoque": "Cuida la cámara, la postura y la pierna de apoyo. Usa una polaina de ¼ kg (250 g) en la pierna que trabaja.",
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-07",
+        "2027-01-14"
+      ],
+      "dia": "7, 14 de enero"
+    },
+    {
+      "titulo": "Glúteo y gancho - Isométrico activo - Intermedio",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1S4PWmc52Ot9k-IrXt38L-Spx0tjqj8Lr/view?usp=sharing",
+      "enfoque": "Trabaja el glúteo y el gancho con control. Usa una polaina de ¼ kg (250 g) en la pierna que trabaja.",
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-08",
+        "2027-01-15"
+      ],
+      "dia": "8, 15 de enero"
+    },
+    {
+      "titulo": "Isométrico activo - Ap Chagui - Nivel 2",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1SWtdQOVyBEX7GTYPjPSqKz-kUiruQv6w/view?usp=sharing",
+      "enfoque": "Mantén la alineación y controla el regreso de la pierna.",
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-09",
+        "2027-01-16"
+      ],
+      "dia": "9, 16 de enero"
     }
   ],
-  "pateoDias": "Lunes, martes, miércoles y jueves",
+  "pateoDias": "Lunes, martes, miércoles, jueves, viernes, sábado",
   "pateoTecnico": [
     {
       "titulo": "Elevacion de talones frente a pared",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1OvmO3nrmM--QtIvgsREzFGANsCzzbXin/view?usp=drive_link",
-      "dia": "Lunes y miércoles",
       "reps": "10 repeticiones / 2 series",
-      "enfoque": "Sube y baja con control."
+      "enfoque": "Sube y baja con control.",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-11",
+        "2027-01-18"
+      ],
+      "dia": "4, 11, 18 de enero"
     },
     {
       "titulo": "Ap Chagui contra pared",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1CX6PkR9CrTaOvZxrZPKTyc1mPfcfJ4wp/view?usp=drive_link",
-      "dia": "Lunes y miércoles",
       "reps": "6 repeticiones por pierna / 2 series",
-      "enfoque": "Mantén la postura y controla el regreso."
+      "enfoque": "Mantén la postura y controla el regreso.",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-11",
+        "2027-01-18"
+      ],
+      "dia": "4, 11, 18 de enero"
     },
     {
       "titulo": "Silla + Ap Chaguis 3 niveles",
       "tipo": "video",
       "url": "https://drive.google.com/open?id=1AS4bfSKwxw9duMZ6Rif4EaldzgSabrGS&usp=drive_copy",
-      "dia": "Lunes y miércoles",
       "reps": "5 repeticiones por pierna / 2 series",
-      "enfoque": "Cambia de altura sin perder el control."
-    },
-    {
-      "titulo": "Ejercicio 1 - Yop Chagui",
-      "tipo": "video",
-      "url": "https://drive.google.com/open?id=1IEhzAjlydHdjRSleXxWLABQfMTMsOMG1&usp=drive_copy",
-      "dia": "Martes y jueves",
-      "reps": "5 repeticiones por pierna / 2 series",
-      "enfoque": "Controla la postura y el apoyo."
-    },
-    {
-      "titulo": "Ejercicio 2 - Yop Chagui",
-      "tipo": "video",
-      "url": "https://drive.google.com/open?id=1QQtR5ObV1iiSqYx-GxFfOM1Lr1jnln70&usp=drive_copy",
-      "dia": "Martes y jueves",
-      "reps": "5 repeticiones por pierna / 2 series",
-      "enfoque": "Mantén el equilibrio durante cada repetición."
+      "enfoque": "Cambia de altura sin perder el control.",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-11",
+        "2027-01-18"
+      ],
+      "dia": "4, 11, 18 de enero"
     },
     {
       "titulo": "Linea 1 con Dwit Kubi y Yops - equilibrio",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1fJYy9dQuiqhoiE7-YEdVBsRj2JWHx72x/view?usp=sharing",
-      "dia": "Lunes, miércoles y viernes",
       "reps": "20 repeticiones / 1 serie",
-      "enfoque": "Trabaja el equilibrio con control."
+      "enfoque": "Trabaja el equilibrio con control.",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-11",
+        "2027-01-18"
+      ],
+      "dia": "4, 11, 18 de enero"
+    },
+    {
+      "titulo": "Ejercicio 1 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1IEhzAjlydHdjRSleXxWLABQfMTMsOMG1&usp=drive_copy",
+      "reps": "5 repeticiones por pierna / 2 series",
+      "enfoque": "Controla la postura y el apoyo.",
+      "fechas": [
+        "2027-01-05",
+        "2027-01-12"
+      ],
+      "dia": "5, 12 de enero"
+    },
+    {
+      "titulo": "Ejercicio 2 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1QQtR5ObV1iiSqYx-GxFfOM1Lr1jnln70&usp=drive_copy",
+      "reps": "5 repeticiones por pierna / 2 series",
+      "enfoque": "Mantén el equilibrio durante cada repetición.",
+      "fechas": [
+        "2027-01-05",
+        "2027-01-12"
+      ],
+      "dia": "5, 12 de enero"
     },
     {
       "titulo": "Elevacion y yop enfoque equilibrio - dominar en rodilla",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1XuYStik_ASR3-rt5EDvPOT2Y8A5PqTTB/view?usp=sharing",
-      "dia": "Martes, jueves y sábado",
       "reps": "10 minutos alternando ambos lados / 1 serie",
-      "enfoque": "Alterna ambos lados."
+      "enfoque": "Alterna ambos lados.",
+      "fechas": [
+        "2027-01-05",
+        "2027-01-12"
+      ],
+      "dia": "5, 12 de enero"
+    },
+    {
+      "titulo": "Elevacion de talones frente a pared",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1OvmO3nrmM--QtIvgsREzFGANsCzzbXin/view?usp=drive_link",
+      "reps": "10 repeticiones / 2 series",
+      "enfoque": "Sube y baja con control.",
+      "fechas": [
+        "2027-01-06",
+        "2027-01-13"
+      ],
+      "dia": "6, 13 de enero"
+    },
+    {
+      "titulo": "Ap Chagui Sentado",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1kgNL9L8yGHWr_vMbbCZYIelzlZvqIqzX/view?usp=drive_link",
+      "reps": "6 repeticiones por pierna / 2 series",
+      "enfoque": "Practica la técnica según las indicaciones del video.",
+      "fechas": [
+        "2027-01-06",
+        "2027-01-13"
+      ],
+      "dia": "6, 13 de enero"
+    },
+    {
+      "titulo": "Silla + Ap Chaguis 3 niveles",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1AS4bfSKwxw9duMZ6Rif4EaldzgSabrGS&usp=drive_copy",
+      "reps": "5 repeticiones por pierna / 2 series",
+      "enfoque": "Cambia de altura sin perder el control.",
+      "fechas": [
+        "2027-01-06",
+        "2027-01-13"
+      ],
+      "dia": "6, 13 de enero"
+    },
+    {
+      "titulo": "Linea 1 con Dwit Kubi y Yops - equilibrio",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1fJYy9dQuiqhoiE7-YEdVBsRj2JWHx72x/view?usp=sharing",
+      "reps": "20 repeticiones / 1 serie",
+      "enfoque": "Trabaja el equilibrio con control.",
+      "fechas": [
+        "2027-01-06",
+        "2027-01-13"
+      ],
+      "dia": "6, 13 de enero"
+    },
+    {
+      "titulo": "Ejercicio 1 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1IEhzAjlydHdjRSleXxWLABQfMTMsOMG1&usp=drive_copy",
+      "reps": "5 repeticiones por pierna / 2 series",
+      "enfoque": "Controla la postura y el apoyo.",
+      "fechas": [
+        "2027-01-07",
+        "2027-01-14"
+      ],
+      "dia": "7, 14 de enero"
+    },
+    {
+      "titulo": "Ejercicio 2 - Yop Chagui",
+      "tipo": "video",
+      "url": "https://drive.google.com/open?id=1QQtR5ObV1iiSqYx-GxFfOM1Lr1jnln70&usp=drive_copy",
+      "reps": "5 repeticiones por pierna / 2 series",
+      "enfoque": "Mantén el equilibrio durante cada repetición.",
+      "fechas": [
+        "2027-01-07",
+        "2027-01-14"
+      ],
+      "dia": "7, 14 de enero"
+    },
+    {
+      "titulo": "Elevacion y yop enfoque equilibrio - dominar en rodilla",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1XuYStik_ASR3-rt5EDvPOT2Y8A5PqTTB/view?usp=sharing",
+      "reps": "10 minutos alternando ambos lados / 1 serie",
+      "enfoque": "Alterna ambos lados.",
+      "fechas": [
+        "2027-01-07",
+        "2027-01-14"
+      ],
+      "dia": "7, 14 de enero"
+    },
+    {
+      "titulo": "Linea 1 con Dwit Kubi y Yops - equilibrio",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1fJYy9dQuiqhoiE7-YEdVBsRj2JWHx72x/view?usp=sharing",
+      "reps": "20 repeticiones / 1 serie",
+      "enfoque": "Trabaja el equilibrio con control.",
+      "fechas": [
+        "2027-01-08",
+        "2027-01-15"
+      ],
+      "dia": "8, 15 de enero"
+    },
+    {
+      "titulo": "Elevacion y yop enfoque equilibrio - dominar en rodilla",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1XuYStik_ASR3-rt5EDvPOT2Y8A5PqTTB/view?usp=sharing",
+      "reps": "10 minutos alternando ambos lados / 1 serie",
+      "enfoque": "Alterna ambos lados.",
+      "fechas": [
+        "2027-01-09",
+        "2027-01-16"
+      ],
+      "dia": "9, 16 de enero"
     }
   ],
   "poomsaeDias": "No asignado en este ciclo",
@@ -118,5 +337,7 @@
   "notasFinales": [
     "En este ciclo vamos a trabajar el equilibrio al cambiar de patada, la extensión del Ap Chagui y el control del Yop. Haz cada repetición con la postura que practicamos en clase. Si pierdes el equilibrio, baja el ritmo, recupera la postura y vuelve a intentarlo.",
     "¡Feliz entrenamiento! Seguimos dándole con todo."
-  ]
+  ],
+  "ciclo_inicio": "2027-01-04",
+  "ciclo_fin": "2027-01-18"
 }

@@ -21,11 +21,11 @@ const REQUIRED_PLAN_KEYS = [
   'pateoDias', 'pateoTecnico', 'poomsaeDias', 'poomsae',
   'apuntes', 'notasFinales'
 ];
-const OPTIONAL_PLAN_KEYS = ['extras', 'indicacionesExtras', 'clasesGrabadas', 'sistemaTabs'];
+const OPTIONAL_PLAN_KEYS = ['extras', 'indicacionesExtras', 'clasesGrabadas', 'sistemaTabs', 'ciclo_inicio', 'ciclo_fin'];
 const RESOURCE_SECTIONS = ['chanonaflex', 'isometrico', 'pateoTecnico', 'poomsae', 'extras', 'clasesGrabadas'];
 const TEXT_ARRAY_KEYS = ['apuntes', 'notasFinales', 'indicacionesExtras'];
 const RESOURCE_REQUIRED_KEYS = ['titulo', 'tipo', 'url'];
-const RESOURCE_OPTIONAL_KEYS = ['dia', 'enfoque', 'reps', 'tags', 'boton'];
+const RESOURCE_OPTIONAL_KEYS = ['dia', 'enfoque', 'reps', 'tags', 'boton', 'fechas'];
 const ALLOWED_TYPES = new Set(['video', 'audio', 'folder', 'info']);
 const SENSITIVE_PATTERNS = [
   { label: 'correo electrónico', regex: /[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}/i },
@@ -143,6 +143,35 @@ function validateResource(resource, section, index, mediaPolicy, errors) {
   const isAudio = registeredForUrl.some((item) => item.mediaType === 'audio');
   if ((resource.tipo === 'audio' || isAudio) && section !== 'poomsae') pushError(errors, location, 'los audios de timing solo pueden asignarse dentro de la sección poomsae.');
 }
+function validDateKey(value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const date = new Date(value + 'T00:00:00Z');
+  return !isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
+}
+function validateExplicitSchedule(plan, errors) {
+  const sections = ['chanonaflex', 'isometrico', 'pateoTecnico', 'poomsae'];
+  const explicit = plan.ciclo_inicio !== undefined || plan.ciclo_fin !== undefined;
+  if (!explicit) {
+    sections.forEach(section => (plan[section] || []).forEach((item, i) => {
+      if (item.fechas !== undefined) pushError(errors, '$.' + section + '[' + i + '].fechas', 'requiere límites del ciclo.');
+    }));
+    return;
+  }
+  if (!validDateKey(plan.ciclo_inicio) || !validDateKey(plan.ciclo_fin) || plan.ciclo_inicio > plan.ciclo_fin) {
+    pushError(errors, '$', 'límites del ciclo ISO inválidos.');
+    return;
+  }
+  sections.forEach(section => (Array.isArray(plan[section]) ? plan[section] : []).forEach((item, i) => {
+    const loc = '$.' + section + '[' + i + '].fechas';
+    if (!item || !Array.isArray(item.fechas)) {pushError(errors, loc, 'requiere fechas explícitas.');return;}
+    // Material complementario no programado: solamente cuando lo indica el profesor.
+    if (!item.fechas.length && item.dia !== 'Según indicación del Profesor Chanona') pushError(errors, loc, 'sin fechas asignadas.');
+    if (new Set(item.fechas).size !== item.fechas.length) pushError(errors, loc, 'fechas repetidas.');
+    item.fechas.forEach(date => {
+      if (!validDateKey(date) || date < plan.ciclo_inicio || date > plan.ciclo_fin) pushError(errors, loc, 'fecha fuera del ciclo o inválida: ' + date);
+    });
+  }));
+}
 function validatePrivacy(plan, errors) {
   walkStrings(plan, '$', (text, location) => SENSITIVE_PATTERNS.forEach(({ label, regex }) => { if (regex.test(text)) pushError(errors, location, `posible ${label} en un repositorio público; revisar o retirar antes de publicar.`); }));
 }
@@ -179,6 +208,7 @@ function main() {
       });
     }
   }
+  validateExplicitSchedule(plan, errors);
   validatePrivacy(plan, errors);
   console.log(`\nValidación ChanonaTKD: ${relativePlanPath}`);
   console.log(`Recursos autorizados activos: ${mediaPolicy.allowedResources.size}`);
