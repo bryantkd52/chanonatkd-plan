@@ -278,14 +278,33 @@ function renderPage(plan, alumno){
   setupTodayCheck();
 }
 
+// Los planes con fechas explícitas utilizan el calendario local del alumno.
+function planDateLocal(value){
+  if(typeof value!== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return null;
+  const [year,month,day]=value.split("-").map(Number);
+  const d=new Date(year,month-1,day);
+  return d.getFullYear()===year && d.getMonth()===month-1 && d.getDate()===day ? d : null;
+}
+function planDateKey(date){
+  return [date.getFullYear(),String(date.getMonth()+1).padStart(2,"0"),String(date.getDate()).padStart(2,"0")].join("-");
+}
+function explicitPlanBounds(plan){
+  if(plan.ciclo_inicio==null && plan.ciclo_fin==null) return null;
+  const first=planDateLocal(plan.ciclo_inicio),last=planDateLocal(plan.ciclo_fin);
+  if(!first || !last || first>last) throw new Error("Fechas de ciclo inválidas");
+  return {first,last};
+}
+
 function renderRafaDailyPlan(plan, alumno){
-  const first = alumnoId === "max_braiden" ? new Date(2026, 11, 30) : new Date(2026, 11, 16);
-  const last = alumnoId === "max_braiden" ? new Date(2027, 0, 30) : new Date(2027, 0, 2);
+  const explicit = explicitPlanBounds(plan);
+  const first = explicit ? explicit.first : alumnoId === "max_braiden" ? new Date(2026, 11, 30) : new Date(2026, 11, 16);
+  const last = explicit ? explicit.last : alumnoId === "max_braiden" ? new Date(2027, 0, 30) : new Date(2027, 0, 2);
   let selected = new Date(); selected.setHours(0,0,0,0);
   const format = d => new Intl.DateTimeFormat('es-MX',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(d);
   const names = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
   const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const isScheduled = (item, day) => {
+    if(explicit) return Array.isArray(item.fechas) && item.fechas.includes(planDateKey(selected));
     const label = norm(item.dia || item.dias), target = norm(day);
     if(alumnoId === "max_braiden"){
       const exactMax=label.match(/\b(\d{1,2})\s+de\s+(diciembre|enero)\s+de\s+(\d{4})\b/);
@@ -321,6 +340,7 @@ function renderRafaDailyPlan(plan, alumno){
     const hero=document.querySelector(".heroGrid"); if(hero){ hero.hidden=holiday; hero.style.display=holiday?"none":""; }
     const reminder=document.getElementById("scarlet-pelvis-reminder"); if(reminder){reminder.hidden=holiday;reminder.style.display=holiday?"none":"";}
     if(holiday){panel.innerHTML=`<div class="section"><div class="sectionBody">${safeHtml(holidayText(selected))}</div></div>`;return;}
+    if(explicit && selected < first && selected.getDay() === 0){ panel.innerHTML = '<div class="section"><div class="sectionBody">Hoy no hay entrenamiento asignado. El nuevo ciclo comienza el ' + safeHtml(format(first)) + '.</div></div>'; return; }
     if(selected < first || selected > last){
       panel.innerHTML = '<div class="section"><div class="sectionBody">Esta fecha está fuera del ciclo. Usa las flechas para consultar las fechas del plan.</div></div>'; return;
     }
@@ -329,14 +349,14 @@ function renderRafaDailyPlan(plan, alumno){
     const daily = (items, fallback) => (items || []).filter(item => isScheduled(item.dia ? item : {...item, dia:fallback},day));
     const flex = daily(plan.chanonaflex,plan.chanonaflexDias), iso = daily(plan.isometrico,plan.isometricoDias), kicks = daily(plan.pateoTecnico,plan.pateoDias);
     const poomsae = (plan.poomsae||[]).filter(item => {
-      if(alumnoId === "max_braiden") return isScheduled(item, day);
+      if(explicit || alumnoId === "max_braiden") return isScheduled(item, day);
       const match = norm(item.dia).match(/\b(\d{1,2})\s+(?:de\s+)?(?:diciembre|decembre)\b/);
       return match && Number(match[1]) === selected.getDate();
     });
     panel.innerHTML = [
       flex.length && section('rafa-flex','ChanonaFlex','Flexibilidad',renderList(flex,'',plan.chanonaflexDias,true)),
       iso.length && section('rafa-iso','Isométrico activo','Fuerza y control',renderList(iso,'',plan.isometricoDias,true,alumnoId !== 'rafa_hernandez')),
-      kicks.length ? section('rafa-pateo','Pateo técnico','Control y precisión',renderList(kicks,'',plan.pateoDias,true,true)) : (alumnoId === 'brisa_michelle' && plan.pateoDias ? section('rafa-pateo','Pateo técnico','',`<p>${safeHtml(plan.pateoDias)}</p>`) : ''),
+      kicks.length ? section('rafa-pateo','Pateo técnico','Control y precisión',renderList(kicks,'',plan.pateoDias,true,true)) : (alumnoId === 'brisa_michelle' && plan.pateoDias && (!explicit || !poomsae.length || flex.length || iso.length) ? section('rafa-pateo','Pateo técnico','',`<p>${safeHtml(plan.pateoDias)}</p>`) : ''),
       poomsae.length && section('rafa-poomsae','Poomsae','Trabajo del día',renderList(poomsae,'',plan.poomsaeDias,true,true))
     ].filter(Boolean).join('') || '<div class="section"><div class="sectionBody">No hay trabajo asignado para este día.</div></div>';
   }
@@ -613,7 +633,7 @@ function formatDate(date){ return new Intl.DateTimeFormat("es-MX",{day:"numeric"
 function capitalize(text){ return text.charAt(0).toUpperCase()+text.slice(1); }
 
 function planWithDisplayCycle(plan, id){
-  if(id === "chanonatkd_system" || id === "max_braiden") return plan;
+  if(id === "chanonatkd_system" || id === "max_braiden" || explicitPlanBounds(plan)) return plan;
   const cycleLabel = id === "nancy_vermilus" ? "Du mercredi 16 décembre 2026 au samedi 2 janvier 2027" :
     id === "anna_georgia" ? "Wednesday, December 16, 2026 to Saturday, January 2, 2027" :
     "Miércoles 16 de diciembre de 2026 al sábado 2 de enero de 2027";
