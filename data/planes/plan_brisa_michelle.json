@@ -1,205 +1,232 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2027-01-02",
   "nivel": "Nivel Dragones",
-  "ciclo": "Jueves 17 al miércoles 30 de diciembre de 2026",
+  "ciclo": "Lunes 4 al lunes 18 de enero de 2027",
   "enfoque_corto": "Taeguk 4 y flexibilidad",
-  "enfoque": "Trabajaremos la flexibilidad y las líneas 1 y 2 de Taeguk 4.",
-  "chanonaflexDias": "Lunes a sábado",
+  "enfoque": "Trabajaremos la flexibilidad y las líneas 1 y 2 de Taeguk 4. Del 13 al 15 de enero: exclusivamente poomsae.",
+  "chanonaflexDias": "Lunes, martes, miércoles, jueves, viernes, sábado",
   "chanonaflex": [
     {
       "titulo": "Pre-Chanonaflex - Estiramiento inicial",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1mV7dkockaExAief_qW7RsMUuouwfMKM7/view?usp=sharing",
-      "dia": "Lunes a sábado",
       "enfoque": "Prepara el cuerpo antes del trabajo principal.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-16",
+        "2027-01-18"
+      ],
+      "dia": "4, 5, 6, 7, 8, 9, 11, 12, 16, 18 de enero"
     },
     {
       "titulo": "Circuito Chanonaflex - Básico",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1jnSjVKx7mPFKco3HttgzmQUQgAsMm9Kt/view?usp=sharing",
-      "dia": "Lunes a sábado",
       "enfoque": "Trabaja la flexibilidad de forma controlada.",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-16",
+        "2027-01-18"
+      ],
+      "dia": "4, 5, 6, 7, 8, 9, 11, 12, 16, 18 de enero"
     }
   ],
-  "isometricoDias": "Lunes y jueves",
+  "isometricoDias": "Lunes, jueves",
   "isometrico": [
     {
       "titulo": "Isométrico Activo - Yop Chagui - Nivel 1",
       "tipo": "video",
       "url": "https://drive.google.com/file/d/1ptuIEmfskjKeBhYfvW4JZVvW5hIIdCbx/view?usp=sharing",
-      "dia": "Lunes y jueves",
-      "reps": "Según indicación del video"
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-11",
+        "2027-01-18"
+      ],
+      "dia": "4, 11, 18 de enero"
+    },
+    {
+      "titulo": "Isométrico Activo - Yop Chagui - Nivel 1",
+      "tipo": "video",
+      "url": "https://drive.google.com/file/d/1ptuIEmfskjKeBhYfvW4JZVvW5hIIdCbx/view?usp=sharing",
+      "reps": "Según indicación del video",
+      "fechas": [
+        "2027-01-07"
+      ],
+      "dia": "7 de enero"
     }
   ],
   "pateoDias": "Primero recuperaremos el tobillo.",
   "pateoTecnico": [],
-  "poomsaeDias": "Lunes a sábado, excepto festivos",
+  "poomsaeDias": "Lunes, martes, miércoles, jueves, viernes, sábado",
   "poomsae": [
     {
       "titulo": "Linea 1 de Taeguk 4",
       "tipo": "audio",
       "url": "https://drive.google.com/file/d/1bsYb3xTwREsd2YgQhfgNaKlBigu8eayr/view?usp=drive_link",
-      "dia": "Jueves 17 de diciembre",
       "enfoque": "Practica la línea 1 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
+      "reps": "10 minutos / 1 serie",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-11",
+        "2027-01-18"
+      ],
+      "dia": "4, 11, 18 de enero"
     },
     {
       "titulo": "Linea 2 de Taeguk 4",
       "tipo": "audio",
       "url": "https://drive.google.com/open?id=1UCEynIyojh6rMVSsyJuIJmJft72g89WB&usp=drive_copy",
-      "dia": "Jueves 17 de diciembre",
       "enfoque": "Practica la línea 2 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
+      "reps": "10 minutos / 1 serie",
+      "fechas": [
+        "2027-01-04",
+        "2027-01-11",
+        "2027-01-18"
+      ],
+      "dia": "4, 11, 18 de enero"
     },
     {
       "titulo": "Linea 1 de Taeguk 4",
       "tipo": "audio",
       "url": "https://drive.google.com/file/d/1bsYb3xTwREsd2YgQhfgNaKlBigu8eayr/view?usp=drive_link",
-      "dia": "Viernes 18 de diciembre",
       "enfoque": "Practica la línea 1 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
+      "reps": "10 minutos / 1 serie",
+      "fechas": [
+        "2027-01-05",
+        "2027-01-12"
+      ],
+      "dia": "5, 12 de enero"
     },
     {
       "titulo": "Linea 2 de Taeguk 4",
       "tipo": "audio",
       "url": "https://drive.google.com/open?id=1UCEynIyojh6rMVSsyJuIJmJft72g89WB&usp=drive_copy",
-      "dia": "Viernes 18 de diciembre",
       "enfoque": "Practica la línea 2 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
+      "reps": "10 minutos / 1 serie",
+      "fechas": [
+        "2027-01-05",
+        "2027-01-12"
+      ],
+      "dia": "5, 12 de enero"
     },
     {
       "titulo": "Linea 1 de Taeguk 4",
       "tipo": "audio",
       "url": "https://drive.google.com/file/d/1bsYb3xTwREsd2YgQhfgNaKlBigu8eayr/view?usp=drive_link",
-      "dia": "Sábado 19 de diciembre",
       "enfoque": "Practica la línea 1 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
+      "reps": "10 minutos / 1 serie",
+      "fechas": [
+        "2027-01-06",
+        "2027-01-13"
+      ],
+      "dia": "6, 13 de enero"
     },
     {
       "titulo": "Linea 2 de Taeguk 4",
       "tipo": "audio",
       "url": "https://drive.google.com/open?id=1UCEynIyojh6rMVSsyJuIJmJft72g89WB&usp=drive_copy",
-      "dia": "Sábado 19 de diciembre",
       "enfoque": "Practica la línea 2 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
+      "reps": "10 minutos / 1 serie",
+      "fechas": [
+        "2027-01-06",
+        "2027-01-13"
+      ],
+      "dia": "6, 13 de enero"
     },
     {
       "titulo": "Linea 1 de Taeguk 4",
       "tipo": "audio",
       "url": "https://drive.google.com/file/d/1bsYb3xTwREsd2YgQhfgNaKlBigu8eayr/view?usp=drive_link",
-      "dia": "Lunes 21 de diciembre",
       "enfoque": "Practica la línea 1 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
+      "reps": "10 minutos / 1 serie",
+      "fechas": [
+        "2027-01-07",
+        "2027-01-14"
+      ],
+      "dia": "7, 14 de enero"
     },
     {
       "titulo": "Linea 2 de Taeguk 4",
       "tipo": "audio",
       "url": "https://drive.google.com/open?id=1UCEynIyojh6rMVSsyJuIJmJft72g89WB&usp=drive_copy",
-      "dia": "Lunes 21 de diciembre",
       "enfoque": "Practica la línea 2 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
+      "reps": "10 minutos / 1 serie",
+      "fechas": [
+        "2027-01-07",
+        "2027-01-14"
+      ],
+      "dia": "7, 14 de enero"
     },
     {
       "titulo": "Linea 1 de Taeguk 4",
       "tipo": "audio",
       "url": "https://drive.google.com/file/d/1bsYb3xTwREsd2YgQhfgNaKlBigu8eayr/view?usp=drive_link",
-      "dia": "Martes 22 de diciembre",
       "enfoque": "Practica la línea 1 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
+      "reps": "10 minutos / 1 serie",
+      "fechas": [
+        "2027-01-08",
+        "2027-01-15"
+      ],
+      "dia": "8, 15 de enero"
     },
     {
       "titulo": "Linea 2 de Taeguk 4",
       "tipo": "audio",
       "url": "https://drive.google.com/open?id=1UCEynIyojh6rMVSsyJuIJmJft72g89WB&usp=drive_copy",
-      "dia": "Martes 22 de diciembre",
       "enfoque": "Practica la línea 2 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
+      "reps": "10 minutos / 1 serie",
+      "fechas": [
+        "2027-01-08",
+        "2027-01-15"
+      ],
+      "dia": "8, 15 de enero"
     },
     {
       "titulo": "Linea 1 de Taeguk 4",
       "tipo": "audio",
       "url": "https://drive.google.com/file/d/1bsYb3xTwREsd2YgQhfgNaKlBigu8eayr/view?usp=drive_link",
-      "dia": "Miércoles 23 de diciembre",
       "enfoque": "Practica la línea 1 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
+      "reps": "10 minutos / 1 serie",
+      "fechas": [
+        "2027-01-09",
+        "2027-01-16"
+      ],
+      "dia": "9, 16 de enero"
     },
     {
       "titulo": "Linea 2 de Taeguk 4",
       "tipo": "audio",
       "url": "https://drive.google.com/open?id=1UCEynIyojh6rMVSsyJuIJmJft72g89WB&usp=drive_copy",
-      "dia": "Miércoles 23 de diciembre",
       "enfoque": "Practica la línea 2 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
-    },
-    {
-      "titulo": "Linea 1 de Taeguk 4",
-      "tipo": "audio",
-      "url": "https://drive.google.com/file/d/1bsYb3xTwREsd2YgQhfgNaKlBigu8eayr/view?usp=drive_link",
-      "dia": "Sábado 26 de diciembre",
-      "enfoque": "Practica la línea 1 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
-    },
-    {
-      "titulo": "Linea 2 de Taeguk 4",
-      "tipo": "audio",
-      "url": "https://drive.google.com/open?id=1UCEynIyojh6rMVSsyJuIJmJft72g89WB&usp=drive_copy",
-      "dia": "Sábado 26 de diciembre",
-      "enfoque": "Practica la línea 2 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
-    },
-    {
-      "titulo": "Linea 1 de Taeguk 4",
-      "tipo": "audio",
-      "url": "https://drive.google.com/file/d/1bsYb3xTwREsd2YgQhfgNaKlBigu8eayr/view?usp=drive_link",
-      "dia": "Lunes 28 de diciembre",
-      "enfoque": "Practica la línea 1 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
-    },
-    {
-      "titulo": "Linea 2 de Taeguk 4",
-      "tipo": "audio",
-      "url": "https://drive.google.com/open?id=1UCEynIyojh6rMVSsyJuIJmJft72g89WB&usp=drive_copy",
-      "dia": "Lunes 28 de diciembre",
-      "enfoque": "Practica la línea 2 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
-    },
-    {
-      "titulo": "Linea 1 de Taeguk 4",
-      "tipo": "audio",
-      "url": "https://drive.google.com/file/d/1bsYb3xTwREsd2YgQhfgNaKlBigu8eayr/view?usp=drive_link",
-      "dia": "Martes 29 de diciembre",
-      "enfoque": "Practica la línea 1 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
-    },
-    {
-      "titulo": "Linea 2 de Taeguk 4",
-      "tipo": "audio",
-      "url": "https://drive.google.com/open?id=1UCEynIyojh6rMVSsyJuIJmJft72g89WB&usp=drive_copy",
-      "dia": "Martes 29 de diciembre",
-      "enfoque": "Practica la línea 2 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
-    },
-    {
-      "titulo": "Linea 1 de Taeguk 4",
-      "tipo": "audio",
-      "url": "https://drive.google.com/file/d/1bsYb3xTwREsd2YgQhfgNaKlBigu8eayr/view?usp=drive_link",
-      "dia": "Miércoles 30 de diciembre",
-      "enfoque": "Practica la línea 1 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
-    },
-    {
-      "titulo": "Linea 2 de Taeguk 4",
-      "tipo": "audio",
-      "url": "https://drive.google.com/open?id=1UCEynIyojh6rMVSsyJuIJmJft72g89WB&usp=drive_copy",
-      "dia": "Miércoles 30 de diciembre",
-      "enfoque": "Practica la línea 2 de Taeguk 4.",
-      "reps": "10 minutos / 1 serie"
+      "reps": "10 minutos / 1 serie",
+      "fechas": [
+        "2027-01-09",
+        "2027-01-16"
+      ],
+      "dia": "9, 16 de enero"
     }
   ],
   "apuntes": [],
   "notasFinales": [
     "Entrena con atención a cada movimiento y disfruta tu proceso."
-  ]
+  ],
+  "ciclo_inicio": "2027-01-04",
+  "ciclo_fin": "2027-01-18"
 }
